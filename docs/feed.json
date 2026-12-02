@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "author": "Bob The Bacon",
+   "duration": 42,
+   "id": "jbIyol59qls",
+   "page": "c/yt-jbIyol59qls/",
+   "platform": "yt",
+   "posted_at": "2026-12-02T19:10:44Z",
+   "title": "This GTA 6 NPC KNOWS You're Watching Him 👁️ (Creepy Secret)",
+   "url": "https://www.youtube.com/shorts/jbIyol59qls",
+   "views": 3879
+  },
+  {
    "author": "Ghosti",
    "duration": 34,
    "id": "CE592YKP7Pg",
@@ -1638,17 +1649,6 @@
    "title": "Sorry Lucia 😔 |  #gta6 #gta6clips #funny #lucia #fyp",
    "url": "https://www.youtube.com/shorts/MymJvnwE-UU",
    "views": 60726
-  },
-  {
-   "author": "IlloDiario",
-   "duration": 24,
-   "id": "VJTO8Z8QbUg",
-   "page": "c/yt-VJTO8Z8QbUg/",
-   "platform": "yt",
-   "posted_at": "2026-11-28T14:00:40Z",
-   "title": "Prueba a ABRIR una BOTELLA con las MANOS ocupadas en GTA 6 #clips #streamer #illojuan",
-   "url": "https://www.youtube.com/shorts/VJTO8Z8QbUg",
-   "views": 30877
   }
  ],
  "tagline": "The funniest GTA 6 clips in one feed. Unofficial fan project.",
@@ -1662,5 +1662,5 @@
   "yt-DuurhJZJt4M"
  ],
  "top_day": "2026-12-02",
- "updated_at": "2026-12-02T18:30:47Z"
+ "updated_at": "2026-12-02T19:10:44Z"
 }
