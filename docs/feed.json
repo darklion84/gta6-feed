@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "author": "Двач",
+   "duration": 0,
+   "id": "dvachannel/194319",
+   "page": "c/tg-dvachannel_194319/",
+   "platform": "tg",
+   "posted_at": "2026-12-03T15:43:50Z",
+   "title": "Эта игра становится всё лучше и лучше",
+   "url": "https://t.me/dvachannel/194319",
+   "views": 0
+  },
+  {
    "author": "TRIGGER PULSE",
    "duration": 14,
    "id": "HZmNoomiakE",
@@ -1638,17 +1649,6 @@
    "title": "Bug de Dinheiro Infinito no GTA VI  #gta #gta6 #gtaonlineheists",
    "url": "https://www.youtube.com/shorts/wlBd_BYz4Qg",
    "views": 6403
-  },
-  {
-   "author": "Streamer Queens Clips",
-   "duration": 31,
-   "id": "M9iKGCELUAc",
-   "page": "c/yt-M9iKGCELUAc/",
-   "platform": "yt",
-   "posted_at": "2026-11-29T10:30:52Z",
-   "title": "GTA 6 NPC chase gets chaotic as she sprints off on a scooter",
-   "url": "https://www.youtube.com/shorts/M9iKGCELUAc",
-   "views": 15389
   }
  ],
  "tagline": "The funniest GTA 6 clips in one feed. Unofficial fan project.",
@@ -1662,5 +1662,5 @@
   "yt-DuurhJZJt4M"
  ],
  "top_day": "2026-12-02",
- "updated_at": "2026-12-03T15:30:45Z"
+ "updated_at": "2026-12-03T15:43:50Z"
 }
