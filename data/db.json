@@ -1,68 +1,5 @@
 {
  "items": {
-  "tg:dvachannel/193706": {
-   "author": "Двач",
-   "channel_id": "",
-   "duration": 0,
-   "found_at": "2026-11-22T16:41:27Z",
-   "fwd": [
-    208061542,
-    381
-   ],
-   "id": "dvachannel/193706",
-   "key": "tg:dvachannel/193706",
-   "likes": 0,
-   "platform": "tg",
-   "posted_at": "2026-11-22T16:41:27Z",
-   "published_at": "2026-11-22T16:41:27Z",
-   "source": "manual",
-   "status": "published",
-   "title": "Сюжет 12\\10",
-   "url": "https://t.me/dvachannel/193706",
-   "views": 0
-  },
-  "tg:dvachannel/193710": {
-   "author": "Двач",
-   "channel_id": "",
-   "duration": 0,
-   "found_at": "2026-11-22T16:44:20Z",
-   "fwd": [
-    208061542,
-    383
-   ],
-   "id": "dvachannel/193710",
-   "key": "tg:dvachannel/193710",
-   "likes": 0,
-   "platform": "tg",
-   "posted_at": "2026-11-22T16:44:20Z",
-   "published_at": "2026-11-22T16:44:20Z",
-   "source": "manual",
-   "status": "published",
-   "title": "База",
-   "url": "https://t.me/dvachannel/193710",
-   "views": 0
-  },
-  "tg:dvachannel/193711": {
-   "author": "Двач",
-   "channel_id": "",
-   "duration": 0,
-   "found_at": "2026-11-22T16:44:55Z",
-   "fwd": [
-    208061542,
-    385
-   ],
-   "id": "dvachannel/193711",
-   "key": "tg:dvachannel/193711",
-   "likes": 0,
-   "platform": "tg",
-   "posted_at": "2026-11-22T16:44:55Z",
-   "published_at": "2026-11-22T16:44:55Z",
-   "source": "manual",
-   "status": "published",
-   "title": "Самый простой способ поднять бабла в GTA 6 — утащить банкомат целиком",
-   "url": "https://t.me/dvachannel/193711",
-   "views": 0
-  },
   "tg:dvachannel/193729": {
    "author": "Двач",
    "channel_id": "",
@@ -1203,7 +1140,7 @@
    "status": "new",
    "title": "GTA VI in Hindi dubbed funny moments #gta6 #shorts #trending",
    "url": "https://www.youtube.com/shorts/-FvZCDcNcVQ",
-   "views": 1154
+   "views": 1152
   },
   "yt:-GC-aUesX5M": {
    "author": "Vice Beat Report",
@@ -1609,14 +1546,14 @@
    "id": "-NH92qiG2ug",
    "key": "yt:-NH92qiG2ug",
    "lang": "en",
-   "likes": 46,
+   "likes": 47,
    "platform": "yt",
    "published_at": "2026-12-04T18:05:43Z",
    "source": "search",
    "status": "new",
    "title": "Epic BMX Stunt in GTA6 - Mount kalaga Peak #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/-NH92qiG2ug",
-   "views": 5017
+   "views": 5036
   },
   "yt:-NHz-3A2Zdw": {
    "found_at": "2026-11-30T13:00:41Z",
@@ -1855,7 +1792,7 @@
    "status": "new",
    "title": "Poor Kitty #gta6 #npc #influencer",
    "url": "https://www.youtube.com/shorts/-QWieH1y8jU",
-   "views": 2225
+   "views": 2231
   },
   "yt:-QhDYU66gs0": {
    "author": "Brumva",
@@ -1891,7 +1828,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Lost Her Mind Over CHEESE !",
    "url": "https://www.youtube.com/shorts/-RYlqFqlM90",
-   "views": 1254
+   "views": 1255
   },
   "yt:-T3FcjqchGo": {
    "author": "ItsClipzy",
@@ -2048,14 +1985,14 @@
    "id": "-VB6wbb17CY",
    "key": "yt:-VB6wbb17CY",
    "lang": "pt",
-   "likes": 7,
+   "likes": 8,
    "platform": "yt",
    "published_at": "2026-12-05T19:30:26Z",
    "source": "search",
    "status": "new",
    "title": "ATUALIZAÇÃO E CORREÇÃO DE BUGS DO GTA 6",
    "url": "https://www.youtube.com/shorts/-VB6wbb17CY",
-   "views": 410
+   "views": 411
   },
   "yt:-VYmeq4xaGI": {
    "found_at": "2026-11-23T12:40:42Z",
@@ -2342,14 +2279,14 @@
    "id": "-c05LS__5vU",
    "key": "yt:-c05LS__5vU",
    "lang": "es",
-   "likes": 31,
+   "likes": 32,
    "platform": "yt",
    "published_at": "2026-12-05T12:28:09Z",
    "source": "search",
    "status": "new",
    "title": "Maquina de clonación en GTA 6 😱🔥 #parati #fyp #clip #gta #GTAVI",
    "url": "https://www.youtube.com/shorts/-c05LS__5vU",
-   "views": 5238
+   "views": 5259
   },
   "yt:-cMpwkocdsA": {
    "found_at": "2026-11-26T23:30:44Z",
@@ -2581,7 +2518,7 @@
    "status": "new",
    "title": "I believe I can fly ahh clip 😂 #gta6 #gta6clips #gtavi #shorts",
    "url": "https://www.youtube.com/shorts/-gJHrBvhKMo",
-   "views": 979
+   "views": 990
   },
   "yt:-gO5e07yRxQ": {
    "found_at": "2026-11-23T23:40:40Z",
@@ -2667,7 +2604,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Really Tried to Steal My Car",
    "url": "https://www.youtube.com/shorts/-j3Dcpnl8cs",
-   "views": 1594
+   "views": 1564
   },
   "yt:-jElCz4uAVE": {
    "author": "Сова Проходит",
@@ -2808,7 +2745,7 @@
    "status": "new",
    "title": "Ajju Bhai GTA 6  funny 😅 #shorts #ajjubhai #totalgaming  #gta6 #shortsfeed",
    "url": "https://www.youtube.com/shorts/-m5iZC1RthM",
-   "views": 2383
+   "views": 2346
   },
   "yt:-mSIprGO4V4": {
    "found_at": "2026-11-24T12:50:42Z",
@@ -3054,7 +2991,7 @@
    "status": "new",
    "title": "Делаю мужские дела в GTA 6 😂 #gta6 #юмор #gta6clips #gta6shorts #приколы",
    "url": "https://www.youtube.com/shorts/-olzdmmrB9Y",
-   "views": 1395
+   "views": 1404
   },
   "yt:-pASDXRT0kw": {
    "found_at": "2026-11-26T04:30:39Z",
@@ -3444,7 +3381,7 @@
    "status": "new",
    "title": "GTA 6 funny moments part 1 #gta6 #funny",
    "url": "https://www.youtube.com/shorts/-wN9jS19C0I",
-   "views": 1091
+   "views": 1088
   },
   "yt:-wSw_s80eZ4": {
    "found_at": "2026-11-23T01:10:51Z",
@@ -3618,7 +3555,7 @@
    "status": "new",
    "title": "GTA 6 NPCs vs Police #gta6 #gta #gtavi #gamingshorts",
    "url": "https://www.youtube.com/shorts/-yCax5SQPo4",
-   "views": 1031
+   "views": 1164
   },
   "yt:-yJgCnlJALU": {
    "found_at": "2026-12-02T22:00:48Z",
@@ -4420,7 +4357,7 @@
    "status": "new",
    "title": "Rockstar Missed This Bug in GTA 6 #GTA6 #Shorts",
    "url": "https://www.youtube.com/shorts/0CVGomlOero",
-   "views": 554
+   "views": 559
   },
   "yt:0Cb3WXoDmRg": {
    "found_at": "2026-11-28T02:30:40Z",
@@ -4745,7 +4682,7 @@
    "status": "new",
    "title": "Lacy reacts to a moment during gameplay. In the clip, Lacy says: “Circular bolts go on close it on i",
    "url": "https://www.youtube.com/shorts/0KM18fOkN24",
-   "views": 1840
+   "views": 1838
   },
   "yt:0LDR6if99m4": {
    "author": "OllMS",
@@ -4885,7 +4822,7 @@
    "status": "new",
    "title": "🇺🇸 GTA 6: Funny Moments 😁 #2 / 🇧🇷 GTA 6: Momentos engraçados #2",
    "url": "https://www.youtube.com/shorts/0NaB7b_6tJ0",
-   "views": 6646
+   "views": 6670
   },
   "yt:0O0S7ANprgE": {
    "found_at": "2026-11-26T00:30:39Z",
@@ -5129,7 +5066,7 @@
    "status": "new",
    "title": "GTA Vice City 😍 Sanchez Bike Stunt #gta #gtavicecity #gta6 #shorts #fyp",
    "url": "https://www.youtube.com/shorts/0SM5as2egAs",
-   "views": 21523
+   "views": 21541
   },
   "yt:0SqL4XfE10I": {
    "author": "Respawned",
@@ -5318,7 +5255,7 @@
    "status": "new",
    "title": "is she good???💀🤣 #gta6 #gtavi #funnymoments",
    "url": "https://www.youtube.com/shorts/0VRT-HKuJ8c",
-   "views": 1153
+   "views": 1152
   },
   "yt:0W5AnSIX2Wc": {
    "author": "MicahMillion",
@@ -5522,7 +5459,7 @@
    "status": "new",
    "title": "What Do GTA 6 NPCs Do All Day? I Followed One",
    "url": "https://www.youtube.com/shorts/0Yn6a0s_QC4",
-   "views": 501
+   "views": 502
   },
   "yt:0Z9jIamSQ_g": {
    "author": "ID Games",
@@ -6214,7 +6151,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Have Zero Chill 😭 #gtavi #gta6 #gta #gtavicecity #gtaworld #funny #grandtheftauto6 #fyp",
    "url": "https://www.youtube.com/shorts/0kTtzA6WRG0",
-   "views": 1341
+   "views": 1340
   },
   "yt:0kxID-E2HHk": {
    "author": "DarkPlayz",
@@ -6325,7 +6262,7 @@
    "status": "new",
    "title": "Джейсон и Люсия — идеальная парочка в GTA 6 💀😭 #джейсон #люсия #gta6 #гта6 #приколы #shorts",
    "url": "https://www.youtube.com/shorts/0maqwvLgbYk",
-   "views": 3
+   "views": 1
   },
   "yt:0mbosLBn2K8": {
    "found_at": "2026-11-25T09:50:42Z",
@@ -6725,7 +6662,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Don’t Play Around 😅",
    "url": "https://www.youtube.com/shorts/0sKxQcpto3Q",
-   "views": 6483
+   "views": 6496
   },
   "yt:0sMyuU80avM": {
    "found_at": "2026-12-03T11:30:40Z",
@@ -6868,7 +6805,7 @@
    "status": "new",
    "title": "Como ativar o modo primeira pessoa no GTA 6! 🤯 #gta6 #glitch",
    "url": "https://www.youtube.com/shorts/0ur8W462CZo",
-   "views": 91
+   "views": 89
   },
   "yt:0uwAmYJXA-E": {
    "author": "Mrshadowgta",
@@ -7221,7 +7158,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: Immediate Regret",
    "url": "https://www.youtube.com/shorts/1-1caPae7xw",
-   "views": 31
+   "views": 32
   },
   "yt:1-E4TD-Qg0A": {
    "found_at": "2026-12-04T17:00:43Z",
@@ -7382,7 +7319,7 @@
    "status": "new",
    "title": "GTA 6 NPCs are crazy 🤣 they feel they are the main characters lets change that shall we #gta #gta6",
    "url": "https://www.youtube.com/shorts/11d3OfsDDhE",
-   "views": 1248
+   "views": 1247
   },
   "yt:134wPJxGI-s": {
    "author": "I ShowSpeed Ftbl",
@@ -7532,7 +7469,7 @@
    "status": "new",
    "title": "What a mess in this GTA 6 clip #gta6 #gtavi #shorts",
    "url": "https://www.youtube.com/shorts/15tZ444kwwI",
-   "views": 191
+   "views": 193
   },
   "yt:16PTcIl5jNg": {
    "found_at": "2026-12-03T04:30:43Z",
@@ -7968,7 +7905,7 @@
    "status": "new",
    "title": "CreamTheRabbit GTA 6 clip #gta6 #gta6clips",
    "url": "https://www.youtube.com/shorts/1F8SlPLQQrI",
-   "views": 185
+   "views": 180
   },
   "yt:1FKEGg5zsEw": {
    "author": "Chat Spammed Clip",
@@ -8062,7 +7999,7 @@
    "status": "new",
    "title": "queria recuperar mi carro y salio mal XDD #gta6 #gtaclips #funny #funnyclips",
    "url": "https://www.youtube.com/shorts/1G5w8peg4YA",
-   "views": 1104
+   "views": 1108
   },
   "yt:1GD6PPu6tK0": {
    "found_at": "2026-12-02T01:30:41Z",
@@ -9062,7 +8999,7 @@
    "status": "new",
    "title": "And I’d do it again…. #gta6 #npc #gta #funny",
    "url": "https://www.youtube.com/shorts/1WfU05B4JP0",
-   "views": 1266
+   "views": 1267
   },
   "yt:1XQ0F6kxItw": {
    "found_at": "2026-11-28T22:30:39Z",
@@ -9094,7 +9031,7 @@
    "status": "new",
    "title": "Joguei NPCs para os Jacarés do GTA 6 🤣 #gta6",
    "url": "https://www.youtube.com/shorts/1XoivZlvn_I",
-   "views": 27081
+   "views": 27078
   },
   "yt:1YB5FXft-YY": {
    "author": "BigHairyLarry",
@@ -9245,7 +9182,7 @@
    "status": "new",
    "title": "I Got Carjacked By An NPC In GTA 6?! 😭 #shorts #GTA6",
    "url": "https://www.youtube.com/shorts/1ZgDf5semkc",
-   "views": 1895
+   "views": 1896
   },
   "yt:1_ZC30OODqs": {
    "author": "WORLDTEST",
@@ -9667,7 +9604,7 @@
    "status": "new",
    "title": "GTA 6 NPC tried doing him dirty 😂 #gta6  #gtavi",
    "url": "https://www.youtube.com/shorts/1hyCrgsCYRo",
-   "views": 3637
+   "views": 3642
   },
   "yt:1i4gJ3PgUu8": {
    "author": "Dinesh R Mundhe",
@@ -9825,14 +9762,14 @@
    "id": "1k_X5K_Jgek",
    "key": "yt:1k_X5K_Jgek",
    "lang": "pt",
-   "likes": 18,
+   "likes": 19,
    "platform": "yt",
    "published_at": "2026-12-06T14:19:54Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments 3 😂 He parked on the highway sign 💀 #GTA6 #GTA #RockstarGames #Games",
    "url": "https://www.youtube.com/shorts/1k_X5K_Jgek",
-   "views": 892
+   "views": 944
   },
   "yt:1kb0p5YdaCo": {
    "author": "DUVA",
@@ -9861,14 +9798,14 @@
    "id": "1keFOcEc7RE",
    "key": "yt:1keFOcEc7RE",
    "lang": "pt",
-   "likes": 94,
+   "likes": 95,
    "platform": "yt",
    "published_at": "2026-12-06T04:01:24Z",
    "source": "search",
    "status": "new",
    "title": "ELE SALVOU O NPC… E O NPC COMEMOROU A BATIDA NO GTA 6 #GTA6 #GTAVI #Rockstar #CoisaDeNerd #Kortz",
    "url": "https://www.youtube.com/shorts/1keFOcEc7RE",
-   "views": 1656
+   "views": 1675
   },
   "yt:1kg_rjvl5VY": {
    "found_at": "2026-11-28T17:30:40Z",
@@ -10925,7 +10862,7 @@
    "status": "new",
    "title": "GTA 5 vs GTA 6: Gym bro NPC details comparison 💪",
    "url": "https://www.youtube.com/shorts/233Bm4P7w4Q",
-   "views": 6129
+   "views": 6171
   },
   "yt:236DBEdG8ws": {
    "author": "voidyxkm",
@@ -11371,7 +11308,7 @@
    "status": "new",
    "title": "GTA 6 WTF & Funny Moments That Broke the Game!",
    "url": "https://www.youtube.com/shorts/2Bh1tnRw3w8",
-   "views": 1
+   "views": 0
   },
   "yt:2BtBtiSs4Gs": {
    "author": "Noctyric",
@@ -11424,7 +11361,7 @@
    "status": "new",
    "title": "¡ME ACABAN DE LLAMAR NPC! 😂 IlloJuan en GTA 6 #shorts",
    "url": "https://www.youtube.com/shorts/2Cjaj17uVPU",
-   "views": 1560
+   "views": 1566
   },
   "yt:2Cw2FXxpMQk": {
    "author": "ShanX Reaction • 142K views • 52 minutes...",
@@ -12242,7 +12179,7 @@
    "status": "new",
    "title": "Glitch Found in GTA 6 😭🥀 #gta6 #gta6glitch #gta6glitches #gta6clips",
    "url": "https://www.youtube.com/shorts/2P4o2FUASFk",
-   "views": 2167
+   "views": 2169
   },
   "yt:2PC1Rr1LpLE": {
    "author": "NextLevelPlay",
@@ -12384,7 +12321,7 @@
    "status": "new",
    "title": "GTA 6 NPC Chaos",
    "url": "https://www.youtube.com/shorts/2Qh3H1cvzkI",
-   "views": 981
+   "views": 986
   },
   "yt:2QjAndLguFY": {
    "author": "AuxisLive",
@@ -12617,7 +12554,7 @@
    "status": "new",
    "title": "GTA 6's Rarest Lucia Glitch (Did Rockstar Patch It?)",
    "url": "https://www.youtube.com/shorts/2SfOwSeMcNM",
-   "views": 1021
+   "views": 1028
   },
   "yt:2Sr12ax_N9E": {
    "author": "GTA The Last Code",
@@ -13441,14 +13378,14 @@
    "id": "2f4sMD_CceM",
    "key": "yt:2f4sMD_CceM",
    "lang": "en",
-   "likes": 27,
+   "likes": 28,
    "platform": "yt",
    "published_at": "2026-12-04T18:04:35Z",
    "source": "search",
    "status": "new",
    "title": "NEW FIRST PERSON GLITCH in GTA 6 AFTER PATCH! 🤯",
    "url": "https://www.youtube.com/shorts/2f4sMD_CceM",
-   "views": 2572
+   "views": 2579
   },
   "yt:2f671542bYs": {
    "author": "Vinod Gamerz",
@@ -14356,10 +14293,10 @@
    "platform": "yt",
    "published_at": "2026-12-04T16:45:26Z",
    "source": "search",
-   "status": "new",
+   "status": "expired",
    "title": "This GTA 6 NPC is having the worst day ever 💀 #gta6 #gtavi #shorts",
    "url": "https://www.youtube.com/shorts/2tHb8ZKtOLE",
-   "views": 20971
+   "views": 20594
   },
   "yt:2taBYwTVFJw": {
    "found_at": "2026-11-23T16:40:44Z",
@@ -14573,7 +14510,7 @@
    "status": "new",
    "title": "JASON'S BIKE STUNT WENT WRONG! 🤣 #shorts #gta6 #bugs",
    "url": "https://www.youtube.com/shorts/2wSVVSgfWYE",
-   "views": 1225
+   "views": 1232
   },
   "yt:2wcxeYpHoKY": {
    "found_at": "2026-11-26T10:00:47Z",
@@ -15115,14 +15052,14 @@
    "id": "379UNm9YEjs",
    "key": "yt:379UNm9YEjs",
    "lang": "en",
-   "likes": 23,
+   "likes": 24,
    "platform": "yt",
    "published_at": "2026-12-04T23:40:58Z",
    "source": "search",
    "status": "new",
    "title": "Who Gave Me a License in GTA 6! #gta6 #gta6clips #gta6shorts #gta #funnymoments #gaming",
    "url": "https://www.youtube.com/shorts/379UNm9YEjs",
-   "views": 1137
+   "views": 1136
   },
   "yt:37GoHOwV7Ug": {
    "author": "Termite Gamer",
@@ -16273,7 +16210,7 @@
    "status": "new",
    "title": "GTA 6 CRASHES ARE BRUTAL 💀",
    "url": "https://www.youtube.com/shorts/3VcSGzpDmhM",
-   "views": 2564
+   "views": 2568
   },
   "yt:3Vg9Vh_R-So": {
    "author": "selari",
@@ -17174,14 +17111,14 @@
    "id": "3nKYWTjHMTs",
    "key": "yt:3nKYWTjHMTs",
    "lang": "en",
-   "likes": 30,
+   "likes": 31,
    "platform": "yt",
    "published_at": "2026-12-05T07:30:20Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Lets You Throw Any NPC Off a Skyscraper 😭 | Silkheist #Shorts",
    "url": "https://www.youtube.com/shorts/3nKYWTjHMTs",
-   "views": 2695
+   "views": 2697
   },
   "yt:3nrODTVGzDc": {
    "found_at": "2026-11-22T22:10:42Z",
@@ -17366,7 +17303,7 @@
    "status": "new",
    "title": "GTA 6 $5,460 to $92,820 LOOT GLITCH! 💰 #GTA6 #GTAVI #MoneyGlitch #shorts #fyp",
    "url": "https://www.youtube.com/shorts/3qrV8gBqzxM",
-   "views": 634
+   "views": 636
   },
   "yt:3qvuPkSfYB8": {
    "found_at": "2026-11-24T22:20:52Z",
@@ -17748,7 +17685,7 @@
    "status": "new",
    "title": "The Police Glitch That Invented GTA",
    "url": "https://www.youtube.com/shorts/3zlvAWUEm4U",
-   "views": 2107
+   "views": 2106
   },
   "yt:4-8gQKBDjCk": {
    "found_at": "2026-12-03T18:30:40Z",
@@ -17767,20 +17704,20 @@
   "yt:40Aq1u-y_bc": {
    "author": "AmitPlayss",
    "channel_id": "UCPZeA8jIbHdTU1roKk3i7RA",
-   "comments": 1,
+   "comments": 3,
    "duration": 36,
    "found_at": "2026-12-06T16:30:41Z",
    "id": "40Aq1u-y_bc",
    "key": "yt:40Aq1u-y_bc",
    "lang": "hi",
-   "likes": 15,
+   "likes": 18,
    "platform": "yt",
    "published_at": "2026-12-06T14:00:12Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Mein Police Se Panga Lena Padh Gaya Mehenga! 😂🚔 | Epic Funny Moment #gta6 #funny #comedy",
    "url": "https://www.youtube.com/shorts/40Aq1u-y_bc",
-   "views": 602
+   "views": 638
   },
   "yt:40PqPzk7CFg": {
    "author": "ALm8tyx",
@@ -17823,7 +17760,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments With Absolutely No Brakes 🤯",
    "url": "https://www.youtube.com/shorts/40nA2YVW83g",
-   "views": 1430
+   "views": 1438
   },
   "yt:415Fz5-L_18": {
    "author": "Vice City Daily",
@@ -17931,7 +17868,7 @@
    "status": "new",
    "title": "GTA 6 NPC Crashes Into TreeAn NPC crashes right into a tree  #gta6 #gamingfails @foltyngaming",
    "url": "https://www.youtube.com/shorts/42y46yyDPCM",
-   "views": 1038
+   "views": 1039
   },
   "yt:43N6e5meIDM": {
    "author": "Clipped GTA",
@@ -18879,7 +18816,7 @@
    "status": "new",
    "title": "Lacy Planned This GTA 6 Clip Out Loud #shorts",
    "url": "https://www.youtube.com/shorts/4NXv0zLngBQ",
-   "views": 1581
+   "views": 1603
   },
   "yt:4Ngr6aVl1rs": {
    "author": "Falleur Fox",
@@ -19228,7 +19165,7 @@
    "status": "new",
    "title": "GTA 6 NPC VS GTA 5 NPC BUT ONE IS BUILT DIFFERENT 💀 #gta6 #gta5 #gta #npc #funny #shorts #vs",
    "url": "https://www.youtube.com/shorts/4TjmCxlN3lM",
-   "views": 1399
+   "views": 1404
   },
   "yt:4UW-gKCDxnk": {
    "found_at": "2026-12-02T01:00:43Z",
@@ -19511,7 +19448,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments 😂",
    "url": "https://www.youtube.com/shorts/4_O-M4x887Y",
-   "views": 18723
+   "views": 18843
   },
   "yt:4_QCut0p83g": {
    "found_at": "2026-11-29T14:00:38Z",
@@ -19883,7 +19820,7 @@
    "status": "new",
    "title": "GTA 6's First-Person Glitch Is Back!",
    "url": "https://www.youtube.com/shorts/4gbGjxDE7CE",
-   "views": 1232
+   "views": 1234
   },
   "yt:4gelCjDYnPw": {
    "author": "HooLeeAnsito",
@@ -20646,7 +20583,7 @@
    "status": "new",
    "title": "LaSalle nous lâche un stunt de FOU sur GTA 8 🤯",
    "url": "https://www.youtube.com/shorts/4qlMb6HXDjk",
-   "views": 51054
+   "views": 51106
   },
   "yt:4qscVUM1Dm8": {
    "author": "Mr.Monkey_GTA",
@@ -20922,7 +20859,7 @@
    "status": "new",
    "title": "evil for no reason #gtavi #gta6 #funnymoments #gtashorts #gaming #gta6clips #gta6shorts #shorts",
    "url": "https://www.youtube.com/shorts/4uBdRY013ik",
-   "views": 274
+   "views": 276
   },
   "yt:4uZ4vQzW_aQ": {
    "found_at": "2026-11-28T02:30:40Z",
@@ -21434,7 +21371,7 @@
    "status": "new",
    "title": "Jason got no chill #gaming #gta6 #npc",
    "url": "https://www.youtube.com/shorts/56VdKA2mbOg",
-   "views": 1327
+   "views": 1326
   },
   "yt:56x_KA7PQn0": {
    "found_at": "2026-11-26T23:00:39Z",
@@ -21783,14 +21720,14 @@
    "id": "5FDR4h_UJ3A",
    "key": "yt:5FDR4h_UJ3A",
    "lang": "en",
-   "likes": 56,
+   "likes": 57,
    "platform": "yt",
    "published_at": "2026-12-05T12:56:58Z",
    "source": "search",
    "status": "new",
    "title": "This GTA 6 NPC Got WAY Too Cocky 💀 #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/5FDR4h_UJ3A",
-   "views": 2653
+   "views": 2697
   },
   "yt:5FRzIB9Lpa4": {
    "author": "MinhOjO",
@@ -21865,7 +21802,7 @@
    "status": "new",
    "title": "GTA 6 Glitch Lets You Register ANY Car!",
    "url": "https://www.youtube.com/shorts/5Hzdbf7rKxU",
-   "views": 1174
+   "views": 1172
   },
   "yt:5Ir4SdAqGfE": {
    "author": "The VicePost GTA",
@@ -21927,13 +21864,6 @@
    "title": "He did not care one bit (GTA 6 Funny Moment) #shorts",
    "url": "https://www.youtube.com/shorts/5JhCkwOq5Mo",
    "views": 1339
-  },
-  "yt:5KBNfr47w5k": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "5KBNfr47w5k",
-   "key": "yt:5KBNfr47w5k",
-   "platform": "yt",
-   "status": "rejected"
   },
   "yt:5Kk-i-Ul8RE": {
    "found_at": "2026-11-24T21:50:41Z",
@@ -23470,14 +23400,14 @@
    "id": "5kf3x61qc4k",
    "key": "yt:5kf3x61qc4k",
    "lang": "id",
-   "likes": 2633,
+   "likes": 2639,
    "platform": "yt",
    "published_at": "2026-12-05T05:00:28Z",
    "source": "search",
    "status": "new",
    "title": "3 CARA NGEPRANK NPC di GTA 6",
    "url": "https://www.youtube.com/shorts/5kf3x61qc4k",
-   "views": 164622
+   "views": 164721
   },
   "yt:5kk8cLYQE_M": {
    "author": "Quiz avec Tigui",
@@ -23642,7 +23572,7 @@
    "status": "new",
    "title": "GTA 6 NPC Gang Reaction Is HILARIOUS! 🤣 #gta6 #gta #gtavi #shorts #shortsviral",
    "url": "https://www.youtube.com/shorts/5mreh_vk02I",
-   "views": 1114
+   "views": 1116
   },
   "yt:5msfkyrlbsw": {
    "author": "SxlentLol",
@@ -23685,7 +23615,7 @@
    "status": "new",
    "title": "stunts in GTA 6 😭🙏 | song: MOGGNU | #gta6 #gta5 #stunt #edit #fyp",
    "url": "https://www.youtube.com/shorts/5nUDgajriCg",
-   "views": 6157
+   "views": 6192
   },
   "yt:5ncWPe_b9NA": {
    "author": "Brett",
@@ -24085,7 +24015,7 @@
    "status": "new",
    "title": "Lucia Scooter Launch Fail #shorts #gta6 #glitch",
    "url": "https://www.youtube.com/shorts/5sy9Xx5VH60",
-   "views": 1320
+   "views": 1332
   },
   "yt:5tSfhoBDc-w": {
    "author": "Gfinity",
@@ -26534,7 +26464,7 @@
    "status": "new",
    "title": "GTA 6 funny moments, no spoilers. #gta6 #gta #gaming #xboxseriesx",
    "url": "https://www.youtube.com/shorts/6Z7I23fWqc8",
-   "views": 555
+   "views": 606
   },
   "yt:6ZHDZEmwWNY": {
    "author": "Golden Eagle",
@@ -26557,7 +26487,7 @@
   "yt:6ZUHfnloaRA": {
    "author": "Mni CK",
    "channel_id": "UCkhKtC591vP8h1vbBO8MzJw",
-   "comments": 1,
+   "comments": 2,
    "duration": 20,
    "found_at": "2026-12-06T07:30:41Z",
    "id": "6ZUHfnloaRA",
@@ -26570,7 +26500,7 @@
    "status": "new",
    "title": "GTA 6 races have become my favorite #gaming #GTA6 #funnymoments #gamingclips #gta",
    "url": "https://www.youtube.com/shorts/6ZUHfnloaRA",
-   "views": 1649
+   "views": 1694
   },
   "yt:6Zkah0lu0No": {
    "found_at": "2026-11-30T17:30:41Z",
@@ -26839,7 +26769,7 @@
    "status": "new",
    "title": "🔥Glitch GTA 6 livre la liste de Randy sans aucune police🔥#gta6 #shorts #glitch",
    "url": "https://www.youtube.com/shorts/6cxyxjwZaD8",
-   "views": 1821
+   "views": 1822
   },
   "yt:6d-htb81VZY": {
    "author": "Bungulator HQ",
@@ -26893,7 +26823,7 @@
    "status": "new",
    "title": "Accidentally paused halfway through the clip but still #gta #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/6e1c20d_5do",
-   "views": 1501
+   "views": 1502
   },
   "yt:6ecjsTVeN1o": {
    "author": "GTA Roxa",
@@ -27115,7 +27045,7 @@
    "status": "new",
    "title": "this gta6 npc was feelin different today... #gta6 #funny #npc",
    "url": "https://www.youtube.com/shorts/6hZE84mLmYs",
-   "views": 808
+   "views": 819
   },
   "yt:6heY9lRkSPE": {
    "author": "The New Phoenix Force",
@@ -27388,7 +27318,7 @@
    "status": "new",
    "title": "How to do Forklift Launch Glitch GTA 6",
    "url": "https://www.youtube.com/shorts/6lD8V0La4Rg",
-   "views": 1225
+   "views": 1226
   },
   "yt:6lGf-wwdETE": {
    "found_at": "2026-11-26T03:00:40Z",
@@ -28695,7 +28625,7 @@
    "status": "new",
    "title": "GTA VI BUGS | FAILS | MOMENTS 🥶 #gta6 #gta #gaming #funnymoments",
    "url": "https://www.youtube.com/shorts/76pSuGcXNfg",
-   "views": 1181
+   "views": 1182
   },
   "yt:76rL9CmhUZA": {
    "author": "Rogue Game Time",
@@ -28889,7 +28819,7 @@
    "status": "new",
    "title": "GTA 6 vs GTA 5 Bike Stunts 🏍️ #gta6 #gtavi #gta6vsgta5 #rockstargames",
    "url": "https://www.youtube.com/shorts/7AB6v6bQNTU",
-   "views": 7724
+   "views": 7769
   },
   "yt:7AT6AlT0-Ic": {
    "author": "Neon Game Night",
@@ -29061,7 +28991,7 @@
    "status": "new",
    "title": "Crazy stunt jump in gta 6 🤯",
    "url": "https://www.youtube.com/shorts/7FRmWewE0tQ",
-   "views": 25009
+   "views": 25051
   },
   "yt:7FYpV0p4-c4": {
    "author": "Extra Duane",
@@ -29165,7 +29095,7 @@
    "status": "new",
    "title": "Крокодоил #gta6 #twitch #gaming #игры #shorts #твич #games #юмор #прикол #stream #tiktok #gta",
    "url": "https://www.youtube.com/shorts/7HwRy6JwnZM",
-   "views": 158
+   "views": 174
   },
   "yt:7HzWRVQ35eI": {
    "author": "Ingame Tenzy ",
@@ -29621,7 +29551,7 @@
    "status": "new",
    "title": "GTA 6 NPCs have started fighting back #gta6 #gta",
    "url": "https://www.youtube.com/shorts/7SMm-hW3s38",
-   "views": 5226
+   "views": 5212
   },
   "yt:7SqMNAIZwNw": {
    "author": "Grand Theft Auto enthusiast",
@@ -29665,24 +29595,6 @@
    "title": "Crazy glitch in GTA 6 #gta6 #glitch",
    "url": "https://www.youtube.com/shorts/7TWcBkyKIWs",
    "views": 63
-  },
-  "yt:7TplpBC8kRo": {
-   "author": "Bolted Clips ",
-   "channel_id": "UCXVNbO53VStAJbXfCkYd_CQ",
-   "comments": 0,
-   "duration": 17,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "7TplpBC8kRo",
-   "key": "yt:7TplpBC8kRo",
-   "lang": "en",
-   "likes": 22,
-   "platform": "yt",
-   "published_at": "2026-11-21T20:31:34Z",
-   "source": "search",
-   "status": "expired",
-   "title": "Fanum sends a quad off a GTA 6 stunt jump 😂 #shorts",
-   "url": "https://www.youtube.com/shorts/7TplpBC8kRo",
-   "views": 2098
   },
   "yt:7URxrfX5_XE": {
    "author": "ClueDrop",
@@ -29768,7 +29680,7 @@
    "status": "new",
    "title": "Montana fährt Moses um: „Das war der Clip des Jahres“",
    "url": "https://www.youtube.com/shorts/7WZtIH7EpmA",
-   "views": 1314
+   "views": 1315
   },
   "yt:7WiLKvB8XPc": {
    "author": "Dead Original Gaming",
@@ -29867,24 +29779,6 @@
    "url": "https://www.youtube.com/shorts/7XpHqzu1ZUU",
    "views": 1345
   },
-  "yt:7XyF74xJ6iI": {
-   "author": "Soy_Brayant",
-   "channel_id": "UCbe3eYTYFgqPTRpyY9hi0kQ",
-   "comments": 0,
-   "duration": 29,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "7XyF74xJ6iI",
-   "key": "yt:7XyF74xJ6iI",
-   "lang": "es",
-   "likes": 26,
-   "platform": "yt",
-   "published_at": "2026-11-22T13:15:32Z",
-   "source": "search",
-   "status": "expired",
-   "title": "¡No creerás este bug de GTA 6! 🙄🚫 #gta6 #glitch #gaming",
-   "url": "https://www.youtube.com/shorts/7XyF74xJ6iI",
-   "views": 1100
-  },
   "yt:7Y33SfN3ZwE": {
    "author": "Eagleblox",
    "channel_id": "UCv8LDdZEEHzIs3svgX8OEIQ",
@@ -29939,36 +29833,6 @@
    "url": "https://www.youtube.com/shorts/7YYESYw03GE",
    "views": 1207
   },
-  "yt:7Yb95qjIXPc": {
-   "author": "DenaXP",
-   "auto": true,
-   "auto_at": "2026-11-22T22:30:40Z",
-   "channel_id": "UCA_h0bA1oWN3wD_fZcLzsKA",
-   "comments": 21,
-   "duration": 12,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "7Yb95qjIXPc",
-   "key": "yt:7Yb95qjIXPc",
-   "lang": "pt",
-   "likes": 1109,
-   "mod_msgs": [],
-   "mod_sent_at": "2026-11-22T20:30:40Z",
-   "platform": "yt",
-   "posted_at": "2026-11-22T22:30:45Z",
-   "published_at": "2026-11-22T14:00:12Z",
-   "shown": {
-    "comments": 9,
-    "likes": 243,
-    "views": 3630
-   },
-   "source": "search",
-   "status": "published",
-   "thumb_hash": "c2c2d4c00562a9b9",
-   "title": "Bugs GTA 6 #gta6 #glitches #bugs #funny #game #ps5 #xbox #rockstar",
-   "tracked_at": "2026-11-25T13:50:40Z",
-   "url": "https://www.youtube.com/shorts/7Yb95qjIXPc",
-   "views": 46264
-  },
   "yt:7YgIBkgczJc": {
    "author": "Wildcard Joker",
    "channel_id": "UCWKfcnLrFQK7EGjUA7gNR4w",
@@ -29985,7 +29849,7 @@
    "status": "new",
    "title": "GTA6 Funny Moments Jason Got no Chill",
    "url": "https://www.youtube.com/shorts/7YgIBkgczJc",
-   "views": 1331
+   "views": 1326
   },
   "yt:7YhRTsP3pIE": {
    "author": "Jeremy Muirson",
@@ -30539,14 +30403,14 @@
    "id": "7ifzpDXYIco",
    "key": "yt:7ifzpDXYIco",
    "lang": "en",
-   "likes": 0,
+   "likes": 1,
    "platform": "yt",
    "published_at": "2026-12-05T18:20:02Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 FAILS   #6 GTA 6 Funny Moments Clip 023",
    "url": "https://www.youtube.com/shorts/7ifzpDXYIco",
-   "views": 0
+   "views": 1
   },
   "yt:7j33D9T-R_c": {
    "author": "ViceVance",
@@ -31608,7 +31472,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moment 😂",
    "url": "https://www.youtube.com/shorts/819LoHUVnj0",
-   "views": 1031
+   "views": 1056
   },
   "yt:81UrMbH9Z6I": {
    "found_at": "2026-12-02T17:30:42Z",
@@ -31787,7 +31651,7 @@
    "status": "new",
    "title": "Karma Loh ya - GTA 6 #shorts  #gta6 #gaming #clip #veroziagameplay",
    "url": "https://www.youtube.com/shorts/83hMNn-Fa5Y",
-   "views": 1612
+   "views": 1609
   },
   "yt:84GA6rhkC8Q": {
    "found_at": "2026-12-04T21:30:44Z",
@@ -32040,7 +31904,7 @@
    "status": "new",
    "title": "GTA 6 NPC Glitched Into the Dock… 😭 #gta6",
    "url": "https://www.youtube.com/shorts/89GuPZcRiU8",
-   "views": 1072
+   "views": 1087
   },
   "yt:89Sh2YGVdf4": {
    "found_at": "2026-11-24T17:20:44Z",
@@ -32219,7 +32083,7 @@
    "status": "new",
    "title": "GTA 6 NPCs are weird. Robbers got robbed again 😂",
    "url": "https://www.youtube.com/shorts/8E5NNPENbxA",
-   "views": 1307
+   "views": 1303
   },
   "yt:8ED014kg0yA": {
    "found_at": "2026-11-27T19:00:39Z",
@@ -32462,14 +32326,14 @@
    "id": "8JzEEN8Qe-Q",
    "key": "yt:8JzEEN8Qe-Q",
    "lang": "ms",
-   "likes": 4,
+   "likes": 5,
    "platform": "yt",
    "published_at": "2026-12-06T11:15:28Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 PUNYA GLITCH MEMANG TAK BOLEH BRAIN 😭",
    "url": "https://www.youtube.com/shorts/8JzEEN8Qe-Q",
-   "views": 1527
+   "views": 1538
   },
   "yt:8K36MKXtmwA": {
    "author": "247 VICE",
@@ -32612,7 +32476,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are Actually INSANE 😭",
    "url": "https://www.youtube.com/shorts/8N6imxEqcEI",
-   "views": 1776
+   "views": 1788
   },
   "yt:8NPWcYArh9Y": {
    "author": "LEV",
@@ -32630,7 +32494,7 @@
    "status": "new",
    "title": "GTA 6 NPC failed robbery #gta6 #battlefieldbuddies",
    "url": "https://www.youtube.com/shorts/8NPWcYArh9Y",
-   "views": 350
+   "views": 343
   },
   "yt:8NdEajo2jfc": {
    "author": "Glitch Horde GG",
@@ -32648,7 +32512,7 @@
    "status": "new",
    "title": "GTA 6's Unlimited Money Glitch STILL WORKS After the Patch",
    "url": "https://www.youtube.com/shorts/8NdEajo2jfc",
-   "views": 1691
+   "views": 1692
   },
   "yt:8NzOPsk_93w": {
    "author": "NAYAK TRICKS GAMING",
@@ -32951,7 +32815,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Picked the Wrong Person to Rob 😳",
    "url": "https://www.youtube.com/shorts/8TYghIxopxk",
-   "views": 1974
+   "views": 2007
   },
   "yt:8Tfq8OHlOr4": {
    "author": "Меречег ",
@@ -33729,7 +33593,7 @@
    "status": "new",
    "title": "GTA 6 NPC Gets Offended When Called Fake",
    "url": "https://www.youtube.com/shorts/8exUakuoGTE",
-   "views": 811
+   "views": 832
   },
   "yt:8f4xdtyJL7Q": {
    "author": "Minuit Vice",
@@ -34063,7 +33927,7 @@
    "status": "new",
    "title": "GTA 6 NPC Charged Kai Cenat Just To Talk 💀😂 #shorts",
    "url": "https://www.youtube.com/shorts/8k6ouVhQykI",
-   "views": 1253
+   "views": 1258
   },
   "yt:8kJcqbclWIU": {
    "author": "OdaDD",
@@ -34935,14 +34799,14 @@
    "id": "92-uSi-Z8GI",
    "key": "yt:92-uSi-Z8GI",
    "lang": "en",
-   "likes": 24,
+   "likes": 26,
    "platform": "yt",
    "published_at": "2026-12-04T17:00:03Z",
    "source": "search",
    "status": "new",
    "title": "A beach NPC fought NickEh30 in GTA 6 and he said \"alright\" 💀 #gta6 #nickeh30",
    "url": "https://www.youtube.com/shorts/92-uSi-Z8GI",
-   "views": 5460
+   "views": 5651
   },
   "yt:92GqzSaDZks": {
    "author": "GTA 6 Pro gamer",
@@ -35357,14 +35221,14 @@
    "id": "99jiMyiXQJs",
    "key": "yt:99jiMyiXQJs",
    "lang": "en",
-   "likes": 46,
+   "likes": 48,
    "platform": "yt",
    "published_at": "2026-12-06T10:00:39Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6’s NEW Unlimited Money Glitch! (Post-Patch $1,000,000 Method) 💸🔥",
    "url": "https://www.youtube.com/shorts/99jiMyiXQJs",
-   "views": 1977
+   "views": 2022
   },
   "yt:9AkFy4D1z30": {
    "found_at": "2026-11-23T19:40:40Z",
@@ -35414,7 +35278,7 @@
    "status": "new",
    "title": "gta 6 funny moments #gta6 #viral #shorts",
    "url": "https://www.youtube.com/shorts/9BBsnBc-z78",
-   "views": 1115
+   "views": 1113
   },
   "yt:9BrGzhQKo5s": {
    "author": "Cdoggaming ",
@@ -35475,7 +35339,7 @@
    "status": "new",
    "title": "GTA 6 money duplication glitch: infinite cash trick (DarkViperAU) | GTA 6 Secrets #55",
    "url": "https://www.youtube.com/shorts/9Ca3q2Gfi2s",
-   "views": 2593
+   "views": 2594
   },
   "yt:9D1xc-T_GZU": {
    "found_at": "2026-12-05T07:00:38Z",
@@ -36382,7 +36246,7 @@
    "status": "new",
    "title": "The truth about the GTA 6 '60 FPS' glitch #gta6 #gaming #myths #grandtheftauto #gtav",
    "url": "https://www.youtube.com/shorts/9VxeVWu4p5M",
-   "views": 1230
+   "views": 1229
   },
   "yt:9W611MLKIUM": {
    "author": "GTA FAIL",
@@ -38456,7 +38320,7 @@
    "status": "new",
    "title": "GTA 6 invisible weight glitch😂#gta #gta6 #grandtheftauto #glitch #viral #shorts",
    "url": "https://www.youtube.com/shorts/A2EGLt5Dsmo",
-   "views": 1034
+   "views": 1031
   },
   "yt:A2M4nGSfZ2A": {
    "author": "Draxxly",
@@ -38692,7 +38556,7 @@
    "status": "new",
    "title": "GTA 6 Stash Bag Money Glitch STILL WORKING 💰 (After Update)  #gta  #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/A7Eh8T4XQCM",
-   "views": 2084
+   "views": 2163
   },
   "yt:A7F3xKoL_RA": {
    "author": "mrokow",
@@ -38809,7 +38673,7 @@
    "status": "new",
    "title": "Techno Gamerz GTA 6 Funny Reaction 😂 | FUNNY CORE",
    "url": "https://www.youtube.com/shorts/A92VMzxo9nk",
-   "views": 3063
+   "views": 3087
   },
   "yt:A9ClfMqL8ZY": {
    "author": "Modo História",
@@ -39027,7 +38891,7 @@
    "status": "new",
    "title": "\"I've Played This Game Before\" 💀 (GTA 6) #gta6 #funny #funnymoments",
    "url": "https://www.youtube.com/shorts/ACLAMUGupzo",
-   "views": 1844
+   "views": 1847
   },
   "yt:ACuRtQBqpTU": {
    "found_at": "2026-12-02T15:00:54Z",
@@ -39707,7 +39571,7 @@
    "status": "new",
    "title": "From 10 IQ To Galaxy Brain: GTA 6 NPCs Ranked",
    "url": "https://www.youtube.com/shorts/ASGV6PjTNkU",
-   "views": 5007
+   "views": 5008
   },
   "yt:ASIPNDbeCE8": {
    "author": "Bob The Bacon",
@@ -39750,7 +39614,7 @@
    "status": "new",
    "title": "Bro WHAT is going on?! 😭#fyp #funny #gta6 #funnymoments #viral",
    "url": "https://www.youtube.com/shorts/AT9oOWeH77A",
-   "views": 1156
+   "views": 1159
   },
   "yt:ATAewo7g5mU": {
    "author": "Vice City Intel",
@@ -40552,14 +40416,14 @@
    "id": "AirAGScEkQg",
    "key": "yt:AirAGScEkQg",
    "lang": "en",
-   "likes": 781,
+   "likes": 782,
    "platform": "yt",
    "published_at": "2026-12-05T02:50:39Z",
    "source": "search",
    "status": "new",
    "title": "INSANE GTA 6 THUG LIFE MOMENTS 😱 #shorts #gta #gta6 #gta6thuglife",
    "url": "https://www.youtube.com/shorts/AirAGScEkQg",
-   "views": 41708
+   "views": 41780
   },
   "yt:AjLuy3CjwbQ": {
    "author": "RubenSZ",
@@ -40627,7 +40491,7 @@
    "status": "new",
    "title": "N3on Survives a Plane Crash in GTA 6 With No Parachute",
    "url": "https://www.youtube.com/shorts/AlSpqS43QTA",
-   "views": 1753
+   "views": 1757
   },
   "yt:Alg1C4dGW0Y": {
    "author": "YourRAGE Gaming",
@@ -40791,7 +40655,7 @@
    "status": "new",
    "title": "GTA 6 Money Glitch: This Bag Paid Me $1.1 Million 💰",
    "url": "https://www.youtube.com/shorts/AoHnF4vzxHY",
-   "views": 1674
+   "views": 1672
   },
   "yt:AoLdLrIw5PA": {
    "found_at": "2026-11-27T15:00:44Z",
@@ -41326,7 +41190,7 @@
    "status": "new",
    "title": "Aunty Ne GOLI Chala Di! 😂 Techno Ki Gaadi Chori Fail | GTA 6",
    "url": "https://www.youtube.com/shorts/AviYIf6koVY",
-   "views": 6469
+   "views": 6527
   },
   "yt:Avsh7L-RdFM": {
    "author": "dipkod",
@@ -41689,7 +41553,7 @@
    "status": "new",
    "title": "IshowSpeed reacts to this wild GTA VI mission clip?! 🤯🔥#ishowspeed #gta6",
    "url": "https://www.youtube.com/shorts/B1LZATHjfM0",
-   "views": 1018
+   "views": 1014
   },
   "yt:B1prBqgIZ6M": {
    "author": "Artful Gameplay",
@@ -41993,7 +41857,7 @@
    "status": "new",
    "title": "GTA 6 WTF & Funny Moments #12! Flying Alligator & Car Balances on a Rail!",
    "url": "https://www.youtube.com/shorts/B7L0E3JSUuI",
-   "views": 0
+   "views": 1
   },
   "yt:B7L8UHH50SQ": {
    "author": "GTA 6 Test Lab",
@@ -42151,14 +42015,14 @@
    "id": "BBix0YyZ1ho",
    "key": "yt:BBix0YyZ1ho",
    "lang": "fr",
-   "likes": 20,
+   "likes": 19,
    "platform": "yt",
    "published_at": "2026-12-05T11:41:30Z",
    "source": "search",
    "status": "new",
    "title": "💥 UNE HISTOIRE D'ACCIDENT — ÉPISODE 010 ☠️  #funny #fail #fyp #gta6 #gta6clips #humour #reaction #g",
    "url": "https://www.youtube.com/shorts/BBix0YyZ1ho",
-   "views": 1819
+   "views": 1814
   },
   "yt:BCRVF-1MeVo": {
    "author": "Renfail",
@@ -42226,7 +42090,7 @@
    "status": "new",
    "title": "GTA 6 NPC Tried to Play IShowSpeed 😭",
    "url": "https://www.youtube.com/shorts/BEG0STG-lPc",
-   "views": 1709
+   "views": 1863
   },
   "yt:BENr125Vooo": {
    "author": "Loredonia",
@@ -42591,7 +42455,7 @@
    "status": "new",
    "title": "3 NPCs Who LOST THEIR MINDS in GTA VI 😱 (GTA 6)",
    "url": "https://www.youtube.com/shorts/BKB1By70RZY",
-   "views": 1398
+   "views": 1409
   },
   "yt:BKJHN1Gc-uw": {
    "author": "ClipVaultDispatch",
@@ -42913,14 +42777,14 @@
    "id": "BRYVzO-rSWM",
    "key": "yt:BRYVzO-rSWM",
    "lang": "en",
-   "likes": 132,
+   "likes": 152,
    "platform": "yt",
    "published_at": "2026-12-05T20:50:22Z",
    "source": "search",
    "status": "new",
    "title": "Los npc's de Gta 6 son los mejores 🤣 #gta6 #clip",
    "url": "https://www.youtube.com/shorts/BRYVzO-rSWM",
-   "views": 2452
+   "views": 2511
   },
   "yt:BRa5xPJ4DDo": {
    "author": "RootBoi Root",
@@ -43222,7 +43086,7 @@
    "status": "new",
    "title": "GTA 6 - ACHEI UM NPC QUE FALA PORTUGUÊS!",
    "url": "https://www.youtube.com/shorts/BW03fe63QeA",
-   "views": 1490
+   "views": 1477
   },
   "yt:BWLqU72caU0": {
    "author": "Mood The Nova Clips",
@@ -43240,7 +43104,7 @@
    "status": "new",
    "title": "Lacy Is SHOCKED By This GTA 6 Clip! 😱",
    "url": "https://www.youtube.com/shorts/BWLqU72caU0",
-   "views": 1036
+   "views": 1035
   },
   "yt:BWQfYMDf6u4": {
    "author": "THE ERIC ERA VLOG",
@@ -43410,7 +43274,7 @@
    "status": "new",
    "title": "GTA 6 NPCs vs RDR2 NPCs – Who Is More Realistic 😱#gta6 #rdr2 #gta #shorts",
    "url": "https://www.youtube.com/shorts/BYqcg1NfGC8",
-   "views": 879
+   "views": 887
   },
   "yt:BYymAAgtj_o": {
    "found_at": "2026-11-29T03:00:47Z",
@@ -43636,7 +43500,7 @@
    "status": "new",
    "title": "TGG found a GTA 6 plane crash survivor and he died MID SENTENCE 💀😂 #tgg #gta6 #funny",
    "url": "https://www.youtube.com/shorts/Bacj6kbw0sI",
-   "views": 735
+   "views": 734
   },
   "yt:Bb-rGLYZxyA": {
    "author": "First Vice Clips",
@@ -43840,14 +43704,14 @@
    "id": "BdckMPhb2aY",
    "key": "yt:BdckMPhb2aY",
    "lang": "en",
-   "likes": 32,
+   "likes": 35,
    "platform": "yt",
    "published_at": "2026-12-06T14:45:42Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments 2  #gta  #grandtheftauto",
    "url": "https://www.youtube.com/shorts/BdckMPhb2aY",
-   "views": 733
+   "views": 817
   },
   "yt:BdfgfwcrTas": {
    "author": "VeltrixGG",
@@ -43915,7 +43779,7 @@
    "status": "new",
    "title": "GTA 6 NPCS DRIVE ME INSANE!",
    "url": "https://www.youtube.com/shorts/Bf3R5xbWnmM",
-   "views": 2904
+   "views": 2907
   },
   "yt:BfflFv-ypmU": {
    "author": "NK_games",
@@ -43933,7 +43797,7 @@
    "status": "new",
    "title": "This GTA 6 Money Glitch Starts With a Basketball",
    "url": "https://www.youtube.com/shorts/BfflFv-ypmU",
-   "views": 2329
+   "views": 2368
   },
   "yt:Bh0icoVjUUk": {
    "found_at": "2026-11-27T23:30:41Z",
@@ -44108,7 +43972,7 @@
    "status": "new",
    "title": "GTA 6 funny moment",
    "url": "https://www.youtube.com/shorts/BmfG17gpq9o",
-   "views": 1080
+   "views": 1078
   },
   "yt:Bn128IhZr24": {
    "author": "EMYI ",
@@ -44344,7 +44208,7 @@
    "status": "new",
    "title": "“Smoothest” Getaway You’ll Ever See In GTA 6 #funnymoments #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/BrXsf211axQ",
-   "views": 1786
+   "views": 1795
   },
   "yt:BsGa7A_6z3I": {
    "found_at": "2026-11-27T22:00:44Z",
@@ -44370,24 +44234,6 @@
    "title": "This GTA 6 NPC Was \"Thinking\" With a Gas Can 💀⛽ #gta6",
    "url": "https://www.youtube.com/shorts/BsTPptnGSQw",
    "views": 17051
-  },
-  "yt:BsYlnYVusc4": {
-   "author": "TopGaming1337",
-   "channel_id": "UCr9vbADjzMIk_JRqaA74elQ",
-   "comments": 12,
-   "duration": 50,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "BsYlnYVusc4",
-   "key": "yt:BsYlnYVusc4",
-   "lang": "en",
-   "likes": 253,
-   "platform": "yt",
-   "published_at": "2026-11-22T15:30:01Z",
-   "source": "search",
-   "status": "expired",
-   "title": "GTA6 insane bugs / glitches 💀",
-   "url": "https://www.youtube.com/shorts/BsYlnYVusc4",
-   "views": 9001
   },
   "yt:BsoF__C1N4k": {
    "author": "NoToCarter",
@@ -44752,7 +44598,7 @@
    "status": "new",
    "title": "@FoltynFamily Getting rejected by GTA 6 NPCs is crazy 😭",
    "url": "https://www.youtube.com/shorts/ByVBeBihjeA",
-   "views": 970
+   "views": 968
   },
   "yt:ByYtNjRbhf4": {
    "found_at": "2026-11-30T04:30:45Z",
@@ -45260,7 +45106,7 @@
    "status": "new",
    "title": "NPC WALKED RIGHT INTO JASON'S PUNCH! 😂💀 | GTA 6 Funny Bug #Shorts",
    "url": "https://www.youtube.com/shorts/C3vwB0clYV0",
-   "views": 32318
+   "views": 32352
   },
   "yt:C4FBb5EbTU8": {
    "found_at": "2026-12-03T00:00:47Z",
@@ -45880,7 +45726,7 @@
    "status": "new",
    "title": "#GTA6 #funnymoments  #fyp #followme",
    "url": "https://www.youtube.com/shorts/CDIqRHBnAkg",
-   "views": 1157
+   "views": 1201
   },
   "yt:CDJINR50gZQ": {
    "author": "Pikhulka and Play",
@@ -45898,7 +45744,7 @@
    "status": "new",
    "title": "ЗАЧЕМ НЕРВНИЧАТЬ, ЕСЛИ ЕСТЬ ГРАНАТА?! #game #gaming  #fail #юмор #funny #twitch  #прикол #gta #gta6",
    "url": "https://www.youtube.com/shorts/CDJINR50gZQ",
-   "views": 226
+   "views": 227
   },
   "yt:CE0P4uO1-3s": {
    "found_at": "2026-11-26T14:00:40Z",
@@ -46176,7 +46022,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are CRAZY",
    "url": "https://www.youtube.com/shorts/CJGC3_TmczE",
-   "views": 1196
+   "views": 1197
   },
   "yt:CJMgwKdTrWk": {
    "author": "GlitchGround",
@@ -46892,7 +46738,7 @@
    "status": "new",
    "title": "IlloJuan echa en falta COMER en RESTAURANTES en GTA VI #clips #streamer #illojuan",
    "url": "https://www.youtube.com/shorts/CRL5g0WUavs",
-   "views": 2954
+   "views": 2965
   },
   "yt:CRao9Ep9FK8": {
    "author": "Ceelofromnyc",
@@ -47599,14 +47445,14 @@
    "id": "CczgH1fqWEQ",
    "key": "yt:CczgH1fqWEQ",
    "lang": "en",
-   "likes": 169,
+   "likes": 174,
    "platform": "yt",
    "published_at": "2026-12-06T12:45:16Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny moments",
    "url": "https://www.youtube.com/shorts/CczgH1fqWEQ",
-   "views": 4339
+   "views": 4665
   },
   "yt:Cd-Vk3uvfDs": {
    "found_at": "2026-12-05T13:30:42Z",
@@ -47649,7 +47495,7 @@
    "status": "new",
    "title": "GTA 6 Has the FUNNIEST Vehicle Physics! 😂💀 | Traffic Chaos #Shorts #gta6 #traffic #supportme",
    "url": "https://www.youtube.com/shorts/CdDG6mKF2JY",
-   "views": 805
+   "views": 836
   },
   "yt:CdgbC0SBsTM": {
    "author": "Noferta VI",
@@ -47772,13 +47618,6 @@
    "title": "Game❌ Movie✅             #gta6 #gaming #gameplay #walkthrough #love #policechase #gta6policechase",
    "url": "https://www.youtube.com/shorts/CfJ_H1Z6P_I",
    "views": 1653
-  },
-  "yt:CfcPrM0zejM": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "CfcPrM0zejM",
-   "key": "yt:CfcPrM0zejM",
-   "platform": "yt",
-   "status": "rejected"
   },
   "yt:CfdFBTVuOYI": {
    "author": "Clipsforfun",
@@ -47913,7 +47752,7 @@
    "status": "new",
    "title": "Não perca a carga no GTA 6 🚐 (dica do glitch) #shorts #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/CgwXU_w-m04",
-   "views": 1054
+   "views": 1061
   },
   "yt:ChC2bbquuyU": {
    "author": "PierrAlex",
@@ -47956,7 +47795,7 @@
    "status": "new",
    "title": "GTA 6 vs GTA 5 police and wanted stars",
    "url": "https://www.youtube.com/shorts/ChJ5KsTABgU",
-   "views": 5545
+   "views": 5576
   },
   "yt:ChXrTpl3LkY": {
    "found_at": "2026-12-05T15:30:41Z",
@@ -48454,7 +48293,7 @@
    "status": "new",
    "title": "Is This the CRAZIEST NPC in GTA 6?! 🫣🤣 | GTA VI NPC Chaos",
    "url": "https://www.youtube.com/shorts/CpHq1nXUV_k",
-   "views": 3114
+   "views": 3119
   },
   "yt:CpTFwE3mokw": {
    "found_at": "2026-11-23T23:40:40Z",
@@ -48651,7 +48490,7 @@
    "status": "new",
    "title": "GTA 6 IS COOKED(FUNNYMOMENTS) #GTA6 #FUNNYMOMENTS",
    "url": "https://www.youtube.com/shorts/CsRtmlXwmBA",
-   "views": 932
+   "views": 931
   },
   "yt:Ct4MGgO_sWs": {
    "author": "Vice City Expert | GTA 6 Documentaries",
@@ -49144,7 +48983,7 @@
    "status": "new",
    "title": "TGG went diving in GTA 6 while BLEEDING and the shark noticed 💀🦈 #tgg #gta6 #funny",
    "url": "https://www.youtube.com/shorts/D-It89R-6Fs",
-   "views": 1078
+   "views": 1080
   },
   "yt:D083Mqvs7S0": {
    "author": "Beans World",
@@ -49386,7 +49225,7 @@
    "status": "new",
    "title": "GTA 6 funny moments",
    "url": "https://www.youtube.com/shorts/D2sVDNd9Ges",
-   "views": 1068
+   "views": 1067
   },
   "yt:D30PA7fXqas": {
    "found_at": "2026-12-03T20:30:41Z",
@@ -49935,7 +49774,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Thinks It's a Simulation (Self Aware NPC, Part 1) #shorts",
    "url": "https://www.youtube.com/shorts/DCt8kUkyUfw",
-   "views": 1114
+   "views": 1117
   },
   "yt:DCy4dYViTvk": {
    "found_at": "2026-11-23T21:40:41Z",
@@ -50057,7 +49896,7 @@
    "status": "new",
    "title": "GTA 6 NPC’s Can’t Drive😭🤦🏾‍♂️ #shorts #gta6 #gaming",
    "url": "https://www.youtube.com/shorts/DENpWVKZ-6c",
-   "views": 3067
+   "views": 3077
   },
   "yt:DESu0I1wFLQ": {
    "author": "Nabhketu",
@@ -50573,7 +50412,7 @@
    "status": "new",
    "title": "Es innecesario farmar aura #GTA #GTA6 #GTAVI #STREAMER #STREAM #CLIP",
    "url": "https://www.youtube.com/shorts/DMDTIgimYgE",
-   "views": 1199
+   "views": 1195
   },
   "yt:DMHAE8-QaPI": {
    "found_at": "2026-12-05T09:30:50Z",
@@ -50801,7 +50640,7 @@
    "status": "new",
    "title": "Speed Instantly Regretted Entering This House 🤮💀 #ishowspeed #gta6 #funny",
    "url": "https://www.youtube.com/shorts/DQC-BupRc0U",
-   "views": 1664
+   "views": 1661
   },
   "yt:DQTUIenBEBQ": {
    "author": "GTA 6 CLIPZZ",
@@ -51170,7 +51009,7 @@
    "status": "new",
    "title": "Challenge First parking garage stunt🤩 #GTA6 #gtastunts #drift #gtastunt #gta",
    "url": "https://www.youtube.com/shorts/DUsnuODARtc",
-   "views": 24233
+   "views": 24332
   },
   "yt:DUvVaF1FcDE": {
    "author": "GTA VI Kingdom",
@@ -51434,7 +51273,7 @@
    "status": "new",
    "title": "NickEh30 tries to help the cops in GTA 6 and flips his truck 🚓😭",
    "url": "https://www.youtube.com/shorts/DZ6UZCeeIss",
-   "views": 3544
+   "views": 3512
   },
   "yt:DZT51hYyJyM": {
    "found_at": "2026-12-05T00:00:41Z",
@@ -51562,7 +51401,7 @@
    "status": "new",
    "title": "This GTA 6 NPC camped 3 days for his boss's son's stepson",
    "url": "https://www.youtube.com/shorts/DaPLVMG04Ko",
-   "views": 1274
+   "views": 1276
   },
   "yt:DbDdsNequXM": {
    "author": "KyurX",
@@ -51623,7 +51462,7 @@
    "status": "new",
    "title": "GTA 6 Funniest Moments So Far (Part 1) #shorts",
    "url": "https://www.youtube.com/shorts/Dbf1Q81n8Mc",
-   "views": 1049
+   "views": 1050
   },
   "yt:Dbk0VlIy6NM": {
    "author": "the Viral short",
@@ -51749,7 +51588,7 @@
    "status": "new",
    "title": "GTA 6 Jason and Lucia Funny Moment😂🤣#shorts #gta6 #funny",
    "url": "https://www.youtube.com/shorts/DeV7PY614I4",
-   "views": 1528
+   "views": 1541
   },
   "yt:Deaoam9ZRrk": {
    "found_at": "2026-12-03T04:00:41Z",
@@ -52244,7 +52083,7 @@
    "status": "new",
    "title": "GTA 6 SECRET GLITCH UNLOCKS RARE CARS!🤯",
    "url": "https://www.youtube.com/shorts/DlvcyflpPoE",
-   "views": 3892
+   "views": 3915
   },
   "yt:DmCQwDCKDY8": {
    "found_at": "2026-12-03T06:30:44Z",
@@ -52283,14 +52122,14 @@
    "id": "Dmo1aIri8ec",
    "key": "yt:Dmo1aIri8ec",
    "lang": "hi",
-   "likes": 25,
+   "likes": 27,
    "platform": "yt",
    "published_at": "2026-12-06T09:33:28Z",
    "source": "search",
    "status": "new",
    "title": "Surviving 5-star cops in GTA 6 is pure pain. 😤🚓 #GTA6 #Shorts",
    "url": "https://www.youtube.com/shorts/Dmo1aIri8ec",
-   "views": 1843
+   "views": 1886
   },
   "yt:DmsjbPXhJtI": {
    "found_at": "2026-12-01T23:00:43Z",
@@ -52461,7 +52300,7 @@
    "status": "new",
    "title": "Cal & GILFs - GTA VI #shorts #gtavi #gta #gta6 #gaming #viral #clips #letsplay",
    "url": "https://www.youtube.com/shorts/DryuudB3DVw",
-   "views": 70
+   "views": 67
   },
   "yt:Ds0j55uYz84": {
    "author": "4911 SACHIN GAMING",
@@ -52825,7 +52664,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments | #gta #gta6 #gtavi #shorts",
    "url": "https://www.youtube.com/shorts/DxFUiyVzC08",
-   "views": 1310
+   "views": 1311
   },
   "yt:DxHpHmJwFBA": {
    "found_at": "2026-12-04T12:30:40Z",
@@ -53936,14 +53775,14 @@
    "id": "EDV4haI80wo",
    "key": "yt:EDV4haI80wo",
    "lang": "en",
-   "likes": 18,
+   "likes": 19,
    "platform": "yt",
    "published_at": "2026-12-05T03:30:44Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments: GTA 6 Hid a Backyard Wrestling Ring",
    "url": "https://www.youtube.com/shorts/EDV4haI80wo",
-   "views": 997
+   "views": 1015
   },
   "yt:EDcmET_FZO4": {
    "author": "DIFLO",
@@ -55102,7 +54941,7 @@
    "status": "new",
    "title": "GTA 6 NPC Thought He Could Get Away Without Consequences 💀 #shorts",
    "url": "https://www.youtube.com/shorts/EX_L4GBY0RQ",
-   "views": 2862
+   "views": 2867
   },
   "yt:EY28A9kkymQ": {
    "author": "Play With ViNiT",
@@ -55121,24 +54960,6 @@
    "title": "KAI CENAT GOES CRAZY PLAYING GTA 6 😂🔥 | FUNNIEST MOMENTS! #kaicenat  #shorts",
    "url": "https://www.youtube.com/shorts/EY28A9kkymQ",
    "views": 1679
-  },
-  "yt:EYjSs--s8oI": {
-   "author": "Marshall_Pk",
-   "channel_id": "UCbd0ilXvDkbDHSudskI4kvg",
-   "comments": 2,
-   "duration": 15,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "EYjSs--s8oI",
-   "key": "yt:EYjSs--s8oI",
-   "lang": "en",
-   "likes": 5,
-   "platform": "yt",
-   "published_at": "2026-11-22T14:10:10Z",
-   "source": "search",
-   "status": "expired",
-   "title": "GTA 6 glitches #gta #gtavi #gta6 #glitch",
-   "url": "https://www.youtube.com/shorts/EYjSs--s8oI",
-   "views": 1375
   },
   "yt:EZ1u4hU2SLY": {
    "author": "GTA Unclipped",
@@ -55424,7 +55245,7 @@
    "status": "new",
    "title": "🥹 #gta6 #funnymoments #grandtheftauto #gamingdeutsch",
    "url": "https://www.youtube.com/shorts/EbadIWJtI5s",
-   "views": 1578
+   "views": 1574
   },
   "yt:EcGicPiKkh8": {
    "author": "Neon Leonida",
@@ -55492,7 +55313,7 @@
    "status": "new",
    "title": "O erro fatal do RogerioJr no GTA! #gta6 #fail #rogeriojr #gamer #ClipGPT #streamladder",
    "url": "https://www.youtube.com/shorts/EdlY1GHjBjI",
-   "views": 4178
+   "views": 4166
   },
   "yt:Edo-DC99xII": {
    "author": "PlayVora",
@@ -57754,7 +57575,7 @@
    "status": "new",
    "title": "GTA 6 npc do tadallafellas #gta6 #foryou",
    "url": "https://www.youtube.com/shorts/FK1m-pyVzTc",
-   "views": 1596
+   "views": 1600
   },
   "yt:FK99AQAnn8o": {
    "author": "HEXHAN",
@@ -58016,7 +57837,7 @@
    "status": "new",
    "title": "How quickly plans change #gaming #playthrough #gta6 #grandtheftauto6 #gameplay #funnymoments",
    "url": "https://www.youtube.com/shorts/FNrmgG9PpT4",
-   "views": 908
+   "views": 927
   },
   "yt:FNsbBaUpNMQ": {
    "found_at": "2026-11-27T06:30:46Z",
@@ -58125,7 +57946,7 @@
    "status": "new",
    "title": "This Trunk Glitch Copies Your Loot #GTA6 #Shorts #Glitch #Gaming",
    "url": "https://www.youtube.com/shorts/FRhfXgvwZgY",
-   "views": 5271
+   "views": 5277
   },
   "yt:FRi1Wc-pddc": {
    "found_at": "2026-11-25T09:50:42Z",
@@ -58901,7 +58722,7 @@
    "status": "new",
    "title": "#glitch #gta6 #gta #gta6 #gameplay #gta5🌃",
    "url": "https://www.youtube.com/shorts/FakjAAmCAq4",
-   "views": 1103
+   "views": 1104
   },
   "yt:Fb0AegLov8M": {
    "author": "Noob Quest",
@@ -59291,24 +59112,6 @@
    "key": "yt:FjR6Flv1T9w",
    "platform": "yt",
    "status": "rejected"
-  },
-  "yt:FjTj_qmc1RA": {
-   "author": "Koalageddon",
-   "channel_id": "UCnzpdnbwwD-6MXQvSQXSY7w",
-   "comments": 0,
-   "duration": 72,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "FjTj_qmc1RA",
-   "key": "yt:FjTj_qmc1RA",
-   "lang": "en",
-   "likes": 30,
-   "platform": "yt",
-   "published_at": "2026-11-22T13:42:04Z",
-   "source": "search",
-   "status": "expired",
-   "title": "How To Steal ATMs In GTA 6 (Fast & Furious Style) 😱 #gta6 #glitch",
-   "url": "https://www.youtube.com/shorts/FjTj_qmc1RA",
-   "views": 2418
   },
   "yt:FjrJTg4tiXY": {
    "author": "Shadow Fallen",
@@ -60399,7 +60202,7 @@
    "status": "new",
    "title": "FUNNY GTA VI MOMENTS [Pt.1]😂 #gta6 #funnymoments #gta5 #gta  #fyp",
    "url": "https://www.youtube.com/shorts/G1H9MHiQ0YI",
-   "views": 1404
+   "views": 1413
   },
   "yt:G1Ys_mGABKw": {
    "author": "MEAN MACHINE DETAILING ",
@@ -60842,7 +60645,7 @@
    "status": "new",
    "title": "GTA 6 glitch se teen bag bane, paisa hi paisa",
    "url": "https://www.youtube.com/shorts/G8SCOAihk60",
-   "views": 8
+   "views": 9
   },
   "yt:G8VIj_c4Zys": {
    "author": "John Atze",
@@ -60914,7 +60717,7 @@
    "status": "new",
    "title": "Split Up Jason and Lucia to Escape the Cops in GTA 6",
    "url": "https://www.youtube.com/shorts/G9JyPgeHGRk",
-   "views": 21506
+   "views": 21516
   },
   "yt:G9fG2KLrulQ": {
    "found_at": "2026-11-26T02:00:40Z",
@@ -61960,7 +61763,7 @@
    "status": "new",
    "title": "Spreen vs el NPC con «cuello de acero» en GTA 6",
    "url": "https://www.youtube.com/shorts/GUdByxH6T-M",
-   "views": 3022
+   "views": 3026
   },
   "yt:GUgrMzK-VFs": {
    "author": "Buppy Gaming",
@@ -62445,7 +62248,7 @@
    "status": "new",
    "title": "GTA6 Ducky Ambulance Chaos #gta6 #gaming #gta #duckybhai #funnymoments #reaction #gamingshorts",
    "url": "https://www.youtube.com/shorts/Gbr4HfiPLYk",
-   "views": 29
+   "views": 30
   },
   "yt:Gc09kE6uBjU": {
    "author": "CraftAttack",
@@ -63608,7 +63411,7 @@
    "status": "new",
    "title": "I CANT BELIEVE THIS COP DDID THIS 💀 #GTA6 #FUNNYMOMENTS",
    "url": "https://www.youtube.com/shorts/GwbisXx8j9Y",
-   "views": 1543
+   "views": 1553
   },
   "yt:GwfUN4_CRBI": {
    "author": "GTA 6 Chaos",
@@ -63626,7 +63429,7 @@
    "status": "new",
    "title": "This GTA 6 NPC came out of nowhere 🏎️ #shorts",
    "url": "https://www.youtube.com/shorts/GwfUN4_CRBI",
-   "views": 1491
+   "views": 1493
   },
   "yt:GwsPfE5jGOk": {
    "author": "Heyar",
@@ -64282,7 +64085,7 @@
    "status": "new",
    "title": "GTA 6 NPC Accident Physics Are INSANE 💀 #shorts",
    "url": "https://www.youtube.com/shorts/H5pdbriiAwo",
-   "views": 2345
+   "views": 2355
   },
   "yt:H68BUrxpllQ": {
    "author": "Gaming Gupshup",
@@ -64597,7 +64400,7 @@
    "status": "new",
    "title": "GTA 6 | Auto 🚗  Glitch ‼️💯 #gta6 #gta #gtaglitch",
    "url": "https://www.youtube.com/shorts/HDbUNz2iPqs",
-   "views": 953
+   "views": 956
   },
   "yt:HDckuvB3Xgg": {
    "author": "Xzan",
@@ -64647,7 +64450,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Wants To Be Your Training Data 😂 #GTA6 #Shorts",
    "url": "https://www.youtube.com/shorts/HErQ1xjoOjs",
-   "views": 1190
+   "views": 1192
   },
   "yt:HF5nGIrg2Mc": {
    "found_at": "2026-11-23T07:10:40Z",
@@ -64991,7 +64794,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Were NOT Ready for This 😂💀 #gta6 #gaming #shorts",
    "url": "https://www.youtube.com/shorts/HLQeqm6uopo",
-   "views": 1341
+   "views": 1377
   },
   "yt:HLQh9t9KGIo": {
    "author": "Kayqueverso",
@@ -66067,7 +65870,7 @@
    "status": "new",
    "title": "GTA 6 PHYSIK FAIL | GTA #shorts",
    "url": "https://www.youtube.com/shorts/HeCLQ3ZX_W8",
-   "views": 878
+   "views": 879
   },
   "yt:Hez3rZKOBp0": {
    "author": "Seth Charles ",
@@ -66462,7 +66265,7 @@
    "status": "new",
    "title": "GTA 6's New Money Glitch Fills a Whole Car",
    "url": "https://www.youtube.com/shorts/Hl1a7kQAE-0",
-   "views": 925
+   "views": 956
   },
   "yt:HmKADz5nwlQ": {
    "found_at": "2026-12-03T21:00:50Z",
@@ -66573,7 +66376,7 @@
    "status": "new",
    "title": "Did Rockstar really kill GTA 6's first-person glitch?",
    "url": "https://www.youtube.com/shorts/HoJLHMXZRwE",
-   "views": 1734
+   "views": 1728
   },
   "yt:HouDImPKH1Q": {
    "author": "Genesis Gxming",
@@ -66627,7 +66430,7 @@
    "status": "new",
    "title": "Do GTA 6 NPCs Actually Go Home at Night?  #gta6",
    "url": "https://www.youtube.com/shorts/Hpo8ZZoaPcw",
-   "views": 1629
+   "views": 1635
   },
   "yt:Hppn9MZKyd0": {
    "author": "BYPLAYSGTA6",
@@ -66817,7 +66620,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are Wild #shorts",
    "url": "https://www.youtube.com/shorts/Hv4TseNP_RE",
-   "views": 1283
+   "views": 1296
   },
   "yt:HvAfhD6ARBQ": {
    "author": "GameHills",
@@ -66941,7 +66744,7 @@
   "yt:Hxqq6QUoe8c": {
    "author": "IZU GAMER",
    "channel_id": "UCmgL06hZqXM_vXjnLivsfaA",
-   "comments": 2,
+   "comments": 1,
    "duration": 15,
    "found_at": "2026-12-06T09:00:38Z",
    "id": "Hxqq6QUoe8c",
@@ -66954,7 +66757,7 @@
    "status": "new",
    "title": "GTA 6 NPC Fight Gone Too Far 😱🔥 #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/Hxqq6QUoe8c",
-   "views": 1219
+   "views": 1113
   },
   "yt:HxvBK1qZTfo": {
    "author": "Questix Saga Gaming",
@@ -67054,7 +66857,7 @@
    "status": "new",
    "title": "GTA 6 STASH BAG DUPLICATION GLITCH! (STILL WORKS!)  #gta6 #gtaglitch #gta6 #vicecity  #leonida",
    "url": "https://www.youtube.com/shorts/HzwHTksui18",
-   "views": 1211
+   "views": 1206
   },
   "yt:I-Biy53KxK4": {
    "found_at": "2026-11-23T21:40:41Z",
@@ -67453,20 +67256,20 @@
   "yt:I69Tw8aOd20": {
    "author": "GTA Universe Clips",
    "channel_id": "UCLnZJdp6kBkdI7cCjf4V6yg",
-   "comments": 0,
+   "comments": 1,
    "duration": 31,
    "found_at": "2026-12-06T14:30:38Z",
    "id": "I69Tw8aOd20",
    "key": "yt:I69Tw8aOd20",
    "lang": "hi",
-   "likes": 14,
+   "likes": 16,
    "platform": "yt",
    "published_at": "2026-12-06T14:10:33Z",
    "source": "search",
    "status": "new",
    "title": "Gaya Tha Toh Bina Bataaye? 😂💀 | GTA 6 Funny Moments #shorts #shortsfeed  #gta6 #gta #gaming",
    "url": "https://www.youtube.com/shorts/I69Tw8aOd20",
-   "views": 833
+   "views": 849
   },
   "yt:I75s37oTMkw": {
    "found_at": "2026-11-27T15:00:44Z",
@@ -67869,7 +67672,7 @@
    "platform": "yt",
    "published_at": "2026-12-04T16:45:30Z",
    "source": "search",
-   "status": "new",
+   "status": "expired",
    "title": "This GTA 6 NPC Turns Into the Red Hulk 😱",
    "url": "https://www.youtube.com/shorts/IG3Wnpnj4Uk",
    "views": 1698
@@ -68072,14 +67875,14 @@
    "id": "IJqu8KiojZg",
    "key": "yt:IJqu8KiojZg",
    "lang": "en",
-   "likes": 4,
+   "likes": 5,
    "platform": "yt",
    "published_at": "2026-12-04T20:30:03Z",
    "source": "search",
    "status": "new",
    "title": "Grand Theft Auto VI - Chapter 1 Pipework - GTA 6 Clips",
    "url": "https://www.youtube.com/shorts/IJqu8KiojZg",
-   "views": 208
+   "views": 228
   },
   "yt:IKpNpsxYvH4": {
    "found_at": "2026-11-23T12:40:42Z",
@@ -68509,7 +68312,7 @@
    "status": "new",
    "title": "JASON JUST BROKE LUCIA'S FACE! 😂💀 | GTA 6 FUNNY MOMENT",
    "url": "https://www.youtube.com/shorts/IT969DZw858",
-   "views": 498
+   "views": 507
   },
   "yt:ITWRXZAjXkw": {
    "author": "Lolz-ima_bot",
@@ -69393,7 +69196,7 @@
    "status": "new",
    "title": "Bro did that STUNT in one go! 🤯 #Pilat #gta6",
    "url": "https://www.youtube.com/shorts/Igzgpj3Dpe4",
-   "views": 31908
+   "views": 31906
   },
   "yt:Ih-75CLvU_c": {
    "found_at": "2026-11-26T15:30:51Z",
@@ -69927,7 +69730,7 @@
    "status": "new",
    "title": "GLITCH pra ROUBAR os carros TRANCADOS das corridas no GTA 6 🏁🔥 #shorts",
    "url": "https://www.youtube.com/shorts/Isyl4-xqG5o",
-   "views": 2210
+   "views": 2213
   },
   "yt:It7RLD0EBVg": {
    "found_at": "2026-11-25T02:20:41Z",
@@ -70310,7 +70113,7 @@
    "status": "new",
    "title": "Rockstar Deleted GTA 6's Easiest Money Glitch (But Forgot a Better One)",
    "url": "https://www.youtube.com/shorts/J09VfaY1v-Y",
-   "views": 1704
+   "views": 1703
   },
   "yt:J0YjSh6Hvu0": {
    "found_at": "2026-11-28T20:30:39Z",
@@ -70914,7 +70717,7 @@
    "status": "new",
    "title": "WHERE IS DONNY!!? GTA 6 #gta6 #gtaiv #funnymoments",
    "url": "https://www.youtube.com/shorts/JBR34xfeVQs",
-   "views": 1071
+   "views": 1072
   },
   "yt:JBTgpydHvrM": {
    "found_at": "2026-11-28T16:00:45Z",
@@ -71010,7 +70813,7 @@
    "status": "new",
    "title": "🔥 The funniest GTA 6 clip you need to see 😂",
    "url": "https://www.youtube.com/shorts/JDYgwgyK0fE",
-   "views": 102
+   "views": 104
   },
   "yt:JDaxf-Cyxvg": {
    "author": "GTA BOSS",
@@ -71071,7 +70874,7 @@
    "status": "new",
    "title": "GTA 6 NPC is so Random ! #rockstargames #gta6",
    "url": "https://www.youtube.com/shorts/JFX7RoxYQYg",
-   "views": 1342
+   "views": 1343
   },
   "yt:JGEetuHEk6I": {
    "found_at": "2026-12-01T21:00:43Z",
@@ -71417,7 +71220,7 @@
    "status": "new",
    "title": "GTA6 FUNNY MOMENTS PT4 #gta6 #vicecity #funny #explore #shorts #youtubeshorts #foryou #fyp",
    "url": "https://www.youtube.com/shorts/JLYEbpLmYE4",
-   "views": 1729
+   "views": 1764
   },
   "yt:JM4ADMT5Qyw": {
    "found_at": "2026-11-29T02:30:38Z",
@@ -71496,7 +71299,7 @@
    "status": "new",
    "title": "This GTA 6 NPC lost his mind over a bike 🚲 #shorts",
    "url": "https://www.youtube.com/shorts/JMtBdV6nOOI",
-   "views": 1192
+   "views": 1182
   },
   "yt:JN2xQCV3Ais": {
    "author": "Clip Mania",
@@ -71568,7 +71371,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Keep Wrestling With Jason Over His Gun!",
    "url": "https://www.youtube.com/shorts/JNvKGwe8WjY",
-   "views": 1816
+   "views": 1818
   },
   "yt:JO6mtr9qNww": {
    "found_at": "2026-12-04T21:30:44Z",
@@ -71969,7 +71772,7 @@
    "status": "new",
    "title": "Esta NPC salió rezongona 💅😅  #gta6 #gta #humor",
    "url": "https://www.youtube.com/shorts/JVlsPzM4yic",
-   "views": 2529
+   "views": 2652
   },
   "yt:JW0sRyOnTTw": {
    "found_at": "2026-12-02T22:00:48Z",
@@ -72614,7 +72417,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: The Killer Clown Is Real? #shorts",
    "url": "https://www.youtube.com/shorts/JeA5Od7tiPM",
-   "views": 775
+   "views": 810
   },
   "yt:Jf5-MEBwHFw": {
    "author": "ViceCityMinute",
@@ -73312,7 +73115,7 @@
    "status": "new",
    "title": "POV: Checking Your $120,000 Savings Mid-Police Chase | GTA 6",
    "url": "https://www.youtube.com/shorts/JpE1Jb8ALF8",
-   "views": 2889
+   "views": 2958
   },
   "yt:JpOnt2Gp2wo": {
    "author": "Vice Nights",
@@ -73501,7 +73304,7 @@
    "status": "new",
    "title": "Money GLITCH [GTA 6]🔥Infinite Money🤑",
    "url": "https://www.youtube.com/shorts/JrEcrrlh430",
-   "views": 1819
+   "views": 1828
   },
   "yt:JrFuGTdohqE": {
    "found_at": "2026-11-30T17:00:41Z",
@@ -74238,7 +74041,7 @@
    "status": "new",
    "title": "GTA 6's New Update Fixed 100+ Bugs. These Are the Weirdest 🎮",
    "url": "https://www.youtube.com/shorts/K2Vysi7WiuA",
-   "views": 1309
+   "views": 1308
   },
   "yt:K2a7sConQY0": {
    "author": "Brunelviss Gaming ES",
@@ -74695,7 +74498,7 @@
    "status": "new",
    "title": "GTA 6 Clipping for Beginners: Your First Clip, Step by Step #shorts",
    "url": "https://www.youtube.com/shorts/K7e9m5CSz-4",
-   "views": 69
+   "views": 73
   },
   "yt:K8BiJJZH9Tg": {
    "author": "G6 GAMING YT",
@@ -74889,7 +74692,7 @@
    "status": "new",
    "title": "¡El mejor conductor de GTA VI! (O no) #gtavi #nachoyguille #fail #gamingclips #Clip",
    "url": "https://www.youtube.com/shorts/KAdqgoPXsUQ",
-   "views": 1094
+   "views": 1091
   },
   "yt:KB96KNrzTfQ": {
    "author": "FROGNINJA2x",
@@ -75835,24 +75638,6 @@
    "url": "https://www.youtube.com/shorts/KR6DkBr6FCU",
    "views": 3805
   },
-  "yt:KRDKiikbNko": {
-   "author": "Ajax ",
-   "channel_id": "UCr20SAfBz0v5BtHo3CbbHaQ",
-   "comments": 0,
-   "duration": 12,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "KRDKiikbNko",
-   "key": "yt:KRDKiikbNko",
-   "lang": "en",
-   "likes": 19,
-   "platform": "yt",
-   "published_at": "2026-11-22T14:53:11Z",
-   "source": "search",
-   "status": "expired",
-   "title": "🤣FOUND GLITCH IN GTA 6! @TheBoLTSnipers #gta6 #gta6clips #glitch #gaming #ps5",
-   "url": "https://www.youtube.com/shorts/KRDKiikbNko",
-   "views": 1761
-  },
   "yt:KRMCHjHsOKM": {
    "found_at": "2026-11-28T22:00:44Z",
    "id": "KRMCHjHsOKM",
@@ -75901,7 +75686,7 @@
    "status": "new",
    "title": "One in a million GTA 6 clip #gta6 #viral",
    "url": "https://www.youtube.com/shorts/KSAYsywOCtI",
-   "views": 1351
+   "views": 1355
   },
   "yt:KSJThxbVlCI": {
    "author": "Vice City Moments",
@@ -76432,7 +76217,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: She Robbed a Store, Then Hid in a Truck 😂 | Place Beyond the Pines",
    "url": "https://www.youtube.com/shorts/KdUhcdtP5S0",
-   "views": 822
+   "views": 824
   },
   "yt:Kdih1ZVoLOA": {
    "author": "LeoXpro",
@@ -77083,7 +76868,7 @@
    "status": "new",
    "title": "GTA 6 : NPC's are too realistic ! #gta6 #funny #gaming",
    "url": "https://www.youtube.com/shorts/KtijD0doWWc",
-   "views": 1313
+   "views": 1309
   },
   "yt:KtmR5Use8hE": {
    "found_at": "2026-11-25T14:50:41Z",
@@ -77907,14 +77692,14 @@
    "id": "LAzH9_10u8M",
    "key": "yt:LAzH9_10u8M",
    "lang": "en",
-   "likes": 5,
+   "likes": 6,
    "platform": "yt",
    "published_at": "2026-12-06T15:00:06Z",
    "source": "search",
    "status": "new",
    "title": "pretty cool trick #gta #gta6 #glitch",
    "url": "https://www.youtube.com/shorts/LAzH9_10u8M",
-   "views": 444
+   "views": 521
   },
   "yt:LB-3pPe06nA": {
    "found_at": "2026-11-23T19:10:49Z",
@@ -78007,7 +77792,7 @@
    "status": "new",
    "title": "GTA 6 FUNNY MOMENTS",
    "url": "https://www.youtube.com/shorts/LDh50PivZIs",
-   "views": 1239
+   "views": 1237
   },
   "yt:LDi0-GzIdMk": {
    "author": "SixVerse",
@@ -79130,7 +78915,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Have WAY Too Much Main Character Energy 😭 #gta6",
    "url": "https://www.youtube.com/shorts/LWASUgmZKi0",
-   "views": 1143
+   "views": 1140
   },
   "yt:LWOywBXYvSg": {
    "author": "DXR GAMING ",
@@ -79777,14 +79562,14 @@
    "id": "LgRIY17mrTs",
    "key": "yt:LgRIY17mrTs",
    "lang": "pt",
-   "likes": 5,
+   "likes": 4,
    "platform": "yt",
    "published_at": "2026-12-05T21:00:08Z",
    "source": "search",
    "status": "new",
    "title": "O glitch de dinheiro MAIS FÁCIL do GTA 6 ainda funciona 💰 #shorts",
    "url": "https://www.youtube.com/shorts/LgRIY17mrTs",
-   "views": 97
+   "views": 92
   },
   "yt:LgdLrO0XtE4": {
    "author": "Neon Fox Clips",
@@ -79990,20 +79775,20 @@
   "yt:Lkds61MeRcs": {
    "author": "FoxFlex Gaming ",
    "channel_id": "UCJ8hgHgRXcgmQXmwXEjVxsQ",
-   "comments": 6,
+   "comments": 7,
    "duration": 41,
    "found_at": "2026-12-06T15:30:50Z",
    "id": "Lkds61MeRcs",
    "key": "yt:Lkds61MeRcs",
    "lang": "en",
-   "likes": 171,
+   "likes": 174,
    "platform": "yt",
    "published_at": "2026-12-05T16:19:58Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 vs Forza Horizon 5 🚆 Stunt Jump Physics Test! 😱🔥 #gta6 #forzahorizon5 #gaming",
    "url": "https://www.youtube.com/shorts/Lkds61MeRcs",
-   "views": 9595
+   "views": 9664
   },
   "yt:LkpmkPbVDCc": {
    "author": "Chat Clipped It",
@@ -80084,7 +79869,7 @@
    "status": "new",
    "title": "GTA 6 NPC Reactions When You Throw Stuff at Them 🏀💀",
    "url": "https://www.youtube.com/shorts/LmreboW3ll4",
-   "views": 1028
+   "views": 1027
   },
   "yt:Ln-BJmXMb9w": {
    "author": "GTA Evolution Lab",
@@ -80138,7 +79923,7 @@
    "status": "new",
    "title": "GTA 6 Infinite Money Glitch #xenovinus #xeno #gta6 #rockstar #gamer #streamer #shorts #fyp",
    "url": "https://www.youtube.com/shorts/Lnsbpcczgb0",
-   "views": 1147
+   "views": 1155
   },
   "yt:Lp5-0PNNb8s": {
    "author": "Banzaiii",
@@ -80188,7 +79973,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Thinks He's the ALPHA MALE",
    "url": "https://www.youtube.com/shorts/LqGpAv_0MaM",
-   "views": 869
+   "views": 914
   },
   "yt:LqH8u_9X06E": {
    "author": "GAGA Gaming ",
@@ -81257,7 +81042,7 @@
    "status": "new",
    "title": "Glitch GTA 6 – Déshabiller Jason à 100 %",
    "url": "https://www.youtube.com/shorts/M8crjXGjiK8",
-   "views": 6939
+   "views": 6989
   },
   "yt:M8pWfwYCE6M": {
    "author": "The Game Directive",
@@ -82347,7 +82132,7 @@
    "status": "new",
    "title": "GATOR GOT MIA! lol 🤣 #gta6 #funny #moments",
    "url": "https://www.youtube.com/shorts/MRbxwNLXYuo",
-   "views": 1891
+   "views": 1896
   },
   "yt:MRkMl8MHzlE": {
    "found_at": "2026-11-25T14:50:41Z",
@@ -82921,7 +82706,7 @@
    "status": "new",
    "title": "THIS GTA 6 CLIP DESERVES MILLIONS OF VIEWS!",
    "url": "https://www.youtube.com/shorts/Mc8xRrPr814",
-   "views": 1573
+   "views": 1584
   },
   "yt:McPPn8ecljw": {
    "found_at": "2026-12-02T21:30:41Z",
@@ -84861,14 +84646,14 @@
    "id": "NFEAmF_U9aU",
    "key": "yt:NFEAmF_U9aU",
    "lang": "ru",
-   "likes": 8,
+   "likes": 7,
    "platform": "yt",
    "published_at": "2026-12-06T11:00:36Z",
    "source": "search",
    "status": "new",
    "title": "мишка съел всех #gta6 #гта6 #прикол",
    "url": "https://www.youtube.com/shorts/NFEAmF_U9aU",
-   "views": 386
+   "views": 415
   },
   "yt:NFL1yBRUQ1A": {
    "author": "GTA6_Story",
@@ -85301,7 +85086,7 @@
    "status": "new",
    "title": "How to steal any custom meet car in GTA 6 (glitch) #gta6",
    "url": "https://www.youtube.com/shorts/NNwnhBDYb8M",
-   "views": 1277
+   "views": 1275
   },
   "yt:NNzEuPtXt7Y": {
    "author": "Heist Radar",
@@ -85319,7 +85104,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Knows He's Living in a Simulation! #gta6 #gta6secrets #gta6eastereggs",
    "url": "https://www.youtube.com/shorts/NNzEuPtXt7Y",
-   "views": 13909
+   "views": 13949
   },
   "yt:NO2Sk8NGNbQ": {
    "author": "Vice City Vault",
@@ -85943,13 +85728,6 @@
    "url": "https://www.youtube.com/shorts/NWz6viA3lfs",
    "views": 21
   },
-  "yt:NXXkDMdgxG4": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "NXXkDMdgxG4",
-   "key": "yt:NXXkDMdgxG4",
-   "platform": "yt",
-   "status": "rejected"
-  },
   "yt:NYe_-vvI9M8": {
    "author": "A7TY5-01",
    "channel_id": "UCd7rVkrR4rvEdvB1qU5EmQw",
@@ -85991,7 +85769,7 @@
    "status": "new",
    "title": "This has to be the most disrespectful GTa 6 NPC😅 #gtasanandreas #gtaworld #gtaonline #gtavpc #gta6",
    "url": "https://www.youtube.com/shorts/NYlyW5b8_PI",
-   "views": 4836
+   "views": 4829
   },
   "yt:NZB5dXzglJ0": {
    "author": "Puro Chisme Gamer",
@@ -86009,7 +85787,7 @@
    "status": "new",
    "title": "¿Coche invisible en GTA 6? El clip que divide a todos #shorts",
    "url": "https://www.youtube.com/shorts/NZB5dXzglJ0",
-   "views": 1082
+   "views": 1083
   },
   "yt:NZHHTKdXuw8": {
    "found_at": "2026-12-03T08:00:40Z",
@@ -86095,14 +85873,14 @@
    "id": "N_7TpCxWouk",
    "key": "yt:N_7TpCxWouk",
    "lang": "en",
-   "likes": 54,
+   "likes": 55,
    "platform": "yt",
    "published_at": "2026-12-05T18:00:03Z",
    "source": "search",
    "status": "new",
    "title": "This GTA 6 Glitch Lets Lucia ESCAPE PRISON",
    "url": "https://www.youtube.com/shorts/N_7TpCxWouk",
-   "views": 4038
+   "views": 4039
   },
   "yt:N_fJEDcbWn4": {
    "author": "mrvice",
@@ -86184,7 +85962,7 @@
    "status": "new",
    "title": "GTA 6 INFINITE MONEY GLITCH! 💰🔥 Duffle Bag Trick ! #gta #glitch #rich",
    "url": "https://www.youtube.com/shorts/NbHIZoWdcNk",
-   "views": 1
+   "views": 2
   },
   "yt:NbHL8r1myOo": {
    "author": "GTA6ClipsRecord",
@@ -86324,7 +86102,7 @@
    "status": "new",
    "title": "GTA 6 NPCs really fight back like this?! 💀 #grandtheftautovi #gta6npc #shorts",
    "url": "https://www.youtube.com/shorts/NdQ9HtDadeY",
-   "views": 1243
+   "views": 1274
   },
   "yt:Ndkfz3yfuEA": {
    "author": "SriM_Gaming",
@@ -86342,7 +86120,7 @@
    "status": "new",
    "title": "GTA 6 la முதலை 🐊  kitta சிக்கிட்டேன்! Funny Moment 😂 #gta6 #gtavi #tamilgaming",
    "url": "https://www.youtube.com/shorts/Ndkfz3yfuEA",
-   "views": 1320
+   "views": 1321
   },
   "yt:Ndm8iyYV0sM": {
    "author": "Only Om Live",
@@ -86845,7 +86623,7 @@
    "status": "new",
    "title": "GTA 5 vs GTA 6 NPC 😱 #shorts #gta6",
    "url": "https://www.youtube.com/shorts/NmQIrWH3log",
-   "views": 1907
+   "views": 1915
   },
   "yt:NmatNPp8xjk": {
    "found_at": "2026-11-27T19:30:41Z",
@@ -86999,7 +86777,7 @@
    "status": "new",
    "title": "GTA 6 NPC no joke #shortvideo #gta6",
    "url": "https://www.youtube.com/shorts/No0C9kSmg2k",
-   "views": 1842
+   "views": 1855
   },
   "yt:NoFY67Ck4Ug": {
    "author": "F50 MEDIA",
@@ -87175,14 +86953,14 @@
    "id": "NsxC0oXQpQg",
    "key": "yt:NsxC0oXQpQg",
    "lang": "en",
-   "likes": 320,
+   "likes": 322,
    "platform": "yt",
    "published_at": "2026-12-05T17:00:22Z",
    "source": "search",
    "status": "new",
    "title": "Did Jason Just Clip Through Lucia? #gta6 #gtavi #gta #vicecity #shorts",
    "url": "https://www.youtube.com/shorts/NsxC0oXQpQg",
-   "views": 39477
+   "views": 39691
   },
   "yt:Nt7jw7ee8Hw": {
    "author": "OzyKlips",
@@ -87336,7 +87114,7 @@
    "status": "new",
    "title": "How to Keep a Locked Race Car in GTA 6 (Glitch) 🏁",
    "url": "https://www.youtube.com/shorts/Nw5kYhvOMqs",
-   "views": 794
+   "views": 814
   },
   "yt:NwTzQinvp2w": {
    "author": "Invisible Bakten ",
@@ -87889,7 +87667,7 @@
    "status": "new",
    "title": "Rockstar is EVIL for this☹️😭 #gaming #gta #gta6 #shorts #funnymoments #clips",
    "url": "https://www.youtube.com/shorts/O7TKnRlOwSQ",
-   "views": 15799
+   "views": 15762
   },
   "yt:O7x-NAyMKrc": {
    "found_at": "2026-11-29T20:30:44Z",
@@ -88214,7 +87992,7 @@
    "status": "new",
    "title": "GTA 6 NPC FIGHT",
    "url": "https://www.youtube.com/shorts/OCrjOPBo1Dw",
-   "views": 1257
+   "views": 1259
   },
   "yt:ODrwxbipoiU": {
    "author": "ChatimanT",
@@ -88732,7 +88510,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Knew He Was Being Followed 😳 @FoltynFamily",
    "url": "https://www.youtube.com/shorts/ONaaCdgx0dc",
-   "views": 1416
+   "views": 1459
   },
   "yt:OOLmbHzHkBE": {
    "found_at": "2026-12-05T14:30:41Z",
@@ -88794,13 +88572,6 @@
    "title": "PEGGY LOST HER MIND! 😂💀 | GTA 6 FUNNY MOMENTS #shorts #gta6 #gta #gamingshorts #gaming #gtav #games",
    "url": "https://www.youtube.com/shorts/OPvZNPkqmG8",
    "views": 310
-  },
-  "yt:OQRNdt-sidw": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "OQRNdt-sidw",
-   "key": "yt:OQRNdt-sidw",
-   "platform": "yt",
-   "status": "rejected"
   },
   "yt:OQrS0s-BTqY": {
    "found_at": "2026-11-28T20:00:39Z",
@@ -89764,7 +89535,7 @@
   "yt:Oh8NwCMyNwg": {
    "author": "Luts gamer",
    "channel_id": "UCs3RNun4ctS_T2xJMZDoZvw",
-   "comments": 2,
+   "comments": 3,
    "duration": 39,
    "found_at": "2026-12-06T11:30:40Z",
    "id": "Oh8NwCMyNwg",
@@ -89777,7 +89548,7 @@
    "status": "new",
    "title": "Why do NPCs ignore me when I steal money in GTA 6 #shorts #gta #gta5 #gaming #gtashorts",
    "url": "https://www.youtube.com/shorts/Oh8NwCMyNwg",
-   "views": 6274
+   "views": 6688
   },
   "yt:OhgmvInKy-o": {
    "author": "vice city daily",
@@ -90391,7 +90162,7 @@
    "status": "new",
    "title": "O melhor carro do GTA 6 de graça (sem glitch)",
    "url": "https://www.youtube.com/shorts/OsYEePFvAzA",
-   "views": 1078
+   "views": 1080
   },
   "yt:Osa6Ggag1lQ": {
    "found_at": "2026-11-30T04:00:39Z",
@@ -90527,7 +90298,7 @@
    "status": "new",
    "title": "Why Did The Last Pilot Quit? | GTA 6 NPC Stories #2",
    "url": "https://www.youtube.com/shorts/OuPVKijIMUQ",
-   "views": 1286
+   "views": 1287
   },
   "yt:OuaZb7XvylA": {
    "author": "VYCEZON",
@@ -91485,7 +91256,7 @@
    "status": "new",
    "title": "GTA 6 NPC's are TOO Realistic..",
    "url": "https://www.youtube.com/shorts/PAf9z9t3408",
-   "views": 1229
+   "views": 1223
   },
   "yt:PAhkPvrUe00": {
    "author": "IZU GAMER",
@@ -92385,7 +92156,7 @@
    "status": "new",
    "title": "Une note sur 10 ⁉️ #gta6 #stunt #shorts #fyp #viral",
    "url": "https://www.youtube.com/shorts/PNNuIlohtuQ",
-   "views": 2885
+   "views": 2887
   },
   "yt:PNV_9Y__3fQ": {
    "found_at": "2026-12-02T16:00:48Z",
@@ -92556,7 +92327,7 @@
    "status": "new",
    "title": "The invisible helicopter glitch is broken😭 #gta #gaming #gta6 #glitches",
    "url": "https://www.youtube.com/shorts/PPui4WW5c5g",
-   "views": 1367
+   "views": 1368
   },
   "yt:PPvamsguqkA": {
    "author": "AvatarEli",
@@ -92736,7 +92507,7 @@
    "status": "new",
    "title": "este npc de GTA 6 es INMORTAL!",
    "url": "https://www.youtube.com/shorts/PT4XTzZZaUY",
-   "views": 1096
+   "views": 1094
   },
   "yt:PTXO8c7c_bY": {
    "author": "Crit Clips",
@@ -92967,7 +92738,7 @@
    "status": "new",
    "title": "GTA 6 birds aren’t real. #shorts #gta6 #funnymoments",
    "url": "https://www.youtube.com/shorts/PWK4XpyoqEk",
-   "views": 1035
+   "views": 1034
   },
   "yt:PWmfcgoE5W8": {
    "found_at": "2026-11-26T05:00:40Z",
@@ -93417,7 +93188,7 @@
    "status": "new",
    "title": "Absolute skydiving fail!!! #gta #gta6",
    "url": "https://www.youtube.com/shorts/Peo461D5NSo",
-   "views": 2249
+   "views": 2250
   },
   "yt:PfGo_wUYma0": {
    "found_at": "2026-11-30T19:00:55Z",
@@ -93896,7 +93667,7 @@
    "status": "new",
    "title": "CAÇANDO E TENTANDO ELIMINAR O NPC IMORTAL DO GTA 6!! #gta6  #grandtheftauto #shorts",
    "url": "https://www.youtube.com/shorts/PnoP6gYoswg",
-   "views": 2001
+   "views": 2016
   },
   "yt:PoOKsD8fx24": {
    "author": "The GTA VI Chronicles",
@@ -94129,14 +93900,14 @@
    "id": "PsnL_Ehh0_g",
    "key": "yt:PsnL_Ehh0_g",
    "lang": "en",
-   "likes": 53,
+   "likes": 54,
    "platform": "yt",
    "published_at": "2026-12-05T22:41:10Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 NPC has a Florida Woman Moment",
    "url": "https://www.youtube.com/shorts/PsnL_Ehh0_g",
-   "views": 1335
+   "views": 1348
   },
   "yt:PtR-vogo0V4": {
    "found_at": "2026-11-28T22:30:39Z",
@@ -94708,14 +94479,14 @@
    "id": "Q4CemPdRjK0",
    "key": "yt:Q4CemPdRjK0",
    "lang": "hi",
-   "likes": 20,
+   "likes": 21,
    "platform": "yt",
    "published_at": "2026-12-05T12:45:31Z",
    "source": "search",
    "status": "new",
    "title": "Can You Put NPC Bodies in a Car Trunk in GTA 6? 💀",
    "url": "https://www.youtube.com/shorts/Q4CemPdRjK0",
-   "views": 1157
+   "views": 1171
   },
   "yt:Q4GKVHN2X-k": {
    "author": "Ranking Show",
@@ -95836,7 +95607,7 @@
    "status": "new",
    "title": "Gangnam style Trend | VICE CITY | GTA 6 GAMEPLAY #shorts #viral",
    "url": "https://www.youtube.com/shorts/QL7PoKSBl-s",
-   "views": 215711
+   "views": 215718
   },
   "yt:QLDamIRiQ_8": {
    "found_at": "2026-12-02T16:00:48Z",
@@ -96367,7 +96138,7 @@
    "status": "new",
    "title": "This GTA 6 NPC thinks he's being hunted 😳 #Shorts",
    "url": "https://www.youtube.com/shorts/QTvS4ghQvhk",
-   "views": 1189
+   "views": 1185
   },
   "yt:QTxueTeKkLY": {
    "author": "buycheapkeys",
@@ -96849,7 +96620,7 @@
    "status": "new",
    "title": "This guy was such a karen 😭😮‍💨 #gta #gta6 #funny #moments #viral #clips #shorts #tiktok #trending",
    "url": "https://www.youtube.com/shorts/QcsNWSzuU1M",
-   "views": 1131
+   "views": 1135
   },
   "yt:QcxeHQvDd_o": {
    "author": "TOD GAMERZ YT",
@@ -97769,7 +97540,7 @@
    "status": "new",
    "title": "MissMikkaa GTA 6 clip #Shorts",
    "url": "https://www.youtube.com/shorts/Qs8tXPkGl-4",
-   "views": 2298
+   "views": 2287
   },
   "yt:QsVegOJPR68": {
    "author": "Sago",
@@ -97787,7 +97558,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are NOT Safe From This Guy 💀🏀",
    "url": "https://www.youtube.com/shorts/QsVegOJPR68",
-   "views": 479
+   "views": 518
   },
   "yt:QsVrIC1F9Ao": {
    "author": "WeDemisLive",
@@ -98090,7 +97861,7 @@
    "status": "new",
    "title": "GTA 6 STUNT FAILED ❌️@RockstarGames #viral #viralvideo #viralshorts #gta6 #viralshort",
    "url": "https://www.youtube.com/shorts/QxSm-rQk5f4",
-   "views": 4394
+   "views": 4425
   },
   "yt:QxVvdIXGGlI": {
    "author": "Sam & Bob",
@@ -98423,7 +98194,7 @@
    "status": "new",
    "title": "Bug Compilation 21 ! #gta #gta6 #bug #glitch",
    "url": "https://www.youtube.com/shorts/R2nFHKDiHfM",
-   "views": 246
+   "views": 242
   },
   "yt:R2upME3V2Jw": {
    "found_at": "2026-11-24T09:20:41Z",
@@ -98748,7 +98519,7 @@
    "status": "new",
    "title": "Bag glitch - double the money in GTA6😜",
    "url": "https://www.youtube.com/shorts/RAOjpbcpuV4",
-   "views": 1813
+   "views": 1859
   },
   "yt:RAlPGfg6mfs": {
    "author": "kaden wilson",
@@ -98862,7 +98633,7 @@
    "status": "new",
    "title": "GTA 6 Trunk Armor Bug Still Not Fixed 🛡️ #gta6",
    "url": "https://www.youtube.com/shorts/RCUqrBgXyWA",
-   "views": 1026
+   "views": 1024
   },
   "yt:RCd7Fnlr_No": {
    "author": "Генерал Суета",
@@ -99093,14 +98864,14 @@
    "id": "RGnK4x5ppBk",
    "key": "yt:RGnK4x5ppBk",
    "lang": "ta",
-   "likes": 1368,
+   "likes": 1370,
    "platform": "yt",
    "published_at": "2026-12-05T05:30:24Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Crocodile Curry FAIL 😂 | முதலை எஸ்கேப்! #GTA6Tamil😂🐊 #GTA6 #Shorts #GTA6 #GTA6Tamil",
    "url": "https://www.youtube.com/shorts/RGnK4x5ppBk",
-   "views": 17719
+   "views": 17743
   },
   "yt:RGxSx0H2loI": {
    "author": "TDTHEGAMER",
@@ -99327,7 +99098,7 @@
    "status": "new",
    "title": "How to deal with protesters in GTA 6! #gta #gaming #grandtheftauto #funny #funnyvideo",
    "url": "https://www.youtube.com/shorts/RKRpd8Xp3Aw",
-   "views": 3
+   "views": 4
   },
   "yt:RKgjB98pIPg": {
    "author": "NOCLIP ONE",
@@ -99711,7 +99482,7 @@
    "status": "new",
    "title": "GTA 6 Glitch That Broke The Internet 😱🎮 #shorts",
    "url": "https://www.youtube.com/shorts/RQihkAv49a8",
-   "views": 777
+   "views": 800
   },
   "yt:RQmXiuCa1Ew": {
    "author": "VAIK OP",
@@ -100147,7 +99918,7 @@
    "status": "new",
    "title": "Where does a random NPC go in GTA 6? 👀",
    "url": "https://www.youtube.com/shorts/RY4tR3U1dCo",
-   "views": 1342
+   "views": 1345
   },
   "yt:RY9DuCCSJzY": {
    "author": "MR.B WANTED",
@@ -100723,7 +100494,7 @@
    "status": "new",
    "title": "Where to find the Thrax in GTA 6 (no glitch)",
    "url": "https://www.youtube.com/shorts/RhRqFeTjoEY",
-   "views": 942
+   "views": 944
   },
   "yt:RhfgacZDyIk": {
    "author": "HatersKryptonite",
@@ -100809,7 +100580,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Scammed Me! 💀🚗 #shorts #gta6",
    "url": "https://www.youtube.com/shorts/RjB4hfMrivQ",
-   "views": 1290
+   "views": 1285
   },
   "yt:RjHGuZP5TkE": {
    "found_at": "2026-12-01T23:00:43Z",
@@ -103422,7 +103193,7 @@
    "platform": "yt",
    "published_at": "2026-12-04T16:50:11Z",
    "source": "search",
-   "status": "new",
+   "status": "expired",
    "title": "GTA 6 Insane Clips You Need to See | foltyn",
    "url": "https://www.youtube.com/shorts/S_Oh7WreL1Y",
    "views": 1289
@@ -103865,7 +103636,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Protesting With Signs Is Crazy AF #gta6 #grandtheftauto6 #gaming",
    "url": "https://www.youtube.com/shorts/Sf7GUUleus8",
-   "views": 1052
+   "views": 1053
   },
   "yt:SfUJSy6eaBQ": {
    "found_at": "2026-12-03T17:00:45Z",
@@ -104044,14 +103815,14 @@
    "id": "SkI_xAePtCk",
    "key": "yt:SkI_xAePtCk",
    "lang": "en",
-   "likes": 85,
+   "likes": 87,
    "platform": "yt",
    "published_at": "2026-12-05T16:00:05Z",
    "source": "search",
    "status": "new",
    "title": "This GTA 6 Money Glitch Survived the Patch #GTA6",
    "url": "https://www.youtube.com/shorts/SkI_xAePtCk",
-   "views": 2540
+   "views": 2552
   },
   "yt:SkJlB3aL0zw": {
    "author": "Alex2x",
@@ -104558,14 +104329,14 @@
    "id": "Suo0a1y6o_I",
    "key": "yt:Suo0a1y6o_I",
    "lang": "en",
-   "likes": 80,
+   "likes": 81,
    "platform": "yt",
    "published_at": "2026-12-05T21:50:26Z",
    "source": "search",
    "status": "new",
    "title": "The most unexpected GTA 6 moment so far 😭 #gta6 #funny #shorts",
    "url": "https://www.youtube.com/shorts/Suo0a1y6o_I",
-   "views": 3626
+   "views": 3796
   },
   "yt:Susm0AeDjZ4": {
    "author": "MEMBAH",
@@ -104726,14 +104497,14 @@
    "id": "SwL3EDR5RAs",
    "key": "yt:SwL3EDR5RAs",
    "lang": "zx",
-   "likes": 439,
+   "likes": 440,
    "platform": "yt",
    "published_at": "2026-12-05T19:02:03Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 NPC Robbing a Store",
    "url": "https://www.youtube.com/shorts/SwL3EDR5RAs",
-   "views": 29686
+   "views": 29696
   },
   "yt:SwZkAX5X0_E": {
    "author": "DROYV",
@@ -105067,27 +104838,6 @@
    "url": "https://www.youtube.com/shorts/T0Kj_Zgqifc",
    "views": 5042
   },
-  "yt:T0Lj9HfdD20": {
-   "author": "Vibe Mood Pick",
-   "channel_id": "UCQoTcRPFCbRThaSHhrt5tYw",
-   "comments": 1,
-   "dup_kind": "topic",
-   "dup_of": "yt:LBWpJ3gUYP0",
-   "duration": 32,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "T0Lj9HfdD20",
-   "key": "yt:T0Lj9HfdD20",
-   "lang": "en",
-   "likes": 176,
-   "platform": "yt",
-   "published_at": "2026-11-22T15:00:24Z",
-   "source": "search",
-   "status": "duplicate",
-   "thumb_hash": "4261406c8cd10160",
-   "title": "GTA 6 Unlimited Money Glitch — $11K Every Run! (Easy Loop)",
-   "url": "https://www.youtube.com/shorts/T0Lj9HfdD20",
-   "views": 6955
-  },
   "yt:T0VjtaKT0y0": {
    "author": "PROVEX 6",
    "channel_id": "UC2x-0XOihjo_wE7uKbds1xQ",
@@ -105104,7 +104854,7 @@
    "status": "new",
    "title": "GTA 6 POLICE CHASE GONE CRAZY! 😱💥 | Epic Bike Escape #shorts",
    "url": "https://www.youtube.com/shorts/T0VjtaKT0y0",
-   "views": 2406
+   "views": 2411
   },
   "yt:T0WHGIpAP8U": {
    "author": "Venom Gaming",
@@ -105341,14 +105091,14 @@
    "id": "T4l6kl1h0k8",
    "key": "yt:T4l6kl1h0k8",
    "lang": "pt",
-   "likes": 162,
+   "likes": 169,
    "platform": "yt",
    "published_at": "2026-12-06T14:14:59Z",
    "source": "search",
    "status": "new",
    "title": "O BUG DA BIKE VOADORA VOLTOU NO GTA 6 (E TEM UM TRUQUE) #gta6",
    "url": "https://www.youtube.com/shorts/T4l6kl1h0k8",
-   "views": 2971
+   "views": 3205
   },
   "yt:T4pZ8gHdoTM": {
    "author": "PURP",
@@ -106389,14 +106139,14 @@
    "id": "TRvOqmqhkro",
    "key": "yt:TRvOqmqhkro",
    "lang": "hi",
-   "likes": 359,
+   "likes": 385,
    "platform": "yt",
    "published_at": "2026-12-06T11:30:33Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6's New Patch Killed These Glitches. One Money Glitch Still Works 🎮",
    "url": "https://www.youtube.com/shorts/TRvOqmqhkro",
-   "views": 8188
+   "views": 8539
   },
   "yt:TSHrDABBTKc": {
    "found_at": "2026-12-03T16:30:46Z",
@@ -106421,7 +106171,7 @@
    "status": "new",
    "title": "Funenlo #GTA #GTA6 #GTAVI #STREAMER #STREAM #CLIP",
    "url": "https://www.youtube.com/shorts/TSKnm0WDLuE",
-   "views": 1308
+   "views": 1315
   },
   "yt:TSuqf3g0XL8": {
    "found_at": "2026-12-05T08:00:38Z",
@@ -107019,7 +106769,7 @@
    "status": "new",
    "title": "Джейсон показал вертушечку 😂 ГТА 6 приколы #shorts #gta6 #гта6",
    "url": "https://www.youtube.com/shorts/TdD0-FAPirQ",
-   "views": 841
+   "views": 943
   },
   "yt:TdbKsiZmTFw": {
    "found_at": "2026-11-27T12:30:39Z",
@@ -107119,7 +106869,7 @@
    "status": "new",
    "title": "Gangnam style Trend | VICE CITY |GTA 6 GAMEPLAY#shorts​​​#viral​​​",
    "url": "https://www.youtube.com/shorts/TeFTnV2foiQ",
-   "views": 2886006
+   "views": 2889495
   },
   "yt:Ted2TULzwho": {
    "author": "VICE CLIPS | GTA 6",
@@ -107180,7 +106930,7 @@
    "status": "new",
    "title": "¿Un millón en cinco minutos? El glitch de las bolsas de GTA 6, con cuentas",
    "url": "https://www.youtube.com/shorts/TeqrPvZxZoM",
-   "views": 1766
+   "views": 1775
   },
   "yt:TfL0wCEp7O4": {
    "found_at": "2026-11-25T13:50:40Z",
@@ -107359,7 +107109,7 @@
    "status": "new",
    "title": "GTA 6 NPC pelea callejera: claves de combate y llaves locas (Kestico)",
    "url": "https://www.youtube.com/shorts/TiPTPLF5ZUc",
-   "views": 1546
+   "views": 1547
   },
   "yt:TianS7eTl-A": {
    "author": "LeonidaClips",
@@ -108331,7 +108081,7 @@
    "status": "new",
    "title": "GTA VI CLIP Ep.6 L’auto più veloce di GTA 6 #gta6 #gtavi #gtaclips #bugatti #ferrari #troll #shorts",
    "url": "https://www.youtube.com/shorts/TzSVqDDGuJU",
-   "views": 1470
+   "views": 1225
   },
   "yt:TzXDxUx0FCs": {
    "author": "Hugo One",
@@ -108471,7 +108221,7 @@
    "status": "new",
    "title": "Nick Eh 30 volunteers to help the GTA 6 police",
    "url": "https://www.youtube.com/shorts/U0khw5RcaCU",
-   "views": 1671
+   "views": 1656
   },
   "yt:U0nUw6dKpec": {
    "found_at": "2026-12-04T01:01:03Z",
@@ -108614,7 +108364,7 @@
    "status": "new",
    "title": "GTA 6 NPC’s Dog Attacked Me 😭 GTA 6 Funny Moments #Shorts",
    "url": "https://www.youtube.com/shorts/U3fAddZ0_ec",
-   "views": 783
+   "views": 792
   },
   "yt:U3qAJ3oH7OA": {
    "found_at": "2026-11-24T14:20:41Z",
@@ -108951,7 +108701,7 @@
    "status": "new",
    "title": "I Spied on GTA 6 NPCs Using My Camera… Their Reactions Are WEIRD! 😂 #gta6 #gta #gtavi #gaming",
    "url": "https://www.youtube.com/shorts/UA60PUhqy9E",
-   "views": 872
+   "views": 894
   },
   "yt:UAOzSbcYXk4": {
    "author": "ぴょん🍁",
@@ -108969,7 +108719,7 @@
    "status": "new",
    "title": "助けると思いきや...#gta6 #gaming #funnymoments",
    "url": "https://www.youtube.com/shorts/UAOzSbcYXk4",
-   "views": 2642
+   "views": 2668
   },
   "yt:UApBSD_YH5U": {
    "found_at": "2026-12-01T02:30:40Z",
@@ -109151,7 +108901,7 @@
    "status": "new",
    "title": "Don’t Let Me Drive in GTA 6! #gta6 #gta6clips #gta6shorts #gta #funnymoments #gaming",
    "url": "https://www.youtube.com/shorts/UH5wTREdk68",
-   "views": 1218
+   "views": 1216
   },
   "yt:UH5zFJAo6y4": {
    "author": "TrendzBetaGames",
@@ -109345,7 +109095,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are NOT NORMAL 💀😭 #GTA6 #GTAVI #GTA6Gameplay #GamingShorts #gtanpcs",
    "url": "https://www.youtube.com/shorts/UJWgSyihq74",
-   "views": 4108
+   "views": 4322
   },
   "yt:UJjANnNk3QE": {
    "author": "GTA 6 Stream Reels",
@@ -109449,7 +109199,7 @@
    "status": "new",
    "title": "Techno gamerz funny moments GTA 6🤣...#technogamerz #funny #gta6 #shorts #shortsfeed",
    "url": "https://www.youtube.com/shorts/ULbnsH544PA",
-   "views": 3141
+   "views": 3216
   },
   "yt:ULjczE5NkIc": {
    "author": "yourfunstudio",
@@ -110578,7 +110328,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Really Don't Know How to Sit Still 😭💀 #gta6 #gta #gtavi",
    "url": "https://www.youtube.com/shorts/Udqe0Kz05S0",
-   "views": 1800
+   "views": 1801
   },
   "yt:UdwKRZ8hoVE": {
    "author": "Edwin Rivas ",
@@ -110805,7 +110555,7 @@
    "status": "new",
    "title": "GTA 6 tiene un glitch de dinero infinito real ¡Corre antes que desaparezca!",
    "url": "https://www.youtube.com/shorts/Ug0nDzxqUTA",
-   "views": 1179
+   "views": 1190
   },
   "yt:UgUlsV4A9UA": {
    "found_at": "2026-11-29T21:30:39Z",
@@ -111198,7 +110948,7 @@
    "status": "new",
    "title": "GTA 6 NPC Interaction Gets Weird",
    "url": "https://www.youtube.com/shorts/UoRjY9X8zXE",
-   "views": 3860
+   "views": 3856
   },
   "yt:UoY0mSVOpL8": {
    "author": "rpgveteran24",
@@ -111291,7 +111041,7 @@
    "status": "new",
    "title": "this was not my fault…😒🤣 #gta6 #gtavi #funnymoments",
    "url": "https://www.youtube.com/shorts/Upq7a0fQWJI",
-   "views": 2181
+   "views": 2190
   },
   "yt:UpwmK57r3eU": {
    "found_at": "2026-11-26T02:30:44Z",
@@ -111499,7 +111249,7 @@
    "status": "new",
    "title": "GTA 6 — That Car Was Tiny! 😂 #GTA #GTA6 #FunnyMoments #Shorts",
    "url": "https://www.youtube.com/shorts/Ut3LihvglhU",
-   "views": 350
+   "views": 345
   },
   "yt:UtTTDehEA_E": {
    "author": "kaden wilson",
@@ -112309,7 +112059,7 @@
    "status": "new",
    "title": "GTA 6 FUNNIEST MOMENTS EVER! 😂💀#gta6  #gta6clips",
    "url": "https://www.youtube.com/shorts/V9Huem4bjAA",
-   "views": 2182
+   "views": 2181
   },
   "yt:V9KWZ9ReJmk": {
    "author": "Cochicho Curioso",
@@ -112466,7 +112216,7 @@
    "status": "new",
    "title": "Monte explodiert Moses in GTA 6: \"Clip des Jahres\" im Buggy-Test #gta6 #gta #monte #montanablack",
    "url": "https://www.youtube.com/shorts/VBjsyVJyluA",
-   "views": 711
+   "views": 700
   },
   "yt:VBr3MjI5DjY": {
    "author": "Gaming Clips Central",
@@ -113292,7 +113042,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Has No Survival Instinct 😂 #shorts #gta",
    "url": "https://www.youtube.com/shorts/VUJtuMSqwHo",
-   "views": 2490
+   "views": 2502
   },
   "yt:VUKEQfZHWP0": {
    "author": "Vault FR",
@@ -113554,7 +113304,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: He Smoked at a Gas Station",
    "url": "https://www.youtube.com/shorts/VWckz6Q1gC0",
-   "views": 1
+   "views": 2
   },
   "yt:VX2-t2K8iKg": {
    "author": "Singh Gaming & Vibes",
@@ -113590,7 +113340,7 @@
    "status": "new",
    "title": "Can You Perform The Bike Glide Glitch in GTA 6?",
    "url": "https://www.youtube.com/shorts/VX2V_jGr3Ig",
-   "views": 30773
+   "views": 30779
   },
   "yt:VX81gu5OQB8": {
    "author": "Fun2fury ",
@@ -113950,7 +113700,7 @@
    "status": "new",
    "title": "NPC DETAILS: GTA 6 VS GTA 5 😱🔥 | The Difference Is INSANE! #shorts #shortsfeed #gta6 #gta5",
    "url": "https://www.youtube.com/shorts/VbF44OZbSy4",
-   "views": 12074
+   "views": 12077
   },
   "yt:Vc-j0Ge7oR8": {
    "author": "Khxng Gaming",
@@ -114100,7 +113850,7 @@
    "status": "new",
    "title": "How To INSTANTLY Escape The Cops In GTA 6 (INFINITE Money GLITCH) #gta6",
    "url": "https://www.youtube.com/shorts/Ve02zfYeptQ",
-   "views": 59042
+   "views": 59066
   },
   "yt:VfEkvGRxDbw": {
    "found_at": "2026-12-01T22:30:41Z",
@@ -114644,7 +114394,7 @@
    "status": "new",
    "title": "Stunt incroyable ⁉️ #gta6 #shorts #fyp #viral",
    "url": "https://www.youtube.com/shorts/VnA8KCcG_gM",
-   "views": 3324
+   "views": 3413
   },
   "yt:VnIF05IR10E": {
    "author": "EG Official",
@@ -114789,7 +114539,7 @@
    "status": "new",
    "title": "Jason Fights Aligator 🤣😂 GTA 6 funny moments #gta6 #jasonduval #vicecity",
    "url": "https://www.youtube.com/shorts/VpeZJg5xCrA",
-   "views": 691
+   "views": 806
   },
   "yt:VpxuHjD_F6o": {
    "found_at": "2026-12-04T21:30:44Z",
@@ -114910,7 +114660,7 @@
    "status": "new",
    "title": "The GTA 6 NPC Who Knows He's Trapped in a Video Game!",
    "url": "https://www.youtube.com/shorts/Vsi9x8YvHZI",
-   "views": 1369
+   "views": 1375
   },
   "yt:VswsyS5xyIM": {
    "author": "Koke",
@@ -116725,7 +116475,7 @@
    "status": "new",
    "title": "GTA 6 Motorcycle Jump Onto a Moving Boat (Clip! It Worked)",
    "url": "https://www.youtube.com/shorts/WTh4SckrC-0",
-   "views": 939
+   "views": 931
   },
   "yt:WTpyjoIgcMM": {
    "author": "KonanMysteries",
@@ -116761,7 +116511,7 @@
    "status": "new",
    "title": "WHAT Did He See At The Beach?! 😱🏀 | GTA 6 NPCs Lost It",
    "url": "https://www.youtube.com/shorts/WUS7HzviSJM",
-   "views": 1422
+   "views": 1514
   },
   "yt:WUvuK4i8b3U": {
    "found_at": "2026-12-04T13:00:40Z",
@@ -117371,7 +117121,7 @@
    "status": "new",
    "title": "EASY $1M in Minutes: GTA 6 Stash Bag Glitch 🤑 #gta6 #GRANDTHEFTAUTO6",
    "url": "https://www.youtube.com/shorts/Wdc5B_Fdu-E",
-   "views": 1498
+   "views": 1504
   },
   "yt:WdhguOMWOtk": {
    "found_at": "2026-11-25T15:20:54Z",
@@ -117492,7 +117242,7 @@
    "status": "new",
    "title": "GTA 6 Mein Ajjubhai Ka Sabse Funny KAND 😂🔥 | Hindi Gaali Gameplay 💀",
    "url": "https://www.youtube.com/shorts/WgJ-yEwQwNs",
-   "views": 209728
+   "views": 210151
   },
   "yt:WgKyamXBMw8": {
    "found_at": "2026-11-28T02:30:40Z",
@@ -117913,7 +117663,7 @@
    "status": "new",
    "title": "チャリパクの回#gta6 #gaming #funnymoments",
    "url": "https://www.youtube.com/shorts/WqgY7eSQbP8",
-   "views": 1662
+   "views": 1663
   },
   "yt:Wr8uVr66ius": {
    "found_at": "2026-11-28T01:00:44Z",
@@ -118481,7 +118231,7 @@
    "status": "new",
    "title": "The wrong place to start a fight in GTA 6 💀 #shorts #gta6 #gta #funny #npc #lucia #jason #gaming",
    "url": "https://www.youtube.com/shorts/X-UiBC7jlGM",
-   "views": 3808
+   "views": 3832
   },
   "yt:X0hSqF9MA2g": {
    "author": "Dschamylo",
@@ -118570,7 +118320,7 @@
    "status": "new",
    "title": "Ehm... Schere ✂️ #gta #gta6 #lucia #crash #bestdriver #fail #gamer #streamer #twitch #repaz",
    "url": "https://www.youtube.com/shorts/X112sIARRcs",
-   "views": 1501
+   "views": 1511
   },
   "yt:X1_78FTKpBg": {
    "author": "SavegameNostalgia",
@@ -118809,7 +118559,7 @@
    "status": "new",
    "title": "GTA 6 vs GTA 5 – Driving a Bus With NPCs Into the Ocean! 😱 Physics & Reactions",
    "url": "https://www.youtube.com/shorts/X6HrLwZsUUM",
-   "views": 1032
+   "views": 1045
   },
   "yt:X6OK7LemKIY": {
    "author": "ilke100",
@@ -118820,14 +118570,14 @@
    "id": "X6OK7LemKIY",
    "key": "yt:X6OK7LemKIY",
    "lang": "es",
-   "likes": 323,
+   "likes": 326,
    "platform": "yt",
    "published_at": "2026-12-04T19:34:49Z",
    "source": "search",
    "status": "new",
    "title": "Un NPC me SECUESTRÓ en GTA 6 y acabé GANANDO DINERO 😳 #gta6",
    "url": "https://www.youtube.com/shorts/X6OK7LemKIY",
-   "views": 17699
+   "views": 17764
   },
   "yt:X6fHnXSiqIA": {
    "author": "LiOH 2",
@@ -118845,7 +118595,7 @@
    "status": "new",
    "title": "ride or die...#clips #streamclips #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/X6fHnXSiqIA",
-   "views": 1395
+   "views": 1389
   },
   "yt:X79hYGrkvhY": {
    "found_at": "2026-11-29T23:30:41Z",
@@ -119199,7 +118949,7 @@
    "status": "new",
    "title": "THIS GTA 6 NPC IS IMMORTAL?! | GTA 6 Easter Eggs",
    "url": "https://www.youtube.com/shorts/XD1a-sySSI4",
-   "views": 1079
+   "views": 1091
   },
   "yt:XDX8pgvWEIU": {
    "author": "ClipSea",
@@ -119601,7 +119351,7 @@
    "status": "new",
    "title": "gta 6 funny moment #gta #gtavi #vicecity #funny #gtav",
    "url": "https://www.youtube.com/shorts/XKWQC3BoMb8",
-   "views": 881
+   "views": 896
   },
   "yt:XK_TdyoNnfg": {
    "found_at": "2026-11-23T08:10:40Z",
@@ -120319,7 +120069,7 @@
    "status": "new",
    "title": "GTA 6 Hindi dubbing Funny Moments | #totalgaming #gta6 #funny #crazyclip #shorts #jason",
    "url": "https://www.youtube.com/shorts/XXOH7fjdmWE",
-   "views": 186
+   "views": 197
   },
   "yt:XXOP3MDTBOM": {
    "found_at": "2026-12-04T21:30:44Z",
@@ -120940,7 +120690,7 @@
    "status": "new",
    "title": "caseoh_: CaseOh tells NPC: DON'T SNITCH in GTA 6",
    "url": "https://www.youtube.com/shorts/XgcalEyK9xo",
-   "views": 1566
+   "views": 1567
   },
   "yt:Xgew6BTYaV4": {
    "author": "ViceVault",
@@ -120994,7 +120744,7 @@
    "status": "new",
    "title": "5 Things to Do in GTA 6 😂 Dog Jet Ski & Funny NPC Moments",
    "url": "https://www.youtube.com/shorts/XgmSk3gkCQs",
-   "views": 1616
+   "views": 1617
   },
   "yt:Xgynx0lQRnk": {
    "author": "MeOw YT",
@@ -121062,7 +120812,7 @@
    "status": "new",
    "title": "GTA 6: Dieser NPC merkt, dass er in einem Spiel lebt",
    "url": "https://www.youtube.com/shorts/XhAYzVU5HJ0",
-   "views": 1460
+   "views": 1466
   },
   "yt:XhrX_HPoybw": {
    "author": "MattGaamesTTV",
@@ -121593,13 +121343,6 @@
    "platform": "yt",
    "status": "rejected"
   },
-  "yt:XrBllWhvdDk": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "XrBllWhvdDk",
-   "key": "yt:XrBllWhvdDk",
-   "platform": "yt",
-   "status": "rejected"
-  },
   "yt:XrJ6hpy15R0": {
    "author": "Teipit",
    "channel_id": "UCyj1EH5TTcGHhzLqiwUH9oQ",
@@ -121838,7 +121581,7 @@
    "status": "new",
    "title": "La mejor moto de GTA 6 #edurey #gta6 #gtavi #accidenteenmoto #viral #funny #parati #foryou #gta #gta",
    "url": "https://www.youtube.com/shorts/Xw9A420rvuY",
-   "views": 1144
+   "views": 1148
   },
   "yt:XwHFhIlgGcE": {
    "found_at": "2026-11-25T02:20:41Z",
@@ -122236,7 +121979,7 @@
    "status": "new",
    "title": "Bad Bunny en la radio #GTA #GTA6 #GTAVI #STREAMER #STREAM #CLIP",
    "url": "https://www.youtube.com/shorts/Y0lrqUYlMlI",
-   "views": 2549
+   "views": 2554
   },
   "yt:Y0uYxg6ElWE": {
    "author": "SIXFEED",
@@ -122421,7 +122164,7 @@
    "status": "new",
    "title": "Скутер в гта6 реальная тема говорит Twitch: bratishkinOFF  #твичлучшее #гта #gta6 #игры #приколы",
    "url": "https://www.youtube.com/shorts/Y4uLfNuFCV8",
-   "views": 671
+   "views": 672
   },
   "yt:Y5TygGnZcRE": {
    "author": "VicePoint",
@@ -122457,7 +122200,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments That Broke The Game 😂  #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/Y5Xk8GbRvs8",
-   "views": 1274
+   "views": 1275
   },
   "yt:Y5oUqyplZtE": {
    "author": "Eu Sou Mark",
@@ -122729,7 +122472,7 @@
    "status": "new",
    "title": "GTA 6 NPC drivers got no chill! #gta6 #GTA6Gameplay #BrienBenny #gaming  #shorts",
    "url": "https://www.youtube.com/shorts/YAB2a_-xboU",
-   "views": 1239
+   "views": 1238
   },
   "yt:YAE2NWFHrag": {
    "author": "Stemmy Stimpak",
@@ -123607,7 +123350,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments #1 😂",
    "url": "https://www.youtube.com/shorts/YNufg0Ffp40",
-   "views": 1421
+   "views": 1419
   },
   "yt:YOIzX1sRCrc": {
    "author": "GTA 6 Radar",
@@ -123772,7 +123515,7 @@
    "status": "new",
    "title": "MissMikkaa GTA 6 clip #gta6",
    "url": "https://www.youtube.com/shorts/YQWcyja7hs4",
-   "views": 1132
+   "views": 1129
   },
   "yt:YQX3WCxEIA0": {
    "found_at": "2026-11-23T14:10:40Z",
@@ -123858,7 +123601,7 @@
    "status": "new",
    "title": "Les accidents sur GTA6 😭💀 #gta6 #gaming #twitch #gtavi #clip",
    "url": "https://www.youtube.com/shorts/YRxQBieMbn0",
-   "views": 2341
+   "views": 2343
   },
   "yt:YSDNKYGW_xA": {
    "author": "SN AVI",
@@ -124633,7 +124376,7 @@
    "status": "new",
    "title": "Techno gamer play gta 6 bick crash funny moment #shorts #funny #viral  #gaming #technogamerz #ujjwal",
    "url": "https://www.youtube.com/shorts/YeTFwjY4vWM",
-   "views": 1670
+   "views": 1672
   },
   "yt:YedLd8yY2r8": {
    "author": "CrusaderxOps",
@@ -124915,7 +124658,7 @@
    "status": "new",
    "title": "MEMBANTAI PARA POLISI GTA 6 || GTA 6 EXE FUNNY MOMENTS",
    "url": "https://www.youtube.com/shorts/Yj_NvJ-Ssug",
-   "views": 1049
+   "views": 1050
   },
   "yt:Yjeg-PAjaYY": {
    "author": "ViceAfterDark",
@@ -125746,7 +125489,7 @@
    "status": "new",
    "title": "GTA 6 influencers are actually savage 😭 (Jason vs NPCs Pt. 2)",
    "url": "https://www.youtube.com/shorts/YxSzm7G1Ts0",
-   "views": 24700
+   "views": 24724
   },
   "yt:Yxsra5Db_9o": {
    "author": "Ravixo",
@@ -126436,7 +126179,7 @@
    "status": "new",
    "title": "GTA 6 vs GTA 5 vs GTA 4 - Vending Machine & Sprunk Animation Physics! 🥤✨ #shorts #gta6",
    "url": "https://www.youtube.com/shorts/ZBV6MFhL7b8",
-   "views": 25047
+   "views": 25051
   },
   "yt:ZCgfNz98qxA": {
    "found_at": "2026-12-02T02:00:43Z",
@@ -126587,7 +126330,7 @@
    "status": "new",
    "title": "GTA 6 NPC TRIES TO STEAL PACKAGE BUT I STAY ON POINT!!😂😂😂 #gta6 #gtanpclogic #gta",
    "url": "https://www.youtube.com/shorts/ZDwAfHdyZls",
-   "views": 1398
+   "views": 1397
   },
   "yt:ZDz6rsGTN1k": {
    "author": "NickM15",
@@ -126763,24 +126506,6 @@
    "key": "yt:ZGDX1MB0v3Q",
    "platform": "yt",
    "status": "rejected"
-  },
-  "yt:ZGHTjByALMQ": {
-   "author": "Nickel & Dime Co.",
-   "channel_id": "UCFn82uOLv95iZ3at6pP50CQ",
-   "comments": 0,
-   "duration": 36,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "ZGHTjByALMQ",
-   "key": "yt:ZGHTjByALMQ",
-   "lang": "en",
-   "likes": 13,
-   "platform": "yt",
-   "published_at": "2026-11-22T12:54:04Z",
-   "source": "search",
-   "status": "expired",
-   "title": "⭐ This Viral GTA 6 Glitch Is Lying To You 🕵️ (Fake Glitch Exposed)",
-   "url": "https://www.youtube.com/shorts/ZGHTjByALMQ",
-   "views": 1101
   },
   "yt:ZGyUcPu5QKs": {
    "found_at": "2026-11-28T08:00:38Z",
@@ -127070,7 +126795,7 @@
    "id": "ZMw8zIDNkro",
    "key": "yt:ZMw8zIDNkro",
    "lang": "en",
-   "likes": 18,
+   "likes": 17,
    "platform": "yt",
    "published_at": "2026-12-06T01:36:58Z",
    "source": "search",
@@ -127412,7 +127137,7 @@
    "status": "new",
    "title": "Gta 6 Glitch",
    "url": "https://www.youtube.com/shorts/ZSg89kuGO6E",
-   "views": 1066
+   "views": 1067
   },
   "yt:ZSqkxxbiobY": {
    "found_at": "2026-11-25T12:20:42Z",
@@ -127708,7 +127433,7 @@
    "status": "new",
    "title": "GTA 6 funny Clip How to dump your Girlfriend in the game #gta",
    "url": "https://www.youtube.com/shorts/Z_0SErTEepk",
-   "views": 2288
+   "views": 2236
   },
   "yt:Z_7uvTTIjBc": {
    "found_at": "2026-11-30T19:30:43Z",
@@ -128307,14 +128032,14 @@
    "id": "ZjIQgLL3ofY",
    "key": "yt:ZjIQgLL3ofY",
    "lang": "tr",
-   "likes": 1490,
+   "likes": 1512,
    "platform": "yt",
    "published_at": "2026-12-05T21:33:56Z",
    "source": "search",
    "status": "new",
    "title": "GTA6 NPC'LERİ ZEKİ Mİ ? #gta6 #rockstargames #oyun #game #shorts",
    "url": "https://www.youtube.com/shorts/ZjIQgLL3ofY",
-   "views": 79115
+   "views": 80011
   },
   "yt:ZjLzWXNmX3k": {
    "found_at": "2026-12-03T11:30:40Z",
@@ -128886,7 +128611,7 @@
    "status": "new",
    "title": "Bar Night Gone Wild 🍻 GTA 6 Funny Moments #shorts",
    "url": "https://www.youtube.com/shorts/Zt3X3UJWmdE",
-   "views": 3
+   "views": 1
   },
   "yt:ZtCHR90sQXk": {
    "author": "Villeneuve",
@@ -129158,7 +128883,7 @@
    "status": "new",
    "title": "GTA 6 PLAYERS WILL UNDERSTAND | cohhcarnage live clip with no room for error #GTA6 #Shorts",
    "url": "https://www.youtube.com/shorts/ZzIZ-WIdeOA",
-   "views": 1
+   "views": 0
   },
   "yt:Zza08wpViE8": {
    "author": "The After Dark City",
@@ -129369,7 +129094,7 @@
    "status": "new",
    "title": "GTA 6 funny moments: Pushing an NPC off the Downtown Vice City train",
    "url": "https://www.youtube.com/shorts/_0a3iay8wvA",
-   "views": 1443
+   "views": 1444
   },
   "yt:_0fC48dRjkk": {
    "author": "aiimarg",
@@ -129750,7 +129475,7 @@
    "status": "new",
    "title": "LaSalle ne sait plus faire de stunts sur GTA 6 !  #gta6 #gta #grandtheftauto6",
    "url": "https://www.youtube.com/shorts/_9GiQQjieAE",
-   "views": 7480
+   "views": 7503
   },
   "yt:_9VPlqI7nBo": {
    "author": "GTA 6 Rookie",
@@ -131467,7 +131192,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: Chapter 1 Act 1 (short) #gaming #youtube #gta6",
    "url": "https://www.youtube.com/shorts/_e79qsUajM4",
-   "views": 161
+   "views": 155
   },
   "yt:_eG1eqQ7oHk": {
    "author": "Juniorr",
@@ -131787,7 +131512,7 @@
    "status": "new",
    "title": "@BrettLiftsXP  From driving with ome hand to this💀 #gta6 #rockstargames #funnymoments",
    "url": "https://www.youtube.com/shorts/_j2Isvlf73I",
-   "views": 1196
+   "views": 1187
   },
   "yt:_jBCuBMZuu8": {
    "author": "LoomGTA",
@@ -131966,7 +131691,7 @@
    "status": "new",
    "title": "Had the FUNNIEST GTA 6 Moment #😂💀#gta6 #shorts  @FoltynFamilyVideos",
    "url": "https://www.youtube.com/shorts/_ogiQ6_mbjk",
-   "views": 308
+   "views": 362
   },
   "yt:_opm84HYI84": {
    "author": "ARROW AYUSH",
@@ -132002,7 +131727,7 @@
    "status": "new",
    "title": "#GTA6 #IShowSpeed #KaiCenat #StreamerClips #ViralClips #GamingShorts #FunnyMoments #YouTubeShorts 🚀",
    "url": "https://www.youtube.com/shorts/_p9rCyn_DT0",
-   "views": 85
+   "views": 88
   },
   "yt:_pADwulAO2c": {
    "found_at": "2026-11-29T14:00:38Z",
@@ -132129,13 +131854,6 @@
    "url": "https://www.youtube.com/shorts/_rPTYU0Dnbk",
    "views": 6462
   },
-  "yt:_rSy4Em1fkg": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "_rSy4Em1fkg",
-   "key": "yt:_rSy4Em1fkg",
-   "platform": "yt",
-   "status": "rejected"
-  },
   "yt:_sCBKFc_fy4": {
    "author": "ZIEENS",
    "channel_id": "UC52iuuHMaxj8GdMLtqg_dDg",
@@ -132216,7 +131934,7 @@
    "status": "new",
    "title": "#fyp #gta6 #grandtheftauto #grandtheftauto6 #funnyshorts #shorts #funnymoments #funny #moments #fypシ",
    "url": "https://www.youtube.com/shorts/_uM9zU68J9I",
-   "views": 5035
+   "views": 5043
   },
   "yt:_uQfpxu4pRc": {
    "found_at": "2026-11-30T09:00:45Z",
@@ -132291,7 +132009,7 @@
    "status": "new",
    "title": "Los 5 clips MÁS GRACIOSOS de GTA 6 esta semana",
    "url": "https://www.youtube.com/shorts/_v3rrCoJdPM",
-   "views": 4788
+   "views": 4790
   },
   "yt:_x_Kecoatj8": {
    "author": "Onionion",
@@ -132547,7 +132265,7 @@
    "status": "new",
    "title": "Day 3: The Craziest GTA 6 Moments So Far 🔥 #gta6 #gaming #fails",
    "url": "https://www.youtube.com/shorts/a-TvJIRR27w",
-   "views": 1406
+   "views": 1408
   },
   "yt:a-TyBaEeRxM": {
    "found_at": "2026-12-06T00:30:41Z",
@@ -132572,7 +132290,7 @@
    "status": "new",
    "title": "How Smart Are GTA 6 NPCs? You Can Talk to Them",
    "url": "https://www.youtube.com/shorts/a-UDwBFKAlQ",
-   "views": 878
+   "views": 879
   },
   "yt:a-VJPI-juik": {
    "author": "Zombie Slayer HQ",
@@ -132654,14 +132372,14 @@
    "id": "a-l0MAPPNds",
    "key": "yt:a-l0MAPPNds",
    "lang": "hi",
-   "likes": 29,
+   "likes": 26,
    "platform": "yt",
    "published_at": "2026-12-06T09:00:11Z",
    "source": "search",
    "status": "new",
    "title": "Techno Gamerz Funny Moments GTA 6 🤣 #shorts #gta6 #gtavi #technogamerz #gta6clips",
    "url": "https://www.youtube.com/shorts/a-l0MAPPNds",
-   "views": 952
+   "views": 910
   },
   "yt:a-xUd5-bDwQ": {
    "author": "Alsoutro",
@@ -132679,7 +132397,7 @@
    "status": "new",
    "title": "Consejo millonario #GTA #GTA6 #GTAVI #STREAMER #STREAM #CLIP",
    "url": "https://www.youtube.com/shorts/a-xUd5-bDwQ",
-   "views": 1478
+   "views": 1473
   },
   "yt:a0Rngtz6W8M": {
    "author": "PS5 Swing",
@@ -133217,7 +132935,7 @@
    "status": "new",
    "title": "Olha esse Bug Doido #gta6 #gaming #glitch",
    "url": "https://www.youtube.com/shorts/a8B3NadHCP8",
-   "views": 2007
+   "views": 2017
   },
   "yt:a8LLASXGzcY": {
    "author": "Janvika Patel ",
@@ -133253,7 +132971,7 @@
    "status": "new",
    "title": "GTA 6 Cops are built different #gta6 #shorts #rockstar",
    "url": "https://www.youtube.com/shorts/a8WtRyLe_bs",
-   "views": 27873
+   "views": 27880
   },
   "yt:a8ggKYLSQo8": {
    "found_at": "2026-11-24T22:50:42Z",
@@ -133492,7 +133210,7 @@
    "status": "new",
    "title": "How did this even happen #funnymoments #gta #gta6",
    "url": "https://www.youtube.com/shorts/aDpIG7n_2rQ",
-   "views": 1137
+   "views": 1136
   },
   "yt:aDq62oOoeF0": {
    "author": "Vice Vibes ",
@@ -134032,14 +133750,14 @@
    "id": "aPFn0iXXhO4",
    "key": "yt:aPFn0iXXhO4",
    "lang": "hi",
-   "likes": 1,
+   "likes": 0,
    "platform": "yt",
    "published_at": "2026-12-05T15:00:12Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 \"Nikaal De Iske Pineapple!\" Funny Clip 🍍#shorts #gta",
    "url": "https://www.youtube.com/shorts/aPFn0iXXhO4",
-   "views": 7
+   "views": 5
   },
   "yt:aPJcQL9GYY0": {
    "author": "Clip Nation",
@@ -134576,7 +134294,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Pulled the Craziest 200 IQ Escape 😭💀",
    "url": "https://www.youtube.com/shorts/aZJEtiK1Nkw",
-   "views": 1303
+   "views": 1315
   },
   "yt:aZreYg-kuUU": {
    "found_at": "2026-12-01T18:00:51Z",
@@ -134833,7 +134551,7 @@
   "yt:adHz3lIy55w": {
    "author": "neonvice",
    "channel_id": "UCCwOy0xrrvGCGg4L7hCArGA",
-   "comments": 69,
+   "comments": 70,
    "duration": 75,
    "found_at": "2026-12-05T05:00:39Z",
    "id": "adHz3lIy55w",
@@ -134846,7 +134564,7 @@
    "status": "new",
    "title": "GTA 6: o glitch da Lucia VOLTOU! Método 2.0 que funciona 😳 #gta6",
    "url": "https://www.youtube.com/shorts/adHz3lIy55w",
-   "views": 38986
+   "views": 39015
   },
   "yt:adRLC-O6sWY": {
    "author": "ViceCity Replay",
@@ -135151,7 +134869,7 @@
    "status": "new",
    "title": "Why GTA 6's 60 FPS Glitch Is Gone on Xbox (Watch Before You Try It)",
    "url": "https://www.youtube.com/shorts/ainNcB6zFSU",
-   "views": 1444
+   "views": 1443
   },
   "yt:ajAIehs8piw": {
    "found_at": "2026-11-23T14:40:42Z",
@@ -135970,7 +135688,7 @@
   "yt:az5pxd8mdDc": {
    "author": "JD Nasty",
    "channel_id": "UCuG31Tw_izfl71BOFJX5M4g",
-   "comments": 28,
+   "comments": 29,
    "duration": 59,
    "found_at": "2026-12-06T11:00:38Z",
    "id": "az5pxd8mdDc",
@@ -135983,7 +135701,7 @@
    "status": "new",
    "title": "Money Glitch 💰 For What?! | GTAVI Story Mode",
    "url": "https://www.youtube.com/shorts/az5pxd8mdDc",
-   "views": 2633
+   "views": 2647
   },
   "yt:azEL6vo8WeY": {
    "author": "9SF GAMING",
@@ -136321,7 +136039,7 @@
    "status": "new",
    "title": "GTA 6 Glitch: Get the Perma Locked Race Cars #gta6 #gta #gtaglitch",
    "url": "https://www.youtube.com/shorts/b3w_i-G7NGA",
-   "views": 1498
+   "views": 1500
   },
   "yt:b3wij3ATXHI": {
    "author": "Lost in Vice",
@@ -136471,7 +136189,7 @@
    "status": "new",
    "title": "GTA6 funny moments #gta #gta6",
    "url": "https://www.youtube.com/shorts/b7QnJwBGqu4",
-   "views": 1185
+   "views": 1187
   },
   "yt:b7hqGnrjrKU": {
    "author": "FrionClipz",
@@ -137491,7 +137209,7 @@
    "status": "new",
    "title": "GTA 6 parachute fail #gta #gta6 #gtavi #lucia",
    "url": "https://www.youtube.com/shorts/bPYdvBkd5lA",
-   "views": 1550
+   "views": 1551
   },
   "yt:bQ0j7VLYV4Y": {
    "author": "RP Star Shorts TV",
@@ -138222,14 +137940,14 @@
    "id": "baMnwZR_u00",
    "key": "yt:baMnwZR_u00",
    "lang": "en",
-   "likes": 304,
+   "likes": 305,
    "platform": "yt",
    "published_at": "2026-12-04T23:54:25Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6: Randy’s Missions Made EASY! Teleport Glitch (No Car Tracker)",
    "url": "https://www.youtube.com/shorts/baMnwZR_u00",
-   "views": 4799
+   "views": 4824
   },
   "yt:ba_vWx5sWOc": {
    "author": "Clip Chaos",
@@ -138265,7 +137983,7 @@
    "status": "new",
    "title": "Random gta6 npc encounter pt 2😂 That B%TCH is crazy!! #gta6 #npc",
    "url": "https://www.youtube.com/shorts/bahVeh0pfC4",
-   "views": 100
+   "views": 97
   },
   "yt:barCKngnS7A": {
    "author": "Nico Delgado",
@@ -138283,7 +138001,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Have Had ENOUGH of Jason 😤",
    "url": "https://www.youtube.com/shorts/barCKngnS7A",
-   "views": 3271
+   "views": 3261
   },
   "yt:bb0aHdGXfkA": {
    "author": "Maverick ",
@@ -138858,7 +138576,7 @@
    "status": "new",
    "title": "Streamer had 52 hours of GTA 6 & did THIS by accident! 🤯😭 #gaming #gta6 #fail",
    "url": "https://www.youtube.com/shorts/biQhIE7e3Hk",
-   "views": 30680
+   "views": 30710
   },
   "yt:biUS2YCZQp8": {
    "found_at": "2026-11-26T02:30:44Z",
@@ -139421,7 +139139,7 @@
    "status": "new",
    "title": "GTA6 glitch real! #real #gta6 #gta #glitch #shorts #shortsfeed #rockstargames",
    "url": "https://www.youtube.com/shorts/bsgWYEyARds",
-   "views": 632
+   "views": 634
   },
   "yt:bslf2WhEdgw": {
    "found_at": "2026-12-05T16:00:45Z",
@@ -139610,7 +139328,7 @@
    "status": "new",
    "title": "GTA 6 NPC's Scam Caught on Camera💀",
    "url": "https://www.youtube.com/shorts/bwZDZ7DxTD0",
-   "views": 1420
+   "views": 1433
   },
   "yt:bw_xNqTW8kw": {
    "found_at": "2026-12-05T21:00:52Z",
@@ -139685,7 +139403,7 @@
    "status": "new",
    "title": "GTA 6 : SUPERCAR GRATUITE ET COFFRE PLEIN D’ARGENT À OBTENIR 🤑#gta6 #astuce #glitch #argent",
    "url": "https://www.youtube.com/shorts/bxO6KcRfUAg",
-   "views": 1198
+   "views": 1208
   },
   "yt:bxUfCFV_jE8": {
    "found_at": "2026-12-05T06:30:39Z",
@@ -139825,14 +139543,14 @@
    "id": "byfVTV6hnxs",
    "key": "yt:byfVTV6hnxs",
    "lang": "en",
-   "likes": 6,
+   "likes": 7,
    "platform": "yt",
    "published_at": "2026-12-06T15:30:14Z",
    "source": "search",
    "status": "new",
    "title": "🔥 GTA 6 😂 – JASON BECOMES AQUAMAN | Funniest GTA 6 Moment Ever #shorts #viralvideo  #gta6 #funny",
    "url": "https://www.youtube.com/shorts/byfVTV6hnxs",
-   "views": 404
+   "views": 462
   },
   "yt:bzLTr-xCytM": {
    "author": "ZYVIKEN",
@@ -140054,7 +139772,7 @@
    "status": "new",
    "title": "i'm stuck #gta6 #gta #funnymoments",
    "url": "https://www.youtube.com/shorts/c2A2jBEoZnY",
-   "views": 1328
+   "views": 1324
   },
   "yt:c2Wmp_ZL_sM": {
    "found_at": "2026-11-23T18:40:42Z",
@@ -140314,7 +140032,7 @@
    "status": "new",
    "title": "GTA 6 funny moments #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/c6VxkptPmbk",
-   "views": 752
+   "views": 756
   },
   "yt:c6hOJH9bMNQ": {
    "author": "GTAFANN6",
@@ -140533,7 +140251,7 @@
    "status": "new",
    "title": "GTA 6 CLIP FARMING with the '97 Mitsubishi Eclipse?! 🔥😱 | Penumbra FF",
    "url": "https://www.youtube.com/shorts/c9wKixoERec",
-   "views": 781
+   "views": 767
   },
   "yt:cAxrCCUfJqc": {
    "author": "TheOfficialWonders",
@@ -140551,7 +140269,7 @@
    "status": "new",
    "title": "DID SOMEONE SAY DUMPSTER DIVE (GTA 6 FUNNY MOMENT) ",
    "url": "https://www.youtube.com/shorts/cAxrCCUfJqc",
-   "views": 0
+   "views": 1
   },
   "yt:cBIq3_s3qYY": {
    "author": "Vice Punto VI",
@@ -141458,7 +141176,7 @@
    "status": "new",
    "title": "Techno Gamerz Funny Parachute Moment in GTA 6 #wormwtf #technogamerz #gta6",
    "url": "https://www.youtube.com/shorts/cR1o9qwwYvo",
-   "views": 405
+   "views": 398
   },
   "yt:cRLHI_tTAHw": {
    "found_at": "2026-12-06T00:00:38Z",
@@ -142818,7 +142536,7 @@
    "status": "new",
    "title": "VOLLYBALL GONE CRAZY NPCS 🤣#gtavi #gamingshorts #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/ctSz3tRhSoc",
-   "views": 2261
+   "views": 2266
   },
   "yt:ctf0owl5bMk": {
    "author": "dimfected",
@@ -143550,7 +143268,7 @@
    "status": "new",
    "title": "Menyelam Kita - GTA 6 #shorts  #gta6 #gaming #clip #veroziagameplay",
    "url": "https://www.youtube.com/shorts/d5nFCyTI09E",
-   "views": 475
+   "views": 490
   },
   "yt:d6Ac_VQxhHc": {
    "author": "SideQuests",
@@ -143998,7 +143716,7 @@
    "status": "new",
    "title": "GTA 6 NPC Mentions San Andreas Aliens! #gtavi  #gta6  #gtaviral",
    "url": "https://www.youtube.com/shorts/dEI55llhrvs",
-   "views": 1117
+   "views": 1119
   },
   "yt:dETYQYCbX0c": {
    "author": "MilSim Corps",
@@ -144145,7 +143863,7 @@
    "status": "new",
    "title": "Hahaha  😂 Gta 6 funny moments must watch 😂...follow for more videos #gta6 #gta6clips #shorts #viral",
    "url": "https://www.youtube.com/shorts/dGcRxCIDW4I",
-   "views": 3120
+   "views": 3118
   },
   "yt:dGfUwN8StwA": {
    "author": "Tomikka",
@@ -144449,7 +144167,7 @@
    "status": "new",
    "title": "NickEh30 Tried to Help the Cops in GTA 6 😭 #gta6",
    "url": "https://www.youtube.com/shorts/dNxV4J0lBhA",
-   "views": 20100
+   "views": 20318
   },
   "yt:dOHeGJ390Xs": {
    "found_at": "2026-12-04T14:30:41Z",
@@ -144557,7 +144275,7 @@
    "status": "new",
    "title": "I Can't Stop Laughing 😭 #gta6  #funnymoments",
    "url": "https://www.youtube.com/shorts/dP0XXThNoWM",
-   "views": 2008
+   "views": 1992
   },
   "yt:dPFQ_Gq7gwI": {
    "author": "GTA 6 Clips",
@@ -145262,7 +144980,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moment #gta #gaming #gtavi #gta6",
    "url": "https://www.youtube.com/shorts/da6jxfFDJVw",
-   "views": 1449
+   "views": 1451
   },
   "yt:daBcsy7FdrM": {
    "author": "Najwan Ashari",
@@ -145352,7 +145070,7 @@
    "status": "new",
    "title": "Just Wait until Gta6 Online #gta #gta5online #gta6 #funny #funnymoments #gtafunny #gaming #gtashorts",
    "url": "https://www.youtube.com/shorts/dausLj21x4g",
-   "views": 2564
+   "views": 2571
   },
   "yt:dbEDaq27y2Y": {
    "found_at": "2026-12-06T16:30:41Z",
@@ -145746,7 +145464,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Is Lying to His Dad About His Grades 😭 @FoltynFamily",
    "url": "https://www.youtube.com/shorts/dhuREP9DS2M",
-   "views": 1018
+   "views": 1021
   },
   "yt:diSrQ0PnZoI": {
    "found_at": "2026-11-26T02:00:40Z",
@@ -145878,7 +145596,7 @@
    "status": "new",
    "title": "GTA Average traffic 😇😇 #gta #gta6 #gaming #gtavi #shorts #funnymoments",
    "url": "https://www.youtube.com/shorts/dl8bllt5Dh8",
-   "views": 1269
+   "views": 1271
   },
   "yt:dlIuEUPwzOA": {
    "author": "Butterfly Man",
@@ -145889,14 +145607,14 @@
    "id": "dlIuEUPwzOA",
    "key": "yt:dlIuEUPwzOA",
    "lang": "en",
-   "likes": 26,
+   "likes": 27,
    "platform": "yt",
    "published_at": "2026-12-06T06:17:30Z",
    "source": "search",
    "status": "new",
    "title": "GTA VI best moments #gta #gta6 #gtavi #compilation #funny #gameplay",
    "url": "https://www.youtube.com/shorts/dlIuEUPwzOA",
-   "views": 1355
+   "views": 1372
   },
   "yt:dlNOgqkexIU": {
    "author": "Alex",
@@ -146029,14 +145747,14 @@
    "id": "dnOZX7MggHo",
    "key": "yt:dnOZX7MggHo",
    "lang": "en",
-   "likes": 7,
+   "likes": 10,
    "platform": "yt",
    "published_at": "2026-12-06T15:59:20Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments! #gta6 #gta6funnymoments #gaming",
    "url": "https://www.youtube.com/shorts/dnOZX7MggHo",
-   "views": 343
+   "views": 438
   },
   "yt:dnb6BLO3wws": {
    "author": "roskyyeah",
@@ -146775,7 +146493,7 @@
    "status": "new",
    "title": "GTA 6 - Stunting Is So Back Pt.7 #gta6 #stunt #gaming #shorts #gtastunts",
    "url": "https://www.youtube.com/shorts/e05Q2bV-vxs",
-   "views": 5010
+   "views": 5032
   },
   "yt:e0jgF2OxnOA": {
    "author": "Clipper786",
@@ -147063,7 +146781,7 @@
    "status": "new",
    "title": "This Drunk GTA 6 NPC Failed a Sobriety Test… Then STOLE the Cop Car 😂🚓",
    "url": "https://www.youtube.com/shorts/e6g8eJSeHFA",
-   "views": 457
+   "views": 455
   },
   "yt:e7PFjbL9ZFM": {
    "found_at": "2026-11-30T06:00:42Z",
@@ -147163,14 +146881,14 @@
    "id": "e9bIVZ9vZhs",
    "key": "yt:e9bIVZ9vZhs",
    "lang": "en",
-   "likes": 64,
+   "likes": 65,
    "platform": "yt",
    "published_at": "2026-12-05T15:00:24Z",
    "source": "search",
    "status": "new",
    "title": "Players are gliding across GTA 6 on bicycles #GTA6 #Glitch #Shorts",
    "url": "https://www.youtube.com/shorts/e9bIVZ9vZhs",
-   "views": 5923
+   "views": 6038
   },
   "yt:e9poiyIwE7c": {
    "author": "BEN ",
@@ -147317,7 +147035,7 @@
    "status": "new",
    "title": "Trevor is a terrible driver in GTA 5 #gta5 #gta6 #funny #shorts #comedy",
    "url": "https://www.youtube.com/shorts/eB5HTGggo6k",
-   "views": 1210
+   "views": 1204
   },
   "yt:eBAPamvWqjM": {
    "author": "Vice Nights",
@@ -147838,7 +147556,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: Jason Robbed a Diner in His Underwear 😂 | Underwear Jason Glitch",
    "url": "https://www.youtube.com/shorts/eK3oHS893HA",
-   "views": 2603
+   "views": 2627
   },
   "yt:eK5FpD-UODY": {
    "author": "What The Vice",
@@ -148057,7 +147775,7 @@
    "status": "new",
    "title": "DarkViperAU's GTA 6 funny moments started with trying to help 😭",
    "url": "https://www.youtube.com/shorts/eO0PWHk5m5s",
-   "views": 416
+   "views": 417
   },
   "yt:eO6obS_Gc7E": {
    "author": "King Rez Live",
@@ -148075,7 +147793,7 @@
    "status": "new",
    "title": "GTA 6 NPC Gets Saved And Then...",
    "url": "https://www.youtube.com/shorts/eO6obS_Gc7E",
-   "views": 699
+   "views": 698
   },
   "yt:eOApiWawPzM": {
    "author": "ASMEK47TV",
@@ -148349,7 +148067,7 @@
    "status": "new",
    "title": "It Was All The Dog Fault In GTA VI Funny Fail #gta6 #gta6funny #gta6gameplay",
    "url": "https://www.youtube.com/shorts/eR5WLpnIOzo",
-   "views": 2434
+   "views": 2435
   },
   "yt:eR_uvTyw3_4": {
    "found_at": "2026-11-27T19:00:39Z",
@@ -148417,7 +148135,7 @@
    "status": "new",
    "title": "GTA 6 glitch found. old one though 😂#gta6 #gtavi #shorts #trending",
    "url": "https://www.youtube.com/shorts/eS49TGh3UfI",
-   "views": 1616
+   "views": 1619
   },
   "yt:eSIQvDXPCK8": {
    "author": "TwoTone Gaming",
@@ -148464,14 +148182,14 @@
    "id": "eT-wApcvVEY",
    "key": "yt:eT-wApcvVEY",
    "lang": "en",
-   "likes": 211,
+   "likes": 223,
    "platform": "yt",
    "published_at": "2026-12-06T13:00:19Z",
    "source": "search",
    "status": "new",
    "title": "Bro Looks Like A GTA 6 NPC 😭💈",
    "url": "https://www.youtube.com/shorts/eT-wApcvVEY",
-   "views": 19339
+   "views": 20453
   },
   "yt:eTFiun_0z2M": {
    "author": "ФАРФОРА",
@@ -148507,7 +148225,7 @@
    "status": "new",
    "title": "Wildest GTA 6 Gameplay Clip Ever! 💀#shorts #ishowspeed #gta6",
    "url": "https://www.youtube.com/shorts/eTM8V8JUDkw",
-   "views": 5858
+   "views": 5889
   },
   "yt:eTrD4U_1ouM": {
    "author": "Hyper Somesh",
@@ -149208,7 +148926,7 @@
    "status": "new",
    "title": "GTA 6 UNLIMITED MONEY GLITCH LOCATION 💰🔥 #gta6 #gta6shorts #gtavi #gta6moneyglitch #shorts",
    "url": "https://www.youtube.com/shorts/efNdZfQ4at8",
-   "views": 51478
+   "views": 51607
   },
   "yt:efRI_JbwNNc": {
    "found_at": "2026-11-28T22:00:44Z",
@@ -149447,7 +149165,7 @@
    "status": "new",
    "title": "This GTA 6 glitch lets you sleep until noon #GTA6 #GTA6Glitch",
    "url": "https://www.youtube.com/shorts/ejYmkmwsCkM",
-   "views": 52
+   "views": 45
   },
   "yt:ejdvtmhb0VE": {
    "found_at": "2026-11-26T19:00:39Z",
@@ -149490,7 +149208,7 @@
    "status": "new",
    "title": "GTA 6: quitaron la primera persona y volvió en un día (glitch del garaje) #shorts",
    "url": "https://www.youtube.com/shorts/ekUjXYhAdJ8",
-   "views": 1190
+   "views": 1201
   },
   "yt:ekfCwVMs4j0": {
    "author": "Mier",
@@ -149680,7 +149398,7 @@
    "status": "new",
    "title": "GTA 6 NPC are the WORST drivers... #gta #grandtheftauto #gta6",
    "url": "https://www.youtube.com/shorts/eovupyj_CrE",
-   "views": 1041
+   "views": 1040
   },
   "yt:ep9X4_f4cYs": {
    "author": "Average Vice City Day",
@@ -150699,7 +150417,7 @@
    "status": "new",
    "title": "😂 GIRLFRIEND KI WAJAH SE POLICE PEECHE PAD GAYI! 🚔 | GTA 6 #shorts",
    "url": "https://www.youtube.com/shorts/f4AJt6FfROs",
-   "views": 2987
+   "views": 3046
   },
   "yt:f4F3cQNqo5M": {
    "author": "Wit",
@@ -151005,14 +150723,14 @@
    "id": "fB7ziV6EJwE",
    "key": "yt:fB7ziV6EJwE",
    "lang": "pt",
-   "likes": 51,
+   "likes": 52,
    "platform": "yt",
    "published_at": "2026-12-05T16:31:39Z",
    "source": "search",
    "status": "new",
    "title": "GLITCH DINHEIRO INFINITO NO GTA 6 FUNCIONANDO! #gtavi  #gta6  #gtaglitch",
    "url": "https://www.youtube.com/shorts/fB7ziV6EJwE",
-   "views": 5546
+   "views": 5699
   },
   "yt:fBINF7Sf088": {
    "found_at": "2026-12-04T14:30:41Z",
@@ -151227,35 +150945,6 @@
    "title": "VIBING A POLAR BEAR | HasanAbi GTA 6 Clip #Shorts",
    "url": "https://www.youtube.com/shorts/fE3uRflnrXs",
    "views": 1
-  },
-  "yt:fEYxilC0S3Y": {
-   "author": "Prodigy",
-   "auto_at": "2026-11-23T15:18:42Z",
-   "channel_id": "UCwb-fwt3FHTjDZIw5vk9ksA",
-   "comments": 4,
-   "duration": 75,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "fEYxilC0S3Y",
-   "key": "yt:fEYxilC0S3Y",
-   "lang": "en",
-   "likes": 355,
-   "mod_msgs": [],
-   "mod_sent_at": "2026-11-23T12:30:42Z",
-   "platform": "yt",
-   "posted_at": "2026-11-23T13:17:55Z",
-   "published_at": "2026-11-22T15:55:25Z",
-   "shown": {
-    "comments": 1,
-    "likes": 324,
-    "views": 13317
-   },
-   "source": "search",
-   "status": "published",
-   "thumb_hash": "0f0f2b0f160f4b90",
-   "title": "THEY ARE CLONING PEOPLE IN GTA 6? 👀 #GTAVI #GamingWithYouTube #gta6 #gta #lucia #glitch",
-   "tracked_at": "2026-11-25T14:50:41Z",
-   "url": "https://www.youtube.com/shorts/fEYxilC0S3Y",
-   "views": 16720
   },
   "yt:fE_BmA5NsuI": {
    "found_at": "2026-12-03T17:00:45Z",
@@ -151681,14 +151370,14 @@
    "id": "fL62q_jsAXs",
    "key": "yt:fL62q_jsAXs",
    "lang": "en",
-   "likes": 350,
+   "likes": 352,
    "platform": "yt",
    "published_at": "2026-12-04T17:30:22Z",
    "source": "search",
    "status": "new",
    "title": "PS5 Pro ft. GTA 6 #gta6 #funnymoments #gamingshorts",
    "url": "https://www.youtube.com/shorts/fL62q_jsAXs",
-   "views": 25100
+   "views": 25288
   },
   "yt:fLLD1BAbVkE": {
    "found_at": "2026-11-23T19:40:40Z",
@@ -151752,7 +151441,7 @@
    "status": "new",
    "title": "Jason Having Fun With Lucia 😂❤️ | GTA 6 Funny Moments",
    "url": "https://www.youtube.com/shorts/fM_-O1afedk",
-   "views": 8967
+   "views": 8976
   },
   "yt:fMpTQYal0Fw": {
    "author": "GTA 6 Moments",
@@ -151771,13 +151460,6 @@
    "title": "Typical Gamer Jump-Kicks an UNSTOPPABLE GTA 6 NPC 💀",
    "url": "https://www.youtube.com/shorts/fMpTQYal0Fw",
    "views": 1280
-  },
-  "yt:fMprRHA493I": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "fMprRHA493I",
-   "key": "yt:fMprRHA493I",
-   "platform": "yt",
-   "status": "rejected"
   },
   "yt:fMqG2O8bQI0": {
    "author": "SOMBRA COL",
@@ -151965,7 +151647,7 @@
    "status": "new",
    "title": "EASY FLYING LAUNCH GLITCH GTA 6!",
    "url": "https://www.youtube.com/shorts/fQhvDOjL6QM",
-   "views": 2343
+   "views": 2344
   },
   "yt:fRF6XCoSgZI": {
    "found_at": "2026-11-22T20:40:39Z",
@@ -152112,7 +151794,7 @@
    "status": "new",
    "title": "PrincessUnicorn Refunded GTA 6 Over Her Morals, but the Seaplane Clip Lives On | GTA 6",
    "url": "https://www.youtube.com/shorts/fUzTR6gJPvA",
-   "views": 13787
+   "views": 13806
   },
   "yt:fVALEiapl-o": {
    "author": "MarvelousDream",
@@ -152332,7 +152014,7 @@
    "status": "new",
    "title": "BAD GRANDPA SPOTTED IN LEONIDA! 😂🚨 | GTA 6 WTF Funny Moments",
    "url": "https://www.youtube.com/shorts/fYE0giZJiEU",
-   "views": 1012
+   "views": 1036
   },
   "yt:fZ31KhbeZrE": {
    "author": "Lag Mental - Bisteca",
@@ -152418,14 +152100,14 @@
    "id": "faJz0TqTrB0",
    "key": "yt:faJz0TqTrB0",
    "lang": "fr",
-   "likes": 651,
+   "likes": 652,
    "platform": "yt",
    "published_at": "2026-12-04T16:49:15Z",
    "source": "search",
-   "status": "new",
+   "status": "expired",
    "title": "Ma copine a fait un stunt comme LaSalle !!!#lasalle #gta6 #gta6clips #gta6shorts #gta6game",
    "url": "https://www.youtube.com/shorts/faJz0TqTrB0",
-   "views": 67788
+   "views": 67813
   },
   "yt:fbCUPV47cnU": {
    "author": "Nast Smith",
@@ -153176,7 +152858,7 @@
    "status": "new",
    "title": "This GTA 6 Money Glitch Still Works After the Update 💰 #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/fnVAYlrIbmE",
-   "views": 1196
+   "views": 1198
   },
   "yt:fnr1hW9pwMg": {
    "found_at": "2026-11-26T17:00:44Z",
@@ -154153,7 +153835,7 @@
    "status": "new",
    "title": "Funny moments gta6",
    "url": "https://www.youtube.com/shorts/g27bu72cCdY",
-   "views": 395
+   "views": 397
   },
   "yt:g2B0mE2xYOk": {
    "found_at": "2026-11-24T19:50:40Z",
@@ -154278,14 +153960,14 @@
    "id": "g545oJgLlvI",
    "key": "yt:g545oJgLlvI",
    "lang": "en",
-   "likes": 13,
+   "likes": 14,
    "platform": "yt",
    "published_at": "2026-12-06T15:25:00Z",
    "source": "search",
    "status": "new",
    "title": "He Found Beach Parking. In the Ocean. 💀 | GTA 6 #gta6 #gta #funnymoments",
    "url": "https://www.youtube.com/shorts/g545oJgLlvI",
-   "views": 625
+   "views": 708
   },
   "yt:g54ZY2-ktc4": {
    "found_at": "2026-12-06T00:30:41Z",
@@ -154428,7 +154110,7 @@
    "status": "new",
    "title": "Follow my Twitch NellvWRLD #subscribe #gta #funnymoments #gta6 #fyp ##trending",
    "url": "https://www.youtube.com/shorts/g8DVS7wSRrk",
-   "views": 1210
+   "views": 1208
   },
   "yt:g8T4SoYJxco": {
    "author": "L.Y",
@@ -154636,7 +154318,7 @@
    "status": "new",
    "title": "GTA 6 GLITCH IS HILARIOUS 😰 #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/gCbs20yE3G4",
-   "views": 1870
+   "views": 1876
   },
   "yt:gDCS74VpvVk": {
    "author": "GTA Unfiltered",
@@ -154879,7 +154561,7 @@
    "status": "new",
    "title": "Jet Ski on Sand & Pool Chaos?! GTA 6 Wild Clip 😂💦",
    "url": "https://www.youtube.com/shorts/gJNBxmImYiE",
-   "views": 1196
+   "views": 1197
   },
   "yt:gJNIE8jkBbM": {
    "found_at": "2026-12-02T13:30:42Z",
@@ -155927,7 +155609,7 @@
    "status": "new",
    "title": "DEAN'SOPOO FAILS GUN RUNNER | deansocool #shorts",
    "url": "https://www.youtube.com/shorts/gZqcuvneRM4",
-   "views": 1216
+   "views": 1215
   },
   "yt:gZuW3BijE1I": {
    "author": "Hippo Reddy",
@@ -156006,7 +155688,7 @@
    "status": "new",
    "title": "Livello simulazione GTA ✈️✈️✈️✈️ #game #funnymoments #gtavi #gta6",
    "url": "https://www.youtube.com/shorts/g_nl-kG5VWA",
-   "views": 2601
+   "views": 2624
   },
   "yt:gaL3HLOKQsQ": {
    "found_at": "2026-11-25T17:00:43Z",
@@ -156124,14 +155806,14 @@
    "id": "gb8LeKfC2y0",
    "key": "yt:gb8LeKfC2y0",
    "lang": "hi",
-   "likes": 5,
+   "likes": 4,
    "platform": "yt",
    "published_at": "2026-12-06T13:35:20Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 NPCs Are Getting TOO SMART!🤯 #gta6 #gaming #iamdeepak",
    "url": "https://www.youtube.com/shorts/gb8LeKfC2y0",
-   "views": 223
+   "views": 216
   },
   "yt:gb9xplrCuZg": {
    "author": "Fora da Missão",
@@ -156185,7 +155867,7 @@
    "id": "gcbJatx_T60",
    "key": "yt:gcbJatx_T60",
    "lang": "en",
-   "likes": 53,
+   "likes": 54,
    "platform": "yt",
    "published_at": "2026-12-05T02:03:14Z",
    "source": "search",
@@ -156324,7 +156006,7 @@
    "status": "new",
    "title": "🚲 GTA 6 Flying Bike Glitch Is BACK?! 😱🔥 #shorts",
    "url": "https://www.youtube.com/shorts/gegRIYIAwdo",
-   "views": 1347
+   "views": 1348
   },
   "yt:gfPeUFtQfRE": {
    "found_at": "2026-11-29T16:00:40Z",
@@ -156455,14 +156137,14 @@
    "id": "gjN7iYMtJF0",
    "key": "yt:gjN7iYMtJF0",
    "lang": "en",
-   "likes": 128,
+   "likes": 132,
    "platform": "yt",
    "published_at": "2026-12-05T19:00:21Z",
    "source": "search",
    "status": "new",
    "title": "The GTA 6 NPC Who Realized They’re Trapped Inside a Video Game",
    "url": "https://www.youtube.com/shorts/gjN7iYMtJF0",
-   "views": 2728
+   "views": 2742
   },
   "yt:gjbCSqSXr8w": {
    "author": "Mr Zyrex",
@@ -156726,7 +156408,7 @@
    "status": "new",
    "title": "These GTA 6 NPC DONT CARE !!! #gta #funny #gta6",
    "url": "https://www.youtube.com/shorts/gpQaK4giLTI",
-   "views": 1349
+   "views": 1326
   },
   "yt:gq-aoM6EwIY": {
    "author": "TheFacelessYoutuber",
@@ -156763,7 +156445,7 @@
   "yt:gqd-25lrjPM": {
    "author": "GTA6 Vice City Hub",
    "channel_id": "UCIiyssySdTXgipU4xAThtRQ",
-   "comments": 5,
+   "comments": 6,
    "duration": 37,
    "found_at": "2026-12-06T15:30:50Z",
    "id": "gqd-25lrjPM",
@@ -156776,7 +156458,7 @@
    "status": "new",
    "title": "Bike gliding is back 🔥 #gta6 #gta5 #gtaonline #stunt #viral #gta #bike",
    "url": "https://www.youtube.com/shorts/gqd-25lrjPM",
-   "views": 2256
+   "views": 2324
   },
   "yt:gqe6x0WfVRU": {
    "author": "Суетович",
@@ -156905,14 +156587,14 @@
    "id": "gsqPGOvXL6w",
    "key": "yt:gsqPGOvXL6w",
    "lang": "en",
-   "likes": 29,
+   "likes": 30,
    "platform": "yt",
    "published_at": "2026-12-05T01:00:37Z",
    "source": "search",
    "status": "new",
    "title": "Trying another stunt in GTA 6.",
    "url": "https://www.youtube.com/shorts/gsqPGOvXL6w",
-   "views": 3759
+   "views": 3771
   },
   "yt:gsuuTj4zdkw": {
    "author": "Código Aberto",
@@ -157102,7 +156784,7 @@
    "status": "new",
    "title": "GTA 6 INFINITE MONEY GLITCH! 💰 Easy Stash Bag Trick (PS5)",
    "url": "https://www.youtube.com/shorts/gwVF9JEvfLs",
-   "views": 593
+   "views": 591
   },
   "yt:gwz9RAKtIXE": {
    "author": "deloe",
@@ -157183,7 +156865,7 @@
    "status": "new",
    "title": "awkward #gta6 #gtavi #clips",
    "url": "https://www.youtube.com/shorts/gxqyilJZOwI",
-   "views": 1189
+   "views": 1191
   },
   "yt:gySXpdMvwYU": {
    "author": "Garrisnn LIVE",
@@ -157255,14 +156937,14 @@
    "id": "gzvY6EKIyxo",
    "key": "yt:gzvY6EKIyxo",
    "lang": "hi",
-   "likes": 37,
+   "likes": 38,
    "platform": "yt",
    "published_at": "2026-12-05T14:34:12Z",
    "source": "search",
    "status": "new",
    "title": "NEW First Person Glitch With Lucia in GTA 6! 🔥 #gta6 #gta",
    "url": "https://www.youtube.com/shorts/gzvY6EKIyxo",
-   "views": 3525
+   "views": 3578
   },
   "yt:h-0seNToOq8": {
    "author": "Kill4Pink",
@@ -157315,7 +156997,7 @@
    "status": "new",
    "title": "Lucia's mom deserves DEATH! | GTA 6 funny moments",
    "url": "https://www.youtube.com/shorts/h0LwHH_z-cc",
-   "views": 753
+   "views": 750
   },
   "yt:h0Uxo25vgqk": {
    "found_at": "2026-12-02T02:00:43Z",
@@ -157641,14 +157323,14 @@
    "id": "h5MlVgU63BI",
    "key": "yt:h5MlVgU63BI",
    "lang": "zx",
-   "likes": 8,
+   "likes": 7,
    "platform": "yt",
    "published_at": "2026-12-06T05:42:36Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments: Carros Voando 🚗💨 #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/h5MlVgU63BI",
-   "views": 575
+   "views": 579
   },
   "yt:h5RVHSedsss": {
    "found_at": "2026-11-29T19:30:46Z",
@@ -157741,14 +157423,14 @@
    "id": "h8O4E3ji2IA",
    "key": "yt:h8O4E3ji2IA",
    "lang": "en",
-   "likes": 11,
+   "likes": 13,
    "platform": "yt",
    "published_at": "2026-12-06T15:00:37Z",
    "source": "search",
    "status": "new",
    "title": "Lucia vs The Cop | GTA 6 NPC Stories #3",
    "url": "https://www.youtube.com/shorts/h8O4E3ji2IA",
-   "views": 571
+   "views": 660
   },
   "yt:h9OhYkorE14": {
    "author": "Free Roam",
@@ -158469,7 +158151,7 @@
    "status": "new",
    "title": "GTA 6 NPCs don't play around",
    "url": "https://www.youtube.com/shorts/hL8tjb-8b0c",
-   "views": 1774
+   "views": 1802
   },
   "yt:hLAAXgWMLY0": {
    "found_at": "2026-12-05T09:00:41Z",
@@ -159398,7 +159080,7 @@
    "status": "new",
    "title": "GTA 6 Tallest Tower Climb 😂🔥 #shorts #gta6 #ytshorts #funnymoments #gta6clips",
    "url": "https://www.youtube.com/shorts/h_yh9hwB8rk",
-   "views": 342
+   "views": 341
   },
   "yt:haPTbXGxo_M": {
    "found_at": "2026-12-05T19:00:50Z",
@@ -159477,7 +159159,7 @@
    "status": "new",
    "title": "GTA 6 easter egg fail…. #gta6 #fail #new",
    "url": "https://www.youtube.com/shorts/harRkETOjgM",
-   "views": 1538
+   "views": 1537
   },
   "yt:hb9M0lE6cvM": {
    "author": "Papa Clips",
@@ -160065,14 +159747,14 @@
    "id": "hlkCqt8aYHc",
    "key": "yt:hlkCqt8aYHc",
    "lang": "en",
-   "likes": 271,
+   "likes": 273,
    "platform": "yt",
    "published_at": "2026-12-05T18:36:08Z",
    "source": "search",
    "status": "new",
    "title": "GTA 5 Bridge Stunt Challenge 💥 CRAZIEST Crashes & PERFECT LANDING! #shorts #gta5 #gta6 #gtav #gtavi",
    "url": "https://www.youtube.com/shorts/hlkCqt8aYHc",
-   "views": 15696
+   "views": 15796
   },
   "yt:hm23RvALRKY": {
    "author": "Rogue Tommy",
@@ -160449,7 +160131,7 @@
    "status": "new",
    "title": "Best Boyfriend ever! Gta 6 clips #gta6  #funny #clips #viral #boyfriend",
    "url": "https://www.youtube.com/shorts/hq68QJBV36k",
-   "views": 101
+   "views": 114
   },
   "yt:hq6bI5QX2XY": {
    "author": "HashMax Gaming",
@@ -160589,14 +160271,14 @@
    "id": "ht4l59QkMLA",
    "key": "yt:ht4l59QkMLA",
    "lang": "hi",
-   "likes": 25,
+   "likes": 28,
    "platform": "yt",
    "published_at": "2026-12-06T07:30:16Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Party Got OUT OF CONTROL 😂💀 | Funny Moments #gta6",
    "url": "https://www.youtube.com/shorts/ht4l59QkMLA",
-   "views": 3448
+   "views": 3516
   },
   "yt:htQfg4PEANc": {
    "author": "4EMPION",
@@ -160731,7 +160413,7 @@
    "status": "new",
    "title": "GTA 5's Flying Bike Glitch Still Works in GTA 6 🚲",
    "url": "https://www.youtube.com/shorts/hvgEOeHaLpY",
-   "views": 10273
+   "views": 10297
   },
   "yt:hvwI1NrnpHY": {
    "author": "Zacko visuals ",
@@ -160785,7 +160467,7 @@
    "status": "new",
    "title": "Lambo Heist Fail 💀 | Foltyn GTA 6",
    "url": "https://www.youtube.com/shorts/hwOMfMlkLFg",
-   "views": 5721
+   "views": 5754
   },
   "yt:hwjDjjed9L0": {
    "author": "PlayXyra",
@@ -160796,14 +160478,14 @@
    "id": "hwjDjjed9L0",
    "key": "yt:hwjDjjed9L0",
    "lang": "en",
-   "likes": 22,
+   "likes": 23,
    "platform": "yt",
    "published_at": "2026-12-06T09:13:42Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 NPC Logic #1: The Cyclist Who Demanded an Apology #shorts",
    "url": "https://www.youtube.com/shorts/hwjDjjed9L0",
-   "views": 1660
+   "views": 1690
   },
   "yt:hwpSqdbBJjU": {
    "author": "El Takoochie ",
@@ -161500,7 +161182,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Has a Secret Life (Part 3) 😳",
    "url": "https://www.youtube.com/shorts/i9MyKII6-rk",
-   "views": 1768
+   "views": 1769
   },
   "yt:i9f6z8juNco": {
    "author": "ClipVaultDispatch",
@@ -161615,7 +161297,7 @@
    "status": "new",
    "title": "GTA 6 funny moments #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/iBI5Fggs80M",
-   "views": 1026
+   "views": 1025
   },
   "yt:iCQjNnvv6co": {
    "author": "GrandTAuto VI CLIPS",
@@ -161733,7 +161415,7 @@
    "status": "new",
    "title": "Civic hacer a hombre feliz #GTA #GTA6 #GTAVI #STREAMER #STREAM #CLIP",
    "url": "https://www.youtube.com/shorts/iDa9W0kkLn0",
-   "views": 1598
+   "views": 1613
   },
   "yt:iDip_cjkHps": {
    "author": "Hype Vault",
@@ -161751,7 +161433,7 @@
    "status": "new",
    "title": "tourists in GTA 6 are way too dramatic #gta6 #npc #gta",
    "url": "https://www.youtube.com/shorts/iDip_cjkHps",
-   "views": 1613
+   "views": 1695
   },
   "yt:iEJyusxH8OI": {
    "author": "UnknowLay ",
@@ -161805,7 +161487,7 @@
    "status": "new",
    "title": "gta 6 funny moments #gta6 #viral #shorts",
    "url": "https://www.youtube.com/shorts/iEtzXNCO6tQ",
-   "views": 1500
+   "views": 1496
   },
   "yt:iF2MAFO1JcY": {
    "author": "GTA6 VIRAL",
@@ -162140,7 +161822,7 @@
    "status": "new",
    "title": "Ist das Kanye West in GTA 6 ?//PaddelbootTV auf Twitch #gta6 #twitchgermany #short #clip",
    "url": "https://www.youtube.com/shorts/iN2oDK3lq1o",
-   "views": 964
+   "views": 962
   },
   "yt:iN5dQyE7lPE": {
    "author": "JBNX",
@@ -163043,7 +162725,7 @@
    "status": "new",
    "title": "GTA 6 NPC are wild 🤣😭 #gta6 #ps5pro #gta6clips #gta6tips #rockstargames #shortvideo #shorts",
    "url": "https://www.youtube.com/shorts/id8jbhxwcew",
-   "views": 1491
+   "views": 1492
   },
   "yt:id_koudTaAU": {
    "author": "Basu is alive",
@@ -163304,7 +162986,7 @@
    "status": "new",
    "title": "GTA 6 Clip #34",
    "url": "https://www.youtube.com/shorts/ijzwzAiloPU",
-   "views": 6688
+   "views": 6702
   },
   "yt:ijzzziWWpYg": {
    "found_at": "2026-12-01T15:30:44Z",
@@ -163383,7 +163065,7 @@
    "status": "new",
    "title": "I Got Chased by GTA 6 Police While Riding a Scooter! 😭🛵 #GTAVI #GTA6Police",
    "url": "https://www.youtube.com/shorts/ikdOEUfXQsU",
-   "views": 1375
+   "views": 1370
   },
   "yt:iksoQw3Efd4": {
    "author": "ꜱɴɢ ᴄʟɪᴘ  5  🍁",
@@ -163822,7 +163504,7 @@
    "status": "new",
    "title": "GTA 6 clip #gta6 #lucia #clip",
    "url": "https://www.youtube.com/shorts/itdMpeiwprY",
-   "views": 1411
+   "views": 1410
   },
   "yt:ithc9K6QQy0": {
    "found_at": "2026-12-05T09:30:50Z",
@@ -164187,7 +163869,7 @@
    "status": "new",
    "title": "O bug MAIS FÁCIL do GTA 6! 💸😱",
    "url": "https://www.youtube.com/shorts/j-7TYAs3dr0",
-   "views": 1266
+   "views": 1265
   },
   "yt:j-DkTS8Nsw0": {
    "author": "Painfull Gaming",
@@ -164291,7 +163973,7 @@
    "status": "new",
    "title": "GTA 6  NPCs are absolutely 🤣 #shorts #shortvideo #trending #viral #gta6 #grandtheftauto6",
    "url": "https://www.youtube.com/shorts/j252PYfwIi8",
-   "views": 1280
+   "views": 1284
   },
   "yt:j2XsBJMuHlI": {
    "author": "Grungler",
@@ -164459,7 +164141,7 @@
    "status": "new",
    "title": "THIS GTA 6 NPC HAS GOD MODE 😳 IG: @realfoltyn\r- YT: @FoltynFamily\r- TT: @klfoltyn #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/j4vdUpHbLzQ",
-   "views": 429
+   "views": 428
   },
   "yt:j58bD0R02fk": {
    "found_at": "2026-12-02T06:00:41Z",
@@ -165081,7 +164763,7 @@
    "status": "new",
    "title": "Top 4 Wildest GTA VI funny Moments #Shorts #gta6 #funny",
    "url": "https://www.youtube.com/shorts/jE04cjtu_CQ",
-   "views": 960
+   "views": 936
   },
   "yt:jEUfTzy28pg": {
    "author": "Youth India",
@@ -165171,7 +164853,7 @@
    "status": "new",
    "title": "GTA 6 NPC Interactions are Crazy",
    "url": "https://www.youtube.com/shorts/jFnIXu4SLRc",
-   "views": 1005
+   "views": 1051
   },
   "yt:jFu3M1F8fRc": {
    "author": "GTA CITY CLIPPING ",
@@ -165328,7 +165010,7 @@
    "status": "new",
    "title": "GTA6 NPC Trolling Funny Moments #gta6 #shorts",
    "url": "https://www.youtube.com/shorts/jJKoEsay3aI",
-   "views": 1089
+   "views": 1091
   },
   "yt:jKB16pV86hU": {
    "found_at": "2026-12-04T22:30:44Z",
@@ -165464,7 +165146,7 @@
    "status": "new",
    "title": "GTA 6 Already Has Glitches 💀",
    "url": "https://www.youtube.com/shorts/jNqQFT5UGLQ",
-   "views": 22474
+   "views": 22553
   },
   "yt:jNvd4vpJhxU": {
    "author": "NeneFR_Cortes",
@@ -166187,7 +165869,7 @@
    "status": "new",
    "title": "GTA VI shenanigans Pt. 1 #gta6 #gta6clips #gaming #highlights #funnymoments #fyp #shorts",
    "url": "https://www.youtube.com/shorts/jbtvBHyWE_M",
-   "views": 1072
+   "views": 1073
   },
   "yt:jbuHT-fEoK0": {
    "found_at": "2026-11-24T21:50:41Z",
@@ -166302,7 +165984,7 @@
    "status": "new",
    "title": "Funny GTA 6 Fails & Moments",
    "url": "https://www.youtube.com/shorts/jdn7Q1ZAM_g",
-   "views": 26682
+   "views": 26699
   },
   "yt:jeGa1ejRGKY": {
    "found_at": "2026-12-05T08:00:38Z",
@@ -167065,14 +166747,14 @@
    "id": "jrzSZ20kW0w",
    "key": "yt:jrzSZ20kW0w",
    "lang": "en",
-   "likes": 45,
+   "likes": 46,
    "platform": "yt",
    "published_at": "2026-12-06T00:17:10Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Npc Self-Aware",
    "url": "https://www.youtube.com/shorts/jrzSZ20kW0w",
-   "views": 3357
+   "views": 3372
   },
   "yt:js-lzWNSfYw": {
    "author": "Mevhz ",
@@ -167334,7 +167016,7 @@
    "status": "new",
    "title": "I Found Snake in GTA 6 - Funny Moments 😅",
    "url": "https://www.youtube.com/shorts/juWXaRaev3g",
-   "views": 1402
+   "views": 1399
   },
   "yt:jucwIJ4qC_U": {
    "author": "GTA Clips Brz",
@@ -167535,7 +167217,7 @@
    "status": "new",
    "title": "LaSalle pulls off a crazy scooter stunt GTA6 #gta #gta6 #lasalle #stunt",
    "url": "https://www.youtube.com/shorts/jwm0ZKB0ilk",
-   "views": 126639
+   "views": 126855
   },
   "yt:jxxn42qNguc": {
    "author": "Gamerz Dimension",
@@ -167831,7 +167513,7 @@
    "status": "new",
    "title": "Saving Donnie #gta6 #funnymoments #chapter1",
    "url": "https://www.youtube.com/shorts/k3Kp673CHt4",
-   "views": 110
+   "views": 108
   },
   "yt:k3uOXrnm98c": {
    "author": "Waqar Gamings",
@@ -168317,7 +167999,7 @@
    "status": "new",
    "title": "GTA MOTORCYCLE CRASH! 💥 #shorts #gta6 #gta6shorts #funnymoments #viralvideo",
    "url": "https://www.youtube.com/shorts/kAGKflw705Q",
-   "views": 844
+   "views": 857
   },
   "yt:kAZpuYhHt6U": {
    "author": "Universo DS",
@@ -168708,7 +168390,7 @@
    "status": "new",
    "title": "GTA 6 NPC ☠️ #gta6 #fyp #viral",
    "url": "https://www.youtube.com/shorts/kIk6sSj132Y",
-   "views": 2327
+   "views": 2341
   },
   "yt:kJOF6IyJSqw": {
    "author": "SeruIn",
@@ -169227,14 +168909,14 @@
    "id": "kRFKzw6sqBQ",
    "key": "yt:kRFKzw6sqBQ",
    "lang": "en",
-   "likes": 99,
+   "likes": 101,
    "platform": "yt",
    "published_at": "2026-12-05T18:33:51Z",
    "source": "search",
    "status": "new",
    "title": "Wild First Interaction with GTA 6 NPC",
    "url": "https://www.youtube.com/shorts/kRFKzw6sqBQ",
-   "views": 2347
+   "views": 2393
   },
   "yt:kRMW67jrL5c": {
    "author": "GOD TOXIC",
@@ -169284,7 +168966,7 @@
    "status": "new",
    "title": "🚔 GTA 6 Epic Police Chase FAIL 😱 (Nobody Expected This)",
    "url": "https://www.youtube.com/shorts/kSPp8IURL8k",
-   "views": 1782
+   "views": 1781
   },
   "yt:kSvyBnXSZ64": {
    "author": "Cu gaming pro",
@@ -169976,7 +169658,7 @@
    "status": "new",
    "title": "like a pro!! #grandtheftauto6 #gta6 #stunts #policechase #roadrage #scoobyjaim555",
    "url": "https://www.youtube.com/shorts/kdeZOcdV0lI",
-   "views": 1507
+   "views": 1506
   },
   "yt:kdfOyKMy4xo": {
    "found_at": "2026-12-02T22:00:48Z",
@@ -170225,7 +169907,7 @@
    "status": "new",
    "title": "El glitch que deja a Lucía casi sin ropa en GTA 6 😳🔥",
    "url": "https://www.youtube.com/shorts/kh5RF9-JEM0",
-   "views": 15235
+   "views": 15258
   },
   "yt:khHYQnt5dL0": {
    "author": "Tourva",
@@ -170425,7 +170107,7 @@
    "status": "new",
    "title": "GTA 6 NPC Tried to Rizz Lucia in Front of Jason 💀 #gta6",
    "url": "https://www.youtube.com/shorts/kifZsTAE2yc",
-   "views": 10940
+   "views": 11026
   },
   "yt:kj0erOGWbyo": {
    "found_at": "2026-11-27T19:00:39Z",
@@ -170790,7 +170472,7 @@
    "status": "new",
    "title": "Funniest GTA 6 Moments #13: He Flew Over the Bridge 😂",
    "url": "https://www.youtube.com/shorts/kouuhJpA0ag",
-   "views": 1631
+   "views": 1654
   },
   "yt:kow1ZHZN7q8": {
    "found_at": "2026-11-29T21:00:40Z",
@@ -171296,7 +170978,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Needs Help 😂",
    "url": "https://www.youtube.com/shorts/l0x9V3X3BD4",
-   "views": 1149
+   "views": 1150
   },
   "yt:l0xkPHQOVDA": {
    "author": "Wild card-X",
@@ -171485,7 +171167,7 @@
    "status": "new",
    "title": "GTA 6 NPC Just Called Me Crazy",
    "url": "https://www.youtube.com/shorts/l4kbe55Qs08",
-   "views": 1129
+   "views": 1247
   },
   "yt:l4s9SX5OXc8": {
    "author": "Abdo Elkhwisky",
@@ -171616,14 +171298,14 @@
    "id": "l9BK22RuRUI",
    "key": "yt:l9BK22RuRUI",
    "lang": "en",
-   "likes": 11,
+   "likes": 13,
    "platform": "yt",
    "published_at": "2026-12-06T15:30:55Z",
    "source": "search",
    "status": "new",
    "title": "This GTA 6 NPC Thinks Pump Rules Are Mind Control",
    "url": "https://www.youtube.com/shorts/l9BK22RuRUI",
-   "views": 316
+   "views": 389
   },
   "yt:l9RBK60kguM": {
    "author": "FlablulusClips",
@@ -172131,14 +171813,14 @@
    "id": "lGr8prQG-Kg",
    "key": "yt:lGr8prQG-Kg",
    "lang": "en",
-   "likes": 413,
+   "likes": 414,
    "platform": "yt",
    "published_at": "2026-12-05T06:59:16Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 NPCs drive like 😭💀 #grandtheftauto6 #gtavi #gta6 #gaming",
    "url": "https://www.youtube.com/shorts/lGr8prQG-Kg",
-   "views": 7886
+   "views": 7895
   },
   "yt:lH0HOm6yNoU": {
    "author": "RP Moments",
@@ -172224,7 +171906,7 @@
    "status": "new",
    "title": "me when even the GTA 6 NPC can't watch my girlfriend drive",
    "url": "https://www.youtube.com/shorts/lIHMtdwEZSI",
-   "views": 1217
+   "views": 1220
   },
   "yt:lIbM2qIZotg": {
    "author": "Sam Gaming OP",
@@ -173012,7 +172694,7 @@
    "status": "new",
    "title": "GTA 6 NPCs are INSANE #gta #gta6 #gta6game #grandtheftauto",
    "url": "https://www.youtube.com/shorts/lUr7K-FiPMs",
-   "views": 1237
+   "views": 1238
   },
   "yt:lUzKtn5nusA": {
    "found_at": "2026-11-28T03:30:39Z",
@@ -173174,7 +172856,7 @@
    "status": "new",
    "title": "Wife Wants Him OUT! 😂💀 | GTA 6 Funny Moments #shorts #shortsfeed  #gta6 #gta #gaming",
    "url": "https://www.youtube.com/shorts/lXeS_m758CM",
-   "views": 1244
+   "views": 1246
   },
   "yt:lY4qKIBx-Kk": {
    "author": "Vice Chaos",
@@ -174201,7 +173883,7 @@
    "status": "new",
    "title": "Somebody followed a GTA 6 NPC all day. He never went home #shorts #gtavi",
    "url": "https://www.youtube.com/shorts/lpu2BjE-Adc",
-   "views": 1279
+   "views": 1278
   },
   "yt:lq6OnFsKFp4": {
    "author": "БОРИС БРИТВА ГТА 6",
@@ -174652,7 +174334,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Has a Secret Life (Part 2) 😳",
    "url": "https://www.youtube.com/shorts/lx1MNzlSUVA",
-   "views": 1813
+   "views": 1824
   },
   "yt:lxSC8fj3cPs": {
    "author": "WizardFist",
@@ -174670,7 +174352,7 @@
    "status": "new",
    "title": "التحفة قادمة 🔥🔥💜#johnwick #جون_ويك #clip #العاب #gtavi",
    "url": "https://www.youtube.com/shorts/lxSC8fj3cPs",
-   "views": 104
+   "views": 105
   },
   "yt:lxVae7DxhCE": {
    "author": "Vibe Mood Pick",
@@ -174869,7 +174551,7 @@
    "status": "new",
    "title": "Você não vai acreditar nesse Easter egg do Hulk no GTA 6 😱 #gta6 #gtavi #glitch",
    "url": "https://www.youtube.com/shorts/m-VZNDScPuc",
-   "views": 981
+   "views": 1040
   },
   "yt:m-sfK3kQhs0": {
    "found_at": "2026-12-03T11:30:40Z",
@@ -176926,7 +176608,7 @@
    "status": "new",
    "title": "GTA 6 NPC's GOT IT😭 #gta6 #gta #gtavi #gamingshorts",
    "url": "https://www.youtube.com/shorts/mZ9hk3m71BE",
-   "views": 1391
+   "views": 1395
   },
   "yt:mZYiQsrgWQs": {
    "author": "Millz_vk",
@@ -177352,7 +177034,7 @@
    "status": "new",
    "title": "GTA 6 Scooter Is Floating in Mid-Air 😭 Physics Glitch #40 #shorts",
    "url": "https://www.youtube.com/shorts/mfqeWthFYjU",
-   "views": 1009
+   "views": 1012
   },
   "yt:mg0IXrow4-s": {
    "author": "Unicórnio Mandrake",
@@ -177549,7 +177231,7 @@
    "status": "new",
    "title": "Peanut Tows a Safe Through a GTA 6 Police Chase",
    "url": "https://www.youtube.com/shorts/miYljrLByNI",
-   "views": 1374
+   "views": 1369
   },
   "yt:mjb4wrYFigU": {
    "author": "MEGAROCK",
@@ -178058,7 +177740,7 @@
    "status": "new",
    "title": "GTA 6 Geld: Farm nicht in Kapitel 1! So geht's ohne Glitch #shorts",
    "url": "https://www.youtube.com/shorts/mrAK-XW5K8Q",
-   "views": 1127
+   "views": 1116
   },
   "yt:mr_ZAeHL5BU": {
    "author": "Farcical",
@@ -178076,7 +177758,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments, check out the full video linked below #gta6 #funnymoments #funnyvideo #gta",
    "url": "https://www.youtube.com/shorts/mr_ZAeHL5BU",
-   "views": 1192
+   "views": 1191
   },
   "yt:mraA2sA9Xck": {
    "author": "Justin Wilson",
@@ -178345,14 +178027,14 @@
    "id": "mvnMC3nvAjg",
    "key": "yt:mvnMC3nvAjg",
    "lang": "en",
-   "likes": 70,
+   "likes": 72,
    "platform": "yt",
    "published_at": "2026-12-05T12:30:37Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 Funny Moments You Won't Believe 😂 #gta6 #funny #gaming",
    "url": "https://www.youtube.com/shorts/mvnMC3nvAjg",
-   "views": 1455
+   "views": 1462
   },
   "yt:mvqxFgpO3Xs": {
    "author": "5 RubaGamer தமிழ்",
@@ -178700,20 +178382,20 @@
   "yt:n1oBIv_aDvk": {
    "author": "Glock19VI",
    "channel_id": "UCcv7p27sNfBapHZuW3i2seQ",
-   "comments": 13,
+   "comments": 14,
    "duration": 57,
    "found_at": "2026-12-04T23:00:43Z",
    "id": "n1oBIv_aDvk",
    "key": "yt:n1oBIv_aDvk",
    "lang": "en",
-   "likes": 200,
+   "likes": 201,
    "platform": "yt",
    "published_at": "2026-12-04T20:27:01Z",
    "source": "search",
    "status": "new",
    "title": "These GTA 6 NPC Interactions are wild 🤯 #gta #gta6 #gtavi #gtavicecity",
    "url": "https://www.youtube.com/shorts/n1oBIv_aDvk",
-   "views": 8678
+   "views": 8696
   },
   "yt:n1r4Zs6HT2E": {
    "author": "Skigma",
@@ -179195,24 +178877,6 @@
    "url": "https://www.youtube.com/shorts/n9xA_EhsPqk",
    "views": 2246
   },
-  "yt:nABVsWa2Es0": {
-   "author": "Caso Raro",
-   "channel_id": "UCsQTqWUnwTpibR3h5Q-WURA",
-   "comments": 1,
-   "duration": 30,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "nABVsWa2Es0",
-   "key": "yt:nABVsWa2Es0",
-   "lang": "es",
-   "likes": 23,
-   "platform": "yt",
-   "published_at": "2026-11-22T16:06:32Z",
-   "source": "search",
-   "status": "expired",
-   "title": "GLITCH de DINERO INFINITO en GTA 6 💸 (úsalo antes del parche)",
-   "url": "https://www.youtube.com/shorts/nABVsWa2Es0",
-   "views": 1390
-  },
   "yt:nAmgCIgi7TI": {
    "author": "AsstaFJ",
    "channel_id": "UCfFQur7TUR7qKZVONo1KeNw",
@@ -179662,14 +179326,14 @@
    "id": "nGNlpxppcUw",
    "key": "yt:nGNlpxppcUw",
    "lang": "en",
-   "likes": 289,
+   "likes": 291,
    "platform": "yt",
    "published_at": "2026-12-04T17:56:43Z",
    "source": "search",
    "status": "new",
    "title": "I HAVE BEEN SAVING THIS FOR A SPECIAL OCCASION! LOL 🤣 #gta6 #funny #moments",
    "url": "https://www.youtube.com/shorts/nGNlpxppcUw",
-   "views": 6922
+   "views": 6939
   },
   "yt:nGteG21vgms": {
    "author": "Five Star Facts",
@@ -180130,7 +179794,7 @@
    "status": "new",
    "title": "Coringa viu um NPC do GTA 6 sair apertado do carro e surtou: 'olha a física do game!' 😂 #coringa",
    "url": "https://www.youtube.com/shorts/nRcQFQXhXi4",
-   "views": 11279
+   "views": 11331
   },
   "yt:nReqdmb5txk": {
    "found_at": "2026-11-28T00:30:39Z",
@@ -180357,7 +180021,7 @@
    "status": "new",
    "title": "GTA 6 Money Glitch - Double Your Stash Bag",
    "url": "https://www.youtube.com/shorts/nWIVbcMsN1g",
-   "views": 9233
+   "views": 9261
   },
   "yt:nWK2UKpmo2g": {
    "found_at": "2026-11-27T23:30:41Z",
@@ -180871,14 +180535,14 @@
    "id": "neUU5idN-vo",
    "key": "yt:neUU5idN-vo",
    "lang": "en",
-   "likes": 35,
+   "likes": 36,
    "platform": "yt",
    "published_at": "2026-12-05T22:43:45Z",
    "source": "search",
    "status": "new",
    "title": "$5,000,000 in 60 Seconds! NEW DUPLICATE MONEY GLITCH! (Unlimited) in GTA 6 🫪",
    "url": "https://www.youtube.com/shorts/neUU5idN-vo",
-   "views": 2203
+   "views": 2290
   },
   "yt:neroGceYDDU": {
    "author": "NoScopeMoments",
@@ -180957,7 +180621,7 @@
    "status": "new",
    "title": "Tudo perdido🥀 #gta #gta6 #fail",
    "url": "https://www.youtube.com/shorts/nfAIp0ZVHGc",
-   "views": 1902
+   "views": 1903
   },
   "yt:nfJMGIZsX_c": {
    "found_at": "2026-11-27T12:00:45Z",
@@ -181057,7 +180721,7 @@
    "status": "new",
    "title": "GTA 6 crazy moments 💀😂",
    "url": "https://www.youtube.com/shorts/ngetPvUbWUo",
-   "views": 1127
+   "views": 1126
   },
   "yt:nggquZPepEA": {
    "found_at": "2026-12-01T20:30:49Z",
@@ -181412,7 +181076,7 @@
    "status": "new",
    "title": "@FoltynFamily  Followed a Scooter NPC in GTA 6 and THIS Happened 💀 #shorts",
    "url": "https://www.youtube.com/shorts/nmeJKVP-_iI",
-   "views": 1294
+   "views": 1286
   },
   "yt:nmkDrlNPlfI": {
    "author": "Five_Art",
@@ -181551,7 +181215,7 @@
    "status": "new",
    "title": "GTA 6 NPC You Beat Up Tracks You Down and Confronts You",
    "url": "https://www.youtube.com/shorts/nr69I1seiaA",
-   "views": 415
+   "views": 427
   },
   "yt:nr6gqCymWsw": {
    "found_at": "2026-11-28T09:00:48Z",
@@ -181683,7 +181347,7 @@
    "status": "new",
    "title": "GTA6 Funny Moments🤣 #shorts  #gta6 #funny",
    "url": "https://www.youtube.com/shorts/ntbmvrZy1eA",
-   "views": 1326
+   "views": 1324
   },
   "yt:nthP-D3qLyk": {
    "author": "Nikita NNN",
@@ -182191,7 +181855,7 @@
    "status": "new",
    "title": "FIRST PERSON glitch karte hain! CarryMinati GTA 6",
    "url": "https://www.youtube.com/shorts/o-1qYdCtdgk",
-   "views": 314
+   "views": 307
   },
   "yt:o-2aZjLBXbk": {
    "author": "Captain_Creezy",
@@ -183737,7 +183401,7 @@
    "status": "new",
    "title": "GTA 6 WTF & Funny Moments!",
    "url": "https://www.youtube.com/shorts/oSEXltXJwPQ",
-   "views": 1220
+   "views": 1199
   },
   "yt:oSKE3MX-KjA": {
    "found_at": "2026-11-30T02:00:42Z",
@@ -183787,7 +183451,7 @@
    "status": "new",
    "title": "Infinite Money Glitch #viral #fyp #gta6 #tipps #money",
    "url": "https://www.youtube.com/shorts/oT4HGhJnpNw",
-   "views": 1032
+   "views": 1017
   },
   "yt:oTDPDBZ1gpM": {
    "author": "GTA 6 Gameplay",
@@ -184099,7 +183763,7 @@
    "status": "new",
    "title": "INSANE GLITCH WTF #gta6  #glitch",
    "url": "https://www.youtube.com/shorts/oXYEcb4k2Ks",
-   "views": 1235
+   "views": 1236
   },
   "yt:oXazxmoWhfI": {
    "found_at": "2026-11-23T21:40:41Z",
@@ -184541,7 +184205,7 @@
    "status": "new",
    "title": "Mon meilleur clip sur GTA 6 #gta6 #shorts #gaming",
    "url": "https://www.youtube.com/shorts/oeUvQ2HIh6Q",
-   "views": 1888
+   "views": 1756
   },
   "yt:ofGhBAKaSWw": {
    "found_at": "2026-12-06T16:00:39Z",
@@ -184942,7 +184606,7 @@
    "status": "new",
    "title": "GTA 6 funny moments part 2 #gameplay",
    "url": "https://www.youtube.com/shorts/onXIdunbS0Q",
-   "views": 1384
+   "views": 1447
   },
   "yt:opFzTqr7OlE": {
    "author": "BurntPeanut Takes",
@@ -184996,7 +184660,7 @@
    "status": "new",
    "title": "GTA 6 CAR GLITCH EXPOSED?! DID ROCKSTAR BREAK THE PHYSICS?! 💀🔥",
    "url": "https://www.youtube.com/shorts/oqKRvNhLjQU",
-   "views": 6489
+   "views": 6566
   },
   "yt:oqprGnOR0y0": {
    "found_at": "2026-12-05T20:30:41Z",
@@ -185640,7 +185304,7 @@
    "status": "new",
    "title": "Ho incontrato il BIGFOOT su GTA 6?! 😱 #shorts  #gamingitalia #gta6 #funnymoments",
    "url": "https://www.youtube.com/shorts/p5e00III31g",
-   "views": 1342
+   "views": 1274
   },
   "yt:p66eKQDeJlw": {
    "author": "Sumyunguy132",
@@ -185987,7 +185651,7 @@
    "status": "new",
    "title": "GTA 6 NPC Picked the WRONG Fight! 😂 (Glock Switch Location)",
    "url": "https://www.youtube.com/shorts/pClHTR67wQA",
-   "views": 333
+   "views": 340
   },
   "yt:pDC-n81UdM4": {
    "found_at": "2026-11-28T06:30:39Z",
@@ -186960,7 +186624,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Secretly Know When You're Listening 🤯",
    "url": "https://www.youtube.com/shorts/pYAS-PbD0ZI",
-   "views": 1204
+   "views": 1206
   },
   "yt:pYAeMvJo29I": {
    "found_at": "2026-11-30T18:00:40Z",
@@ -187409,7 +187073,7 @@
    "status": "new",
    "title": "GTA 6 NPCs don't play 💀 #GTA6",
    "url": "https://www.youtube.com/shorts/pdcSIeULdPw",
-   "views": 1181
+   "views": 1168
   },
   "yt:peVjWh8xyfc": {
    "found_at": "2026-11-27T10:30:41Z",
@@ -187721,7 +187385,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Panics When You Step Into Her Elevator",
    "url": "https://www.youtube.com/shorts/pk9yOYsY7l4",
-   "views": 1062
+   "views": 1069
   },
   "yt:pkZcXGElSqg": {
    "author": "Ryan",
@@ -187942,7 +187606,7 @@
    "status": "new",
    "title": "#gameplay #gta #funnyvideo #funnymoments #gta6",
    "url": "https://www.youtube.com/shorts/pp6XO5xB6n8",
-   "views": 1143
+   "views": 1144
   },
   "yt:ppLB-0Krb14": {
    "found_at": "2026-12-04T22:00:38Z",
@@ -188302,13 +187966,6 @@
    "found_at": "2026-11-23T21:10:45Z",
    "id": "pw55glZytBA",
    "key": "yt:pw55glZytBA",
-   "platform": "yt",
-   "status": "rejected"
-  },
-  "yt:pwFgt23cK5Q": {
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "pwFgt23cK5Q",
-   "key": "yt:pwFgt23cK5Q",
    "platform": "yt",
    "status": "rejected"
   },
@@ -189345,7 +189002,7 @@
    "status": "new",
    "title": "GTA6 - NPCs Didn’t See This Coming #shorts #gta6 #gta",
    "url": "https://www.youtube.com/shorts/q8zlTl5EC1M",
-   "views": 14128
+   "views": 14146
   },
   "yt:q99-RSa497M": {
    "author": "ImBones",
@@ -189947,7 +189604,7 @@
    "status": "new",
    "title": "Random Road Event - Saving A GTA 6 NPC 🚗🔥 #gta6",
    "url": "https://www.youtube.com/shorts/qILIEPxXqV4",
-   "views": 1195
+   "views": 1199
   },
   "yt:qIRb65hOTm8": {
    "author": "THARVEX Vice City",
@@ -190260,7 +189917,7 @@
    "status": "new",
    "title": "Yeyetwich #moment #clip #gtavi #gta #humour",
    "url": "https://www.youtube.com/shorts/qNcxRJCnf_0",
-   "views": 1306
+   "views": 1401
   },
   "yt:qO9lEiRKYmU": {
    "found_at": "2026-11-28T06:30:39Z",
@@ -191321,7 +190978,7 @@
    "status": "new",
    "title": "This GTA 6 Money Glitch SURVIVED the Patch! ($1M Fast)",
    "url": "https://www.youtube.com/shorts/qfxZKaOCrfU",
-   "views": 7481
+   "views": 7590
   },
   "yt:qgM3zQzgEP0": {
    "found_at": "2026-11-25T09:20:43Z",
@@ -191407,7 +191064,7 @@
    "status": "new",
    "title": "Funniest GTA 6 Moments #10: He Jumped the Whole River 😂",
    "url": "https://www.youtube.com/shorts/qhKIk4GDcgM",
-   "views": 4580
+   "views": 4654
   },
   "yt:qhZlPuLjpXs": {
    "author": "Rambotheone",
@@ -192737,14 +192394,14 @@
    "id": "r3XKAZwg-5o",
    "key": "yt:r3XKAZwg-5o",
    "lang": "ur",
-   "likes": 8,
+   "likes": 9,
    "platform": "yt",
    "published_at": "2026-12-06T09:04:53Z",
    "source": "search",
    "status": "new",
    "title": "Be honest... are GTA 6 NPCs smarter than you? 💀😂#GTA6 #GTAVI #Shorts #Gaming #NPC#jasonreactnpcs",
    "url": "https://www.youtube.com/shorts/r3XKAZwg-5o",
-   "views": 536
+   "views": 542
   },
   "yt:r3XuLhTS0-o": {
    "author": "HappyOyster",
@@ -192823,7 +192480,7 @@
    "status": "new",
    "title": "Jason Won't Stop Touching His Head In GTA 6 😭 #funnymoments #gta6 #grandtheftauto6 #rockstargames",
    "url": "https://www.youtube.com/shorts/r4BxxDPEvLk",
-   "views": 1608
+   "views": 1611
   },
   "yt:r4UOCfe878Q": {
    "author": "GTA Expert Life",
@@ -193153,34 +192810,6 @@
    "title": "GTA 6 Mythpat Funny Movement #shorts #gta6 #funnymoments #viralshorts #ytshorts",
    "url": "https://www.youtube.com/shorts/rA3XxE_I6ho",
    "views": 7341
-  },
-  "yt:rAVEHw5F_6c": {
-   "author": "drag99_",
-   "auto_at": "2026-11-23T10:18:41Z",
-   "channel_id": "UC0ZruyZY2o-n0tkFNH6he2A",
-   "comments": 5,
-   "duration": 62,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "rAVEHw5F_6c",
-   "key": "yt:rAVEHw5F_6c",
-   "lang": "it",
-   "likes": 694,
-   "mod_msgs": [],
-   "mod_sent_at": "2026-11-23T07:30:41Z",
-   "platform": "yt",
-   "published_at": "2026-11-22T15:30:04Z",
-   "shown": {
-    "comments": 3,
-    "likes": 266,
-    "views": 6460
-   },
-   "source": "search",
-   "status": "rejected",
-   "thumb_hash": "6864b3d656515b18",
-   "title": "GLITCH DEFINITIVO PER AVERE SOLDI INFINITI SU GTA 6! #gta6 #gta #glitch #gameplay #money",
-   "tracked_at": "2026-11-25T14:50:41Z",
-   "url": "https://www.youtube.com/shorts/rAVEHw5F_6c",
-   "views": 16560
   },
   "yt:rAalvg1SgO0": {
    "author": "Pixolara Gaming",
@@ -194358,7 +193987,7 @@
    "status": "new",
    "title": "GTA 6 NPC Asked to Hold My Gun… 💀 #gta6",
    "url": "https://www.youtube.com/shorts/rbseFlyQf2g",
-   "views": 11370
+   "views": 11983
   },
   "yt:rbwGbrDqECc": {
    "author": " @NIHONJIN",
@@ -194376,7 +194005,7 @@
    "status": "new",
    "title": "GTA 6 NPC PART 2 #rockstargames #gta6 #gta6ai",
    "url": "https://www.youtube.com/shorts/rbwGbrDqECc",
-   "views": 4
+   "views": 6
   },
   "yt:rcWgY2y6pK8": {
    "author": "Levelz Gaming",
@@ -194718,24 +194347,6 @@
    "platform": "yt",
    "status": "rejected"
   },
-  "yt:rjd5JPXI_-o": {
-   "author": "Southern Vice",
-   "channel_id": "UCHh6fi0Up-I-OoCMssoNxxg",
-   "comments": 7,
-   "duration": 24,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "rjd5JPXI_-o",
-   "key": "yt:rjd5JPXI_-o",
-   "lang": "en",
-   "likes": 27,
-   "platform": "yt",
-   "published_at": "2026-11-20T19:36:38Z",
-   "source": "search",
-   "status": "expired",
-   "title": "STUNT JUMPS in GTA 6! PT.1 #shorts #gta6 #gtavi",
-   "url": "https://www.youtube.com/shorts/rjd5JPXI_-o",
-   "views": 1766
-  },
   "yt:rjuhm_m83N4": {
    "author": "KnoxWanted",
    "channel_id": "UCfkFT0O6I3JpCGIaclGLDTg",
@@ -194860,14 +194471,14 @@
    "id": "rlo4pUXLUU0",
    "key": "yt:rlo4pUXLUU0",
    "lang": "en",
-   "likes": 89,
+   "likes": 90,
    "platform": "yt",
    "published_at": "2026-12-06T02:53:24Z",
    "source": "search",
    "status": "new",
    "title": "GTA 6 – Did Someone Say Yoga?! 😂 | Grand Theft Auto VI Funny Moments",
    "url": "https://www.youtube.com/shorts/rlo4pUXLUU0",
-   "views": 6429
+   "views": 6551
   },
   "yt:rlxhFwdPM04": {
    "found_at": "2026-12-01T18:00:51Z",
@@ -195325,7 +194936,7 @@
    "status": "new",
    "title": "UHN's reaction to this GTA 6 car glitch says it all",
    "url": "https://www.youtube.com/shorts/rwA6BPjs1e8",
-   "views": 12366
+   "views": 12404
   },
   "yt:rwATeThcmug": {
    "found_at": "2026-12-06T05:30:47Z",
@@ -196815,7 +196426,7 @@
    "status": "new",
    "title": "GTA 6: Auto dreht sich plötzlich im Straßenrennen – Bug oder Fahrfehler? 🌀",
    "url": "https://www.youtube.com/shorts/sIFa-a4JMB4",
-   "views": 1259
+   "views": 1264
   },
   "yt:sJ3mWs47FHg": {
    "author": "GTA VI Clips",
@@ -198161,7 +197772,7 @@
    "status": "new",
    "title": "This GTA 6 Prologue Clip Escalated Fast #Shorts #gta6",
    "url": "https://www.youtube.com/shorts/sk0UEhYYS4o",
-   "views": 1297
+   "views": 1299
   },
   "yt:sk5cbHV3dbg": {
    "author": "Extra Duane",
@@ -199283,7 +198894,7 @@
    "status": "new",
    "title": "He Played GTA 6 So Violently the NPCs Run From Him Now",
    "url": "https://www.youtube.com/shorts/t42ffvN6SuY",
-   "views": 419
+   "views": 415
   },
   "yt:t4FQTLaZkH4": {
    "author": "Codigo MEMERXD",
@@ -200272,7 +199883,7 @@
    "status": "new",
    "title": "GTA 6 Fail Moments 😅",
    "url": "https://www.youtube.com/shorts/tOxyJwu4Q54",
-   "views": 1681
+   "views": 1677
   },
   "yt:tP6ykKyr3TE": {
    "found_at": "2026-11-25T07:20:44Z",
@@ -201011,7 +200622,7 @@
    "status": "new",
    "title": "GTA 6 NPCs gossip on the phone like real people 😭 #shorts",
    "url": "https://www.youtube.com/shorts/teGX_O64KYc",
-   "views": 8359
+   "views": 8367
   },
   "yt:tewWYcR9tEA": {
    "author": "Gotbeezz",
@@ -201325,7 +200936,7 @@
    "status": "new",
    "title": "This GTA 6 NPC wanted $1000 for a secret 💀",
    "url": "https://www.youtube.com/shorts/tmJb-7Gp4gM",
-   "views": 1313
+   "views": 1315
   },
   "yt:tmSkG7iicl0": {
    "found_at": "2026-11-30T09:00:45Z",
@@ -201752,7 +201363,7 @@
    "status": "new",
    "title": "GTA 5 ENHANCED - Clean Stunt MAXED OUT 2K QHD #gta #gta5 #ps5 #gta6",
    "url": "https://www.youtube.com/shorts/txfMCzTdacU",
-   "views": 12151
+   "views": 12204
   },
   "yt:txgepfkw8Ho": {
    "found_at": "2026-12-04T21:30:44Z",
@@ -203059,14 +202670,14 @@
    "id": "uG64fqPrU5M",
    "key": "yt:uG64fqPrU5M",
    "lang": "pt",
-   "likes": 12,
+   "likes": 13,
    "platform": "yt",
    "published_at": "2026-12-05T23:00:26Z",
    "source": "search",
    "status": "new",
    "title": "o bug do petisco no GTA 6 #gta #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/uG64fqPrU5M",
-   "views": 1214
+   "views": 1216
   },
   "yt:uG6s4uIdPAg": {
    "author": "Dank Eggroll",
@@ -203242,7 +202853,7 @@
    "status": "new",
    "title": "gta 6 random funny moments #gta6  #gtavi  #gta6funnymoments",
    "url": "https://www.youtube.com/shorts/uIJ9n5krvfA",
-   "views": 540
+   "views": 559
   },
   "yt:uIif03lL7Kc": {
    "found_at": "2026-11-30T17:30:41Z",
@@ -203497,7 +203108,7 @@
    "status": "new",
    "title": "😱 GTA 6 NPC Has a HEART ATTACK During a Robbery 💀",
    "url": "https://www.youtube.com/shorts/uLsPDl1-OnE",
-   "views": 1349
+   "views": 1348
   },
   "yt:uLxA4aDUI5w": {
    "found_at": "2026-12-03T09:30:48Z",
@@ -203890,7 +203501,7 @@
    "status": "new",
    "title": "Crazy GTA VI npc 😂😳 #gta6 #gta6clips #gaming #highlights #funnymoments #fyp #shorts",
    "url": "https://www.youtube.com/shorts/uSrVmpOMCLg",
-   "views": 1077
+   "views": 1080
   },
   "yt:uStjVyx6QuE": {
    "author": "GTA 6 Clips EN",
@@ -203969,7 +203580,7 @@
    "status": "new",
    "title": "GTA 6 Money Glitch OVER $1M In Just 1 Bag!",
    "url": "https://www.youtube.com/shorts/uUL5FiGuJcU",
-   "views": 1048
+   "views": 1051
   },
   "yt:uUcEZMwhvZw": {
    "author": "Llamacut",
@@ -204635,7 +204246,7 @@
    "status": "new",
    "title": "GTA 6 Police Chases Are INSANE 🚔 #shorts #gta6",
    "url": "https://www.youtube.com/shorts/udQEI6Eh97A",
-   "views": 1461
+   "views": 1462
   },
   "yt:udjJFyUGDoA": {
    "author": "yahkiem",
@@ -204910,7 +204521,7 @@
    "status": "new",
    "title": "GTA 6; GIL’S ARENA BATTLE MODE is DANGEROUSLY HILARIOUS‼️#clip #share #gta6",
    "url": "https://www.youtube.com/shorts/uliRrokXrGc",
-   "views": 20
+   "views": 18
   },
   "yt:um7HHDLEQQ8": {
    "author": "YT.Ghost",
@@ -205057,7 +204668,7 @@
    "status": "new",
    "title": "GTA 6 funny moments: \"Learn to drive!\" 🚗💀",
    "url": "https://www.youtube.com/shorts/uoD01GIr_tY",
-   "views": 1025
+   "views": 1038
   },
   "yt:uoM1MGDWSJw": {
    "author": "Liquidsgta ",
@@ -205326,7 +204937,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments: I Crashed My Bike, So I Stole a Scooter 🛵",
    "url": "https://www.youtube.com/shorts/urMkK0ZaV1o",
-   "views": 1583
+   "views": 1579
   },
   "yt:urX17TRmXhE": {
    "author": "SeruIn",
@@ -205952,7 +205563,7 @@
    "status": "new",
    "title": "Creo una mega rampa para los NPCs en GTA 6 🚗",
    "url": "https://www.youtube.com/shorts/v25qDaUzQHA",
-   "views": 1870
+   "views": 1874
   },
   "yt:v2Xee4NOffc": {
    "author": "ChatimanT",
@@ -207126,7 +206737,7 @@
    "status": "new",
    "title": "How To Wake Up DEAD NPCs 🤣💀 | GTA 6",
    "url": "https://www.youtube.com/shorts/vP3iquYloR4",
-   "views": 15524
+   "views": 15554
   },
   "yt:vPEwBtaZMDI": {
    "author": "GTA-VIRALCLIPZ",
@@ -207180,7 +206791,7 @@
    "status": "new",
    "title": "SANTA FORZANDO CLIP en GTA VI 🥀🤣",
    "url": "https://www.youtube.com/shorts/vPZqUSZisfs",
-   "views": 3523
+   "views": 3530
   },
   "yt:vQTk8AVvXcM": {
    "author": "Vice Chaos Fan",
@@ -207216,7 +206827,7 @@
    "status": "new",
    "title": "The Best Money Glitch in GTA 6! Pt2 #shorts #gta6 #gta6glitches #gta6moneyglitch #gta",
    "url": "https://www.youtube.com/shorts/vQluGoIGGes",
-   "views": 1498
+   "views": 1491
   },
   "yt:vQo3MogXs0c": {
    "found_at": "2026-12-05T13:00:39Z",
@@ -207729,7 +207340,7 @@
    "status": "new",
    "title": "САМЫЕ СМЕШНЫЕ БАГИ И ПРИКОЛЫ GTA6 #gta6funny",
    "url": "https://www.youtube.com/shorts/vaflDGznAHI",
-   "views": 788
+   "views": 806
   },
   "yt:var9KGAxTkM": {
    "author": "puraguin",
@@ -208751,7 +208362,7 @@
    "status": "new",
    "title": "GTA 6 NPC Harper Ignores the Warning",
    "url": "https://www.youtube.com/shorts/voY0PIfu7Tg",
-   "views": 127
+   "views": 128
   },
   "yt:vpI4PKgN5CA": {
    "author": "Verozia",
@@ -208902,7 +208513,7 @@
    "status": "new",
    "title": "GTA 6 : NPC's TOUCH LUCIA'S BOYFRIEND! 😂🔥💀😂  #gta6 #gtaonline #gtavi #gamingshorts",
    "url": "https://www.youtube.com/shorts/vrB8Cp9AMNU",
-   "views": 847
+   "views": 862
   },
   "yt:vrHiyRfkO7c": {
    "author": "Aman Playz 09",
@@ -209424,7 +209035,7 @@
    "status": "new",
    "title": "you can't do anything nice...#clips #streamclips #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/w55emfz2bJU",
-   "views": 3211
+   "views": 3215
   },
   "yt:w5OIzvQ-Jdk": {
    "author": "BIIZ GAMERZ",
@@ -209460,7 +209071,7 @@
    "status": "new",
    "title": "Annoying NPCs With a Drone in GTA 6 😂 #gta6 #gta #gtavi #gta6physics",
    "url": "https://www.youtube.com/shorts/w5PAWPR3T6o",
-   "views": 3238
+   "views": 3243
   },
   "yt:w5kud-JZBss": {
    "author": "MBA Gamewala",
@@ -209682,7 +209293,7 @@
    "status": "new",
    "title": "GTA 6 NPCs Are The Real Entertainment 😂",
    "url": "https://www.youtube.com/shorts/wARNV206TQg",
-   "views": 1902
+   "views": 1907
   },
   "yt:wAccJaXHkNs": {
    "author": "Sorcerer Gaming",
@@ -209700,7 +209311,7 @@
    "status": "new",
    "title": "Try This GTA 6 Money Glitch BEFORE Rockstar Patches It! 🔥 #gtavi #shorts",
    "url": "https://www.youtube.com/shorts/wAccJaXHkNs",
-   "views": 1407
+   "views": 1394
   },
   "yt:wAwEmLZ7288": {
    "author": "GTA 6 NATION",
@@ -210122,7 +209733,7 @@
    "status": "new",
    "title": "GTA 6 Funny Moments 1 #shorts #gta #funny #gta6",
    "url": "https://www.youtube.com/shorts/wIDNDmbIY8w",
-   "views": 727
+   "views": 747
   },
   "yt:wIjBj278H9w": {
    "author": "Paurantss",
@@ -210323,7 +209934,7 @@
    "status": "new",
    "title": "GTA 6 npc se siente acosado",
    "url": "https://www.youtube.com/shorts/wMVhySHxiAQ",
-   "views": 702
+   "views": 716
   },
   "yt:wNkTMV_oj-Y": {
    "author": "Easy Play Gamer",
@@ -210684,7 +210295,7 @@
    "status": "new",
    "title": "How to Get Gloves in GTA 6 (It's a Glitch)",
    "url": "https://www.youtube.com/shorts/wWiFbFvtwqk",
-   "views": 986
+   "views": 987
   },
   "yt:wX45kMwfUeU": {
    "found_at": "2026-11-26T11:30:40Z",
@@ -210889,7 +210500,7 @@
    "status": "new",
    "title": "#gta6 #gta #gta6live #gaming #funnymoments #gtav #games #gaminglive #ps5",
    "url": "https://www.youtube.com/shorts/wbHdsFJmIBU",
-   "views": 1158
+   "views": 1153
   },
   "yt:wbXllJdVv-4": {
    "author": "Nast Smith",
@@ -210989,7 +210600,7 @@
    "status": "new",
    "title": "Some ordinary Scooter Kicks clip 💀 GTA 6",
    "url": "https://www.youtube.com/shorts/weEC_V9-1-4",
-   "views": 1017
+   "views": 1019
   },
   "yt:weJ4bdARo8w": {
    "author": "Dim le maudit",
@@ -211668,7 +211279,7 @@
    "status": "new",
    "title": "GTA 6 NPC’s are crazy #gta6 #gta #gtavi #gta6shorts #gta6clips",
    "url": "https://www.youtube.com/shorts/wqYloU5ZAb0",
-   "views": 1783
+   "views": 1770
   },
   "yt:wqjo5zFTtTY": {
    "author": "Aman Playz 09",
@@ -212662,7 +212273,7 @@
    "status": "new",
    "title": "O BUG DE DINHEIRO INFINITO DO GTA 6! #shorts  #gta6 #rockstargames #dinheiroinfinito #games",
    "url": "https://www.youtube.com/shorts/x7am5PJmzb8",
-   "views": 20383
+   "views": 20401
   },
   "yt:x7gVESI1CsQ": {
    "author": "call2clip",
@@ -212712,7 +212323,7 @@
    "status": "new",
    "title": "POV: You Wake Up as a GTA 6 NPC 💀🌴 #shorts #gta6",
    "url": "https://www.youtube.com/shorts/x9EYtBoq_wQ",
-   "views": 347
+   "views": 343
   },
   "yt:x9tT2VfB1fA": {
    "author": "Manstidnado",
@@ -212809,7 +212420,7 @@
    "status": "new",
    "title": "Przetestowałem GLITCH NA KASĘ w GTA 6… z 5K zrobiło się 10K?! 💰😳",
    "url": "https://www.youtube.com/shorts/xBbPsD2zhZs",
-   "views": 1408
+   "views": 1412
   },
   "yt:xBo32HGyPCI": {
    "found_at": "2026-12-03T06:30:44Z",
@@ -212852,24 +212463,6 @@
     "verdict": "clean",
     "why": "In-game footage dominates, with only a facecam, caption, and logo overlays."
    }
-  },
-  "yt:xC6gr0xLhCY": {
-   "author": "Couch Legend Gaming",
-   "channel_id": "UCTPOL4KV-HhnKf38PB6-qmg",
-   "comments": 0,
-   "duration": 11,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "xC6gr0xLhCY",
-   "key": "yt:xC6gr0xLhCY",
-   "lang": "en",
-   "likes": 19,
-   "platform": "yt",
-   "published_at": "2026-11-22T06:24:31Z",
-   "source": "search",
-   "status": "expired",
-   "title": "How to get the Golden Lamborghini URUS in GTA 6 #gta6 #glitch #gaming",
-   "url": "https://www.youtube.com/shorts/xC6gr0xLhCY",
-   "views": 1535
   },
   "yt:xCmOCsSVzMw": {
    "author": "Меречег ",
@@ -213765,7 +213358,7 @@
    "status": "new",
    "title": "GTA 6 NPC FUNNYEST MOMENT part 2#shorts #gta6",
    "url": "https://www.youtube.com/shorts/xTO6jfvje0I",
-   "views": 17357
+   "views": 17485
   },
   "yt:xTTf3ymnW-8": {
    "found_at": "2026-11-24T16:20:40Z",
@@ -213986,6 +213579,7 @@
   },
   "yt:xXEYSjeu1xc": {
    "author": "LAKSHYAVERSE",
+   "auto_at": "2026-12-06T18:50:37Z",
    "channel_id": "UCsFoaZpqQFugkLYgaKi3Uew",
    "comments": 2,
    "duration": 50,
@@ -213994,13 +213588,26 @@
    "key": "yt:xXEYSjeu1xc",
    "lang": "en",
    "likes": 141,
+   "mod_msgs": [
+    [
+     208061542,
+     943
+    ]
+   ],
+   "mod_sent_at": "2026-12-06T16:50:37Z",
    "platform": "yt",
    "published_at": "2026-12-06T10:15:19Z",
    "source": "search",
-   "status": "new",
+   "status": "pending",
+   "thumb_hash": "a4121c32e2ceb8b8",
    "title": "Never Break Into This NPC's House in GTA 6 💀 #gta6 #gta #leonida",
    "url": "https://www.youtube.com/shorts/xXEYSjeu1xc",
-   "views": 3808
+   "views": 3848,
+   "vision": {
+    "by": "anthropic",
+    "verdict": "skit",
+    "why": "Real people appear to reenact an NPC scenario with captions, not game footage."
+   }
   },
   "yt:xXIKmUQ7nvs": {
    "author": "ALm8tyx",
@@ -214749,7 +214356,7 @@
    "status": "new",
    "title": "Friendly fire #gta6 #npc #friendlyfire #police #rockstargames",
    "url": "https://www.youtube.com/shorts/xioFCgwgm9o",
-   "views": 220
+   "views": 222
   },
   "yt:xj9PC_XzT4A": {
    "found_at": "2026-11-24T01:40:39Z",
@@ -215593,7 +215200,7 @@
    "status": "new",
    "title": "GTA 6 NPC quits job during a robbery",
    "url": "https://www.youtube.com/shorts/y0lNGZmJ3Eo",
-   "views": 6576
+   "views": 6581
   },
   "yt:y0v0bEezoxo": {
    "author": "AKUanomali",
@@ -215892,7 +215499,7 @@
    "status": "new",
    "title": "GTA 6 Money Glitch: Why Big Bags Never Clear",
    "url": "https://www.youtube.com/shorts/y52Apb3JG0M",
-   "views": 1415
+   "views": 1424
   },
   "yt:y52tH6QnU_E": {
    "author": "ZIEENS",
@@ -216588,7 +216195,7 @@
    "status": "new",
    "title": "Jason 💔💔 #gta6 #gaming #gameplay #gta5 #viral #ytshorts #funnymoments #gamingshorts",
    "url": "https://www.youtube.com/shorts/yHwMysPOPXM",
-   "views": 1470
+   "views": 1483
   },
   "yt:yIHySt78okw": {
    "author": "GTA VI",
@@ -216666,7 +216273,7 @@
    "status": "new",
    "title": "GTA:6 FUNNY MOMENTS #gtaVI #gta #freefire # #gaming",
    "url": "https://www.youtube.com/shorts/yJheYclwMsk",
-   "views": 1162
+   "views": 1163
   },
   "yt:yJmKj_9DZnY": {
    "author": "clutchloopgaming",
@@ -216702,7 +216309,7 @@
    "status": "new",
    "title": "GTA 6 Parachute Stunt After Car Jump insane 🪂🤯",
    "url": "https://www.youtube.com/shorts/yKRWFRTUd2w",
-   "views": 4761
+   "views": 4811
   },
   "yt:yKbI_7OYD20": {
    "author": "Ultra Realistic Graphics",
@@ -216927,7 +216534,7 @@
    "status": "new",
    "title": "GTA 6 NPC Ke Saath Kya Hi Funny Moment Ho Gaya 😂🤣 | NPC Comedy #Shorts",
    "url": "https://www.youtube.com/shorts/yNQcwtt57qk",
-   "views": 388
+   "views": 393
   },
   "yt:yNbt3oe8_T8": {
    "author": "Five Star Loop",
@@ -217320,24 +216927,6 @@
    "url": "https://www.youtube.com/shorts/yT8YGc733w4",
    "views": 1801
   },
-  "yt:yTUvNe8tp_M": {
-   "author": "Kiev",
-   "channel_id": "UCX8GGMbe9TwdNilQtImuAHA",
-   "comments": 0,
-   "duration": 23,
-   "found_at": "2026-11-22T16:40:40Z",
-   "id": "yTUvNe8tp_M",
-   "key": "yt:yTUvNe8tp_M",
-   "lang": "pt",
-   "likes": 45,
-   "platform": "yt",
-   "published_at": "2026-11-22T13:23:32Z",
-   "source": "search",
-   "status": "expired",
-   "title": "GTA 6 GLITCH DE DINHEIRO: o galpão que enche sozinho",
-   "url": "https://www.youtube.com/shorts/yTUvNe8tp_M",
-   "views": 1520
-  },
   "yt:yUDLnCsSLI0": {
    "author": "Clip Bandits",
    "channel_id": "UCVSZ4VZlZ5tdGL0MJAZsxog",
@@ -217544,7 +217133,7 @@
    "status": "new",
    "title": "GTA 6 NPC FAKES HIS OWN INJURIES FOR MONEY! 💀😂 | PS5 #shorts #youtubeshorts #gta6",
    "url": "https://www.youtube.com/shorts/yWUS9miPVds",
-   "views": 1053
+   "views": 1143
   },
   "yt:yWuvwCOsrKQ": {
    "found_at": "2026-11-23T10:10:40Z",
@@ -218532,7 +218121,7 @@
    "status": "new",
    "title": "GTA 6 - NPC´s loosing their MINDS!  #gaming #gtaglitch #gta6",
    "url": "https://www.youtube.com/shorts/ykR8_k7K7NI",
-   "views": 852
+   "views": 868
   },
   "yt:ykfe618E3YY": {
    "author": "Dice PKB",
@@ -218625,7 +218214,7 @@
    "status": "new",
    "title": "GTA 6 Infinite Loot Bag Glitch ($600,000 Easy Solo Cash) #gta6 #gtavi",
    "url": "https://www.youtube.com/shorts/ymdQJhkvAPs",
-   "views": 2408
+   "views": 2409
   },
   "yt:yn0gEkXBdLQ": {
    "author": "denver",
@@ -218722,7 +218311,7 @@
    "status": "new",
    "title": "Thank you Lucia: GTA 6 FAILS #12 (GTA 6 Funny Moments)",
    "url": "https://www.youtube.com/shorts/yoIhuXKO_Gg",
-   "views": 1079
+   "views": 1082
   },
   "yt:yoW4rQ-ZZGc": {
    "author": "Marshall_Pk",
@@ -219183,7 +218772,7 @@
    "platform": "yt",
    "published_at": "2026-12-04T16:44:16Z",
    "source": "search",
-   "status": "new",
+   "status": "expired",
    "title": "GTA 6 DRIVING FAIL AND GLITCH😱😱😱❗️❗️❗️ #gta6 #fyp #gaming #glitch",
    "url": "https://www.youtube.com/shorts/ytmuL75Uq34",
    "views": 1266
@@ -219753,7 +219342,7 @@
    "status": "new",
    "title": "This GTA 6 NPC Threatened a Restraining Order 😂 #GTA6 #Shorts",
    "url": "https://www.youtube.com/shorts/z6KTuQntl7s",
-   "views": 1137
+   "views": 1140
   },
   "yt:z6RmnOrZ7CA": {
    "author": "ItsJustYem",
@@ -219907,14 +219496,14 @@
    "id": "z99bMGteSDU",
    "key": "yt:z99bMGteSDU",
    "lang": "pt",
-   "likes": 98,
+   "likes": 100,
    "platform": "yt",
    "published_at": "2026-12-05T21:08:31Z",
    "source": "search",
    "status": "new",
    "title": "JAMAIS ELIMINE ESSE NPC NO GTA 6",
    "url": "https://www.youtube.com/shorts/z99bMGteSDU",
-   "views": 3538
+   "views": 3612
   },
   "yt:z9JFzEYZRCI": {
    "author": "RTXPLAYS4K",
@@ -221314,7 +220903,7 @@
    "status": "new",
    "title": "Esse BUG DUPLICA o DINHEIRO no GTA 6 💰",
    "url": "https://www.youtube.com/shorts/zc1SQ_TdO4o",
-   "views": 1071
+   "views": 1070
   },
   "yt:zcbjME-jNFw": {
    "author": "VI Clips",
@@ -221660,7 +221249,7 @@
    "status": "new",
    "title": "I Paid A GTA 6 NPC For Life Advice 💀 #gta6 #gta #gtavi",
    "url": "https://www.youtube.com/shorts/zjvu7YLD7Zw",
-   "views": 1237
+   "views": 1244
   },
   "yt:zkJnm2msoAM": {
    "author": "JabuGaming",
@@ -222318,14 +221907,14 @@
    "id": "ztybZd0WXoo",
    "key": "yt:ztybZd0WXoo",
    "lang": "en",
-   "likes": 74,
+   "likes": 75,
    "platform": "yt",
    "published_at": "2026-12-06T00:31:52Z",
    "source": "search",
    "status": "new",
    "title": "This GTA 6 NPC Sensed The Player…  #gta6 #gta",
    "url": "https://www.youtube.com/shorts/ztybZd0WXoo",
-   "views": 3262
+   "views": 3274
   },
   "yt:zu2APERKlXY": {
    "found_at": "2026-12-05T07:30:42Z",
